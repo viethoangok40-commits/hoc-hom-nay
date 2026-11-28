@@ -48,5 +48,43 @@
    "- bộ phận: Phân tử nước | mã: nuoc | chức năng: Bao quanh từng ion với đầu trái dấu hướng vào, tạo vỏ hydrat hóa giữ các ion rời nhau. | vì sao ở đó: Cần kiểm tra"
   ],
   "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: mỗi ion vẽ sáu phân tử nước (Kuna nêu thường khoảng sáu) xếp theo sáu hướng đều nhau cho dễ nhìn; mẩu tinh thể 2×2×2 là tượng trưng; bán kính, khoảng cách, đường đi không đúng tỉ lệ; nước thật liên tục đổi chỗ. Hình không cho biết tốc độ tan."
+ },
+ {
+  "cu": "nacl-chuyen-electron",
+  "moi": "lien-ket-ion-nacl",
+  "nhin": "electron vàng ở lớp ngoài của Na bay sang chỗ trống của Cl, hai ion lại gần nhau rồi hiện mẩu tinh thể xếp xen kẽ",
+  "boPhan": [
+   "- bộ phận: Natri | mã: natri | chức năng: Có 1 electron ở lớp ngoài và nhường electron đó, thành Na⁺. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Clo | mã: clo | chức năng: Có 7 electron ở lớp ngoài và nhận thêm 1 để đạt octet, thành Cl⁻. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Electron chuyển đi | mã: electron | chức năng: Chuyển hẳn từ natri sang clo. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: chỉ vẽ lớp ngoài cùng; bán kính, khoảng cách, đường bay của electron và mẩu tinh thể 3×3×3 là cách vẽ. Việc \"chuyển electron\" là mô hình để tính toán điện tích, không phải một quá trình xảy ra trong một giây cụ thể."
+ },
+ {
+  "cu": "dong-vong-glucose",
+  "moi": "glucose-dong-vong",
+  "nhin": "nét vàng nối oxy ở C5 với C1 rồi thành liên kết liền khi vòng khép; kéo thanh \"Dạng ở C1\" để thấy OH hướng xuống (α) hay lên (β)",
+  "boPhan": [
+   "- bộ phận: Carbon C1 và nhóm ở C1 | mã: c1 | chức năng: Mang nhóm aldehyde; sau khi đóng vòng, OH mới ở C1 hướng xuống là α, hướng lên là β. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Oxy của OH ở C5 | mã: o5 | chức năng: Tấn công C1 và trở thành oxy trong vòng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Carbon C2 đến C5 | mã: vong | chức năng: Cùng C1 và một oxy tạo vòng sáu cạnh (pyranose). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Carbon C6 | mã: c6 | chức năng: Nằm ngoài vòng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: mạch uốn thành vòng phẳng, không vẽ cấu dạng ghế, không vẽ H và các OH ở C2, C3, C4, không nói tốc độ đóng mở vòng; thanh chọn dạng chỉ để quan sát. Tên pyranose theo Biology LibreTexts, trang Riverland không dùng từ này; Cần kiểm tra khi đối chiếu giáo trình."
+ },
+ {
+  "cu": "q5-chan-hoi-nuoc",
+  "moi": "chan-hoi-duong-ham",
+  "nhin": "bấm Chạy, nguyên liệu đi từ cửa nạp 5 qua thiết bị nâng 1, đường hầm 2 có hơi từ cửa 6, thiết bị nâng 3, vùng làm nguội 4 rồi ra cửa tháo 7",
+  "boPhan": [
+   "- bộ phận: Thiết bị nâng nạp nguyên liệu | mã: nang1 | chức năng: Nạp nguyên liệu vào vùng gia nhiệt (chú thích 1). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đường hầm gia nhiệt | mã: ham | chức năng: Gia nhiệt nguyên liệu bằng hơi nước (chú thích 2). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thiết bị nâng nơi chần | mã: nang3 | chức năng: Nơi xảy ra quá trình chần (chú thích 3). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vùng làm nguội | mã: nguoi4 | chức năng: Hạ nhiệt độ nguyên liệu (chú thích 4). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cửa nạp nguyên liệu | mã: nap5 | chức năng: Chỗ nguyên liệu đi vào (chú thích 5). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cửa nạp hơi nước | mã: hoi6 | chức năng: Đưa hơi nước vào (chú thích 6). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cửa tháo sản phẩm | mã: thao7 | chức năng: Chỗ sản phẩm đi ra (chú thích 7). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mô hình do album vẽ, không phải bản sao hình trên slide và không phải số đo: thiết bị nâng vẽ thành băng nghiêng; vị trí, kích thước, hình đường hầm, vùng làm nguội, luồng hơi và luồng khí là cách vẽ. Không nêu cách hơi tiếp xúc nguyên liệu hay số lớp nguyên liệu. Cần kiểm tra: nguyên lý chi tiết cô giảng bằng lời, không khí lạnh tuần hoàn ở bộ phận 4 và ý thời gian lưu ở bộ phận 3."
  }
 ]
