@@ -125,3 +125,6 @@ Các chi tiết trong `templates/may/ly-tam-dia.js` mà Cảnh 1.4 KHÔNG nêu (
 - số đĩa (10) và tỉ lệ hạt béo 35 % là minh họa, không phải số đo.
 
 Đề nghị: ô CNTP đọc lại Cảnh 1.4 và nguồn tr.84–87 để quyết (a) bổ sung nguồn cho từng chi tiết, hoặc (b) rút bộ phận có nhãn về đúng thứ bài nêu rồi để phần còn lại thành vật trang trí không nhãn, như đã làm cho 6 module kia. Khi đó mã bộ phận và số bước (hiện `chen` `ong` `dia` `nhe` `nang`; 6 bước) sẽ đổi, nên bài chưa nên gắn thẻ tháo-lắp cho `ly-tam-dia` trước khi quyết.
+
+## Đợt thay hình 2D 29/11/2026 (qua templates/may/thay-the.json)
+- ep-bon-giai-doan (CNTP-Ngay03 3.1), chan-ngam-va-phun (CNTP-Ngay09 3.1), co-dac-ba-phuong-phap (CNTP-Ngay10 1.2; nền: Deshpande 1984, IFT).
