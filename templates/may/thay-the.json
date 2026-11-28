@@ -86,5 +86,42 @@
    "- bộ phận: Cửa tháo sản phẩm | mã: thao7 | chức năng: Chỗ sản phẩm đi ra (chú thích 7). | vì sao ở đó: Cần kiểm tra"
   ],
   "gioiHan": "- giới hạn: Mô hình do album vẽ, không phải bản sao hình trên slide và không phải số đo: thiết bị nâng vẽ thành băng nghiêng; vị trí, kích thước, hình đường hầm, vùng làm nguội, luồng hơi và luồng khí là cách vẽ. Không nêu cách hơi tiếp xúc nguyên liệu hay số lớp nguyên liệu. Cần kiểm tra: nguyên lý chi tiết cô giảng bằng lời, không khí lạnh tuần hoàn ở bộ phận 4 và ý thời gian lưu ở bộ phận 3."
+ },
+ {
+  "cu": "q3-ep-bon-giai-doan",
+  "moi": "ep-bon-giai-doan",
+  "nhin": "bấm Chạy, pittông ép khối nguyên liệu qua bốn giai đoạn, cột áp suất lên tới dải 150–200 at rồi rơi về vòng khí quyển và khối nở lại một phần",
+  "boPhan": [
+   "- bộ phận: Pittông ép | mã: pittong | chức năng: Tạo áp suất lên khối nguyên liệu (slide 12). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Khối nguyên liệu | mã: khoi | chức năng: Bị nén thì dịch thoát ra; hạ áp để phục hồi độ xốp (slide 12). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lồng ép có khe | mã: long | chức năng: Giữ khối nguyên liệu, cho dịch chảy qua. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dịch ép | mã: dich | chức năng: Dịch thoát ra khi ép. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mức áp suất (150–200 at cao nhất) | mã: ap | chức năng: Cao nhất 150–200 at, rồi hạ về áp suất khí quyển (slide 12). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: hình lồng ép và pittông, độ co của khối, giọt dịch, thời lượng và độ dốc từng giai đoạn là cách vẽ của album; chỉ mốc 150–200 at và áp suất khí quyển lấy từ slide. Không biểu diễn tốc độ tăng áp. Ghi chú \"150–200 để tránh phần bã vào dung dịch gây đục\" chưa rõ ý cô nên không vẽ. Cần kiểm tra: slide dùng kiểu máy ép nào."
+ },
+ {
+  "cu": "q9-chan-ngam-phun",
+  "moi": "chan-ngam-va-phun",
+  "nhin": "bấm Chạy, bên trái nguyên liệu chìm trong nước và chấm vàng thoát ra nhiều, bên phải nước phun lên nguyên liệu trên lưới và chấm vàng thoát ra ít hơn",
+  "boPhan": [
+   "- bộ phận: Bể chần ngâm | mã: ngam | chức năng: Nguyên liệu chìm hoàn toàn trong nước chần nóng (slide: ngâm). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lưới đỡ và bể thu nước (chần phun) | mã: phun | chức năng: Đỡ nguyên liệu, hứng nước chảy xuống; cách vẽ của album. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vòi phun và bơm | mã: voi | chức năng: Phun nước chần lên bề mặt nguyên liệu (slide: phun). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nguyên liệu | mã: nguyenlieu | chức năng: Cùng một nguyên liệu ở hai cách tiếp xúc nước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chất tan thoát ra | mã: chattan | chức năng: Tiếp xúc nước càng nhiều thì thất thoát càng nhiều (ghi chú lớp). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mô hình minh họa do album vẽ, không phải hình slide: bể, lưới, vòi, bơm là cách vẽ; số chấm vàng chỉ định tính, không có nhiệt độ, lượng nước hay thời gian. So sánh ngâm – phun là suy luận từ ghi chú lớp, không phải số đo. Cần kiểm tra: cô có so sánh trực tiếp ngâm và phun không."
+ },
+ {
+  "cu": "q10-ba-phuong-phap",
+  "moi": "co-dac-ba-phuong-phap",
+  "nhin": "bấm Chạy, ba bình cùng hạ mức dịch trong khi số hạt cam không đổi nên dày lên: nước bay hơi, nước thành đá nổi lên, hoặc nước đi qua màng",
+  "boPhan": [
+   "- bộ phận: Bốc hơi nước | mã: bochoi | chức năng: Tiến hành ở trạng thái sôi, nước bay hơi nên dịch đặc dần (slide). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Kết tinh dung môi (cô đặc lạnh) | mã: ketinh | chức năng: Làm lạnh dưới điểm đóng băng, nước thành đá được tách ra (slide). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thẩm thấu nghịch | mã: thamthau | chức năng: Dựa trên chênh lệch nồng độ hai bên màng bán thấm (slide); dùng áp suất đẩy nước qua màng là kiến thức thêm. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Ba bình do album vẽ, không phải hình slide; số hạt, mức dịch, tinh thể đá, màng và pittông là cách vẽ; không có số liệu nhiệt độ, áp suất hay hiệu suất. Đá vẽ là tinh khiết hoàn toàn; thật thì đá có thể giữ lại một phần chất tan (Cần kiểm tra). Kiến thức nền: Deshpande 1984; IFT. Cần kiểm tra: cô giải thích thẩm thấu nghịch thế nào."
  }
 ]

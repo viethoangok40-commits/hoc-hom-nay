@@ -6,15 +6,15 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [ ] CNTP-Ngay02 1.2 `q2-qua-trinh-quy-trinh` — Nguyên tắc tiếp cận theo quá trình nói về quá trình trả lời WHAT chứ không phải quy trình trả lời HOW
 - [ ] CNTP-Ngay02 1.3 `q2-pdca-bac-thang` — Cải tiến liên tục là các vòng PDCA lặp lại để nâng chuẩn từ hiện trạng lên chuẩn quốc gia rồi chuẩn quốc tế
 - [ ] CNTP-Ngay02 2.1 `q2-bac-thang-qlcl` — Năm bậc thang đi từ loại bỏ sản phẩm lỗi đến bảo đảm lợi ích cho mọi bên liên quan
-- [ ] CNTP-Ngay03 3.1 `q3-ep-bon-giai-doan` — Kỹ thuật ép đi qua bốn giai đoạn từ tăng nhẹ đến 150–200 at rồi hạ về áp suất khí quyển để phục hồi độ xốp
+- [x] CNTP-Ngay03 3.1 `q3-ep-bon-giai-doan` — ép bốn giai đoạn → ep-bon-giai-doan
 - [ ] CNTP-Ngay04 2.1 `q4-xuong-ca-ca-phe` — Sơ đồ xương cá xếp nguyên nhân vào các nhánh chính rồi nối tới quả là vấn đề cần giải quyết
 - [ ] CNTP-Ngay04 3.1 `q4-thap-haccp-prp` — Hình tháp của slide đặt HACCP trên chương trình tiên quyết gồm GMP và SSOP còn GFSI liệt kê sáu chương trình
 - [ ] CNTP-Ngay04 4.2 `q4-phan-luong-mot-chieu` — Mục 3.3.3 chia kiểm soát quá trình thành năm nhóm và ngăn ô nhiễm chéo bằng phân luồng một chiều từ vùng bẩn sang vùng sạch
 - [x] CNTP-Ngay05 2.3 `q5-chan-hoi-nuoc` — Hệ thống chần hơi nước đưa nguyên liệu qua bảy bộ phận theo thứ tự 5, 1, 2, 3, 4 rồi ra cửa 7 → chan-hoi-duong-ham
 - [ ] CNTP-Ngay05 3.4 `q5-nhiet-do-tam` — Nhiệt độ thanh trùng cần theo dõi là nhiệt độ tâm sản phẩm chứ không phải nhiệt độ của hơi hay nước nóng
-- [ ] CNTP-Ngay09 3.1 `q9-chan-ngam-phun` — Chần bằng nước nóng có hai cách là ngâm trong nước chần và phun nước chần lên bề mặt
+- [x] CNTP-Ngay09 3.1 `q9-chan-ngam-phun` — chần ngâm và phun → chan-ngam-va-phun
 - [ ] CNTP-Ngay09 3.4 `q9-ong-xoan-nam-ngang` — Thiết bị gia nhiệt dạng ống xoắn nằm ngang dùng để đun nóng rau quả đã nghiền xé và nước quả
-- [ ] CNTP-Ngay10 1.2 `q10-ba-phuong-phap` — Ba phương pháp cô đặc là bốc hơi nước, kết tinh dung môi và thẩm thấu nghịch
+- [x] CNTP-Ngay10 1.2 `q10-ba-phuong-phap` — ba phương pháp cô đặc → co-dac-ba-phuong-phap
 - [ ] CNTP-Ngay11 1.3 `q11-12-buoc` — Bảy nguyên tắc HACCP khớp bảy bước cuối của mười hai bước còn năm bước đầu là chuẩn bị
 - [ ] CNTP-Ngay11 3.3 `q11-ba-bien-phap-vsv` — Vi sinh vật vào thực phẩm qua con đường lây nhiễm nên có ba nhóm biện pháp: không để nhiễm, không để sinh sôi và diệt vi sinh vật
 - [ ] CNTP-Ngay12 2.3 `q12-bai-khi-chan-khong` — Ghép nắp ở nhiệt độ càng cao thì sau làm nguội độ chân không càng lớn từ 220 mmHg ở 50 °C tới 482,6 mmHg ở 90 °C
