@@ -35,7 +35,16 @@ const TPL = path.join(ROOT, 'templates', 'album.html');
 const HOME_TPL = path.join(ROOT, 'templates', 'index.html');
 // giao diện mới: lớp phủ CSS + JS chèn sau mẫu (không sửa album-v3.html, index.html). Dựng với --giao-dien-cu để tắt.
 const GD_CU = process.argv.includes('--giao-dien-cu');
-function lopPhu(html, ten) { if (GD_CU) return html; const doc = (f) => fs.readFileSync(path.join(ROOT, 'templates', 'giao-dien-moi', f), 'utf8'); return html.replace('</body>', () => '<style>' + doc(ten + '.css') + '</style><script>' + doc(ten + '.js').replace(/<\/script/gi, '<\\/script') + '</script></body>'); }
+// Ngân hàng cho trò chơi ôn tập (nhiem-vu.json): CHỈ lấy thứ bài đã có (trắc nghiệm có đáp án, bộ phận và thứ tự bước của mô hình tháo-lắp).
+const NGAN = new Map();
+const tenMoHinh = (id) => { try { return (fs.readFileSync(path.join(ROOT, 'templates', 'may', id + '.js'), 'utf8').match(/\bten: '((?:[^'\\]|\\.)*)',\s*camera:/) || [])[1] || ''; } catch (e) { return ''; } };
+function gomNgan(v3) {
+  const quiz = [], mh = [];
+  (v3.chapters || []).forEach((c, ci) => (c.extras || []).forEach((e) => { if (e.k === 'quiz') (e.qs || []).forEach((q, k) => { if (q.loai === 'trac-nghiem' && q.ans >= 0 && q.opts.length >= 2) quiz.push({ id: e.id + ':' + k, c: ci, q: q.q, o: q.opts, a: q.ans, v: q.expl || '' }); }); }));
+  (v3.chapters || []).forEach((c, ci) => (function w(o) { if (!o || typeof o !== 'object') return; if (o.k === 'mo-phong' && o.tl) { mh.push({ id: o.tl.id, c: ci, ten: tenMoHinh(o.tl.id), bp: o.tl.bp.map((b) => [b.ten, b.chuc]), buoc: o.tl.buoc }); return; } for (const v of Object.values(o)) w(v); })(c));
+  return { quiz, mh };
+}
+function lopPhu(html, ten) { if (GD_CU) return html; const doc = (f) => fs.readFileSync(path.join(ROOT, 'templates', 'giao-dien-moi', f), 'utf8'); const js = (f) => '<script>' + doc(f).replace(/<\/script/gi, '<\\/script') + '</script>'; return html.replace('</body>', () => '<style>' + doc(ten + '.css') + doc('tro-choi.css') + '</style>' + js(ten + '.js') + js('tro-choi.js') + '</body>'); }
 const p2 = (n) => String(n).padStart(2, '0');
 const vnNow = () => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Ho_Chi_Minh', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).format(new Date());
 
@@ -1115,6 +1124,7 @@ async function renderAlbum(A, mdFile, extra = {}) {
     const tls = []; (function w(o) { if (!o || typeof o !== 'object') return; if (o.k === 'mo-phong' && o.tl) { tls.push(o.tl); return; } for (const v of Object.values(o)) w(v); })(data.v3);
     if (tls.length) html = html.replace('</body>', () => '<script type="application/json" id="hhn-tl">' + jsonForScript(tls) + '</script><style>' + TL_CSS + '</style><script>' + fs.readFileSync(path.join(ROOT, 'templates', 'may', 'nhung-thao-lap.js'), 'utf8').replace(/<\/script/gi, '<\\/script') + '</script></body>');
   }
+  if (F.v3 && !extra.offline) NGAN.set(extra.self, gomNgan(data.v3));
   if (F.v3) html = lopPhu(html, 'bai');
   const qs =chapters.flatMap((c) => c.scenes.filter((s) => s.quiz).flatMap((s) => s.quiz.qs)).concat(data.endQuiz);
   const stats = { chapters: chapters.length, scenes: chapters.reduce((a, c) => a + c.scenes.length, 0), quiz: qs.length, quizNoAns: qs.filter((q) => q.ans < 0).length, figs: Object.keys(F.figs).length, figsTuVe: F.missing.size + F.tuVe.length, has3d: F.has3d, has3dmol: F.has3dmol, loiNguon: F.loiNguon.length, kb: Math.round(Buffer.byteLength(html) / 1024) };
@@ -1258,6 +1268,11 @@ async function main() {
   if (nTd) { console.log(`Thuật ngữ: ${nTd} trang → tu-dien/ (+ index.html)`); if (nghiem || boLoi) { console.log(`   --nghiem tu-dien: ${TD.errs.length ? TD.errs.length + ' LỖI' : 'ĐẠT'}` + TD.errs.map((m) => '\n     ✗ ' + m).join('')); if (!boLoi) nghiemLoi += TD.errs.length; else for (const m of TD.errs) console.error(`::warning title=Kho thuật ngữ::${m}`); } }
   // danh sách mới nhất cho các trang bài (trang bài đọc file này; mở offline thì dùng danh sách nhúng sẵn)
   fs.writeFileSync(path.join(OUT, 'bai', 'danh-sach.json'), JSON.stringify({ items, built: vnNow() }), 'utf8');
+  const ngan = items.map((it) => { const g = NGAN.get(it.f.slice(4)); return g && { code: it.code, f: it.f, ten: it.topic || it.title, ngay: it.date, nhom: it.nhom, ...g }; }).filter(Boolean);
+  fs.writeFileSync(path.join(OUT, 'nhiem-vu.json'), JSON.stringify({ bai: ngan }), 'utf8');
+  const anhMay = path.join(ROOT, 'templates', 'may', 'anh'); // ảnh chụp mô hình cho trò "chọn hình"
+  if (fs.existsSync(anhMay)) fs.cpSync(anhMay, path.join(OUT, 'may', 'anh'), { recursive: true });
+  console.log(`Ngân hàng trò chơi: ${ngan.reduce((a, b) => a + b.quiz.length, 0)} câu trắc nghiệm, ${ngan.reduce((a, b) => a + b.mh.length, 0)} mô hình → nhiem-vu.json`);
   let home = fs.readFileSync(HOME_TPL, 'utf8');
   home = home.replace('__FONTS__', () => fontCss()).replace('__DATA__', () => jsonForScript({ items, built: vnNow() }));
   fs.writeFileSync(path.join(OUT, 'index.html'), lopPhu(home, 'chu'), 'utf8');

@@ -113,10 +113,11 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [ ] rà mọi thẻ [HÌNH] trỏ tới SVG tự vẽ, dựng mô hình hoặc vẽ lại cho đẹp
 
 ## D. Trò chơi ôn tập (yêu cầu người dùng 28/11/2026): ƯU TIÊN
-- [ ] Ngân hàng câu hỏi sinh lúc dựng (quiz đã có đáp án, bộ phận của mô hình, thứ tự bước); không bịa câu hay đáp án
-- [ ] Nhiệm vụ bất ngờ trong lúc học, lấy nội dung các bài đã học trên máy đó; bỏ qua được
-- [ ] Trò: trả lời nhanh, ghép đôi, sắp thứ tự, chọn hình (ảnh chụp mô hình 3D)
-- [ ] Đấu trường ôn tập ở trang chủ; câu sai quay lại sớm hơn (ôn giãn cách)
+- [x] Ngân hàng câu hỏi sinh lúc dựng (quiz đã có đáp án, bộ phận của mô hình, thứ tự bước); không bịa câu hay đáp án
+- [x] Nhiệm vụ bất ngờ trong lúc học, lấy nội dung các bài đã học trên máy đó; bỏ qua được
+- [x] Trò: trả lời nhanh, ghép đôi, sắp thứ tự, chọn hình (ảnh chụp mô hình 3D)
+- [x] Đấu trường ôn tập ở trang chủ; câu sai quay lại sớm hơn (ôn giãn cách)
+- [ ] Thêm kiểu trò: điền khuyết thuật ngữ từ tu-dien, đúng/sai nhanh có tính giờ; thử thách tuần
 
 ## E. Giao diện
 - Ưu tiên MÁY TÍNH (điện thoại chỉ cần không hỏng). Người dùng chê hình phẳng, giao diện chán; tham khảo cách làm của các app học.

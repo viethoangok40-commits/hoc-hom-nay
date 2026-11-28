@@ -451,6 +451,7 @@
       dongBang: function (b) { dongBang = b !== false; },
       thongKe: function () { var d = [0, 0, 0, 0, 0], s = 0; for (var i = 0; i < N; i++) if (S.song[i]) { s++; d[S.pha[i]]++; } return { song: s, pha: d, ra: Object.assign({}, ra), tg: tg, chatLuong: chatLuong, pr: renderer.getPixelRatio(), hat: N, ssao: !!(ssao && ssao.enabled), hauKy: !!composer, phongCach: pc }; },
       renderer: renderer,
+      anh: function () { if (M.capNhat) M.capNhat(tg, 0, DK); veHat(); orbit.update(); if (composer) composer.render(0); else renderer.render(scene, cam); return renderer.domElement.toDataURL('image/jpeg', 0.9); }, // vẽ một khung ngay (chụp ảnh cho trò chơi), không chờ requestAnimationFrame
     };
     return api;
   };

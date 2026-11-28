@@ -1,0 +1,36 @@
+/* Trò chơi ôn tập: màu riêng, đọc được ở cả nền sáng và tối. */
+.tc-the{background:linear-gradient(140deg,#3B1E87,#6D3BD6);color:#fff;border-radius:22px;padding:18px 20px;margin:18px 0}
+.tc-the h2{margin:0 0 4px;font-size:21px}.tc-the p{margin:0 0 12px;font-size:15px;color:#EDE6FF}
+.tc-so{display:flex;gap:8px;margin-bottom:12px}.tc-so div{flex:1;background:rgba(255,255,255,.14);border-radius:14px;padding:8px;text-align:center}.tc-so b{display:block;font-size:20px}.tc-so span{font-size:12px;color:#EDE6FF}
+button.tc-vao{background:#FFD84D;color:#2A1B00;border:0;border-bottom:4px solid #B98F00;border-radius:14px;font:inherit;font-weight:800;min-height:48px;padding:8px 20px;cursor:pointer}
+.tc-the .tc-vao{width:100%;font-size:18px}
+.tc-nen{position:fixed;inset:0;z-index:70;background:rgba(6,8,18,.72);display:grid;place-items:center;padding:20px}
+.tc-hop{--n:#fff;--c:#141A2E;--m:#4F5973;--v:#DCE1EE;--ok:#126B3E;--okn:#E3F6EC;--no:#A92F0E;--non:#FDECEA;width:min(860px,100%);max-height:calc(100vh - 40px);display:flex;flex-direction:column;background:var(--n);color:var(--c);border-radius:24px;overflow:hidden;font:17px/1.55 "Be Vietnam Pro","Segoe UI",system-ui,sans-serif;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+@media (prefers-color-scheme:dark){.tc-hop{--n:#171D30;--c:#EEF1FA;--m:#AAB4CF;--v:#323C5C;--ok:#7BDCA5;--okn:#12301F;--no:#FF9C86;--non:#3A1A18}}
+@media (prefers-reduced-motion:no-preference){.tc-hop{animation:tc-vao .28s cubic-bezier(.2,1.3,.4,1)}.tc-bao{animation:tc-vao .35s cubic-bezier(.2,1.3,.4,1)}.tc-o.rung{animation:tc-rung .35s}}
+@keyframes tc-vao{from{transform:translateY(24px) scale(.96);opacity:0}to{transform:none;opacity:1}}
+@keyframes tc-rung{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.tc-dau{display:flex;gap:12px;justify-content:space-between;align-items:center;background:linear-gradient(140deg,#3B1E87,#6D3BD6);color:#fff;padding:14px 22px}
+.tc-dau small{display:block;font-size:13px;color:#EDE6FF}.tc-dau b{font-size:20px}
+.tc-hop button{font:inherit;cursor:pointer}
+.tc-hop .tc-dong{background:rgba(255,255,255,.16);color:#fff;border:0;border-radius:12px;min-height:44px;padding:6px 14px}
+.tc-than{padding:18px 22px;overflow:auto}.tc-than h3{margin:0 0 14px;font-size:19px;line-height:1.45}
+.tc-hop .tc-o{display:flex;gap:12px;align-items:center;text-align:left;width:100%;min-height:54px;padding:10px 14px;background:var(--n);color:var(--c);border:2px solid var(--v);border-bottom-width:5px;border-radius:16px;font-weight:600}
+.tc-hop .tc-o:hover:not(:disabled){border-color:#7C52E0}
+.tc-o i{flex:none;width:28px;height:28px;border-radius:8px;border:2px solid var(--v);display:grid;place-items:center;font-style:normal;font-size:14px;color:var(--m)}
+.tc-hop .tc-o.dang{border-color:#7C52E0;box-shadow:0 0 0 3px rgba(124,82,224,.35)}
+.tc-hop .tc-o.dung{border-color:var(--ok);background:var(--okn)}.tc-hop .tc-o.sai,.tc-hop .tc-o.rung{border-color:var(--no);background:var(--non)}
+.tc-hop .tc-o:disabled{cursor:default}
+.tc-chon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tc-ghep{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:14px;align-items:start}.tc-ghep>div{display:grid;gap:10px}.tc-ghep .tc-o{font-size:15px}
+.tc-xep{display:flex;flex-direction:column;gap:10px}
+.tc-anh{display:block;width:100%;max-height:42vh;object-fit:contain;border-radius:16px;background:#0E1220;margin-bottom:14px}
+.tc-ph{margin-top:14px;border-radius:16px;padding:12px 16px}.tc-ph b{display:block}.tc-ph.dung{background:var(--okn)}.tc-ph.sai{background:var(--non)}
+.tc-nguon{display:inline-block;margin-top:10px;font-size:14px;color:inherit;text-decoration:underline}
+.tc-chan{display:flex;gap:12px;justify-content:space-between;align-items:center;padding:12px 22px;border-top:1px solid var(--v);font-size:13px;color:var(--m)}
+.tc-hop .tc-tiep{background:#6D3BD6;color:#fff;border:0;border-bottom:4px solid #43209A;border-radius:14px;font-weight:800;min-height:48px;padding:8px 22px}
+.tc-diem{font-size:72px;font-weight:800;text-align:center;line-height:1.1;color:#7C52E0}.tc-giua{text-align:center}
+.tc-bao{position:fixed;right:24px;top:88px;z-index:55;width:min(360px,calc(100vw - 32px));background:linear-gradient(140deg,#3B1E87,#6D3BD6);color:#fff;border-radius:20px;padding:16px 18px;box-shadow:0 18px 50px rgba(0,0,0,.4);font:16px/1.5 "Be Vietnam Pro","Segoe UI",system-ui,sans-serif}
+.tc-bao b{font-size:18px}.tc-bao p{margin:6px 0 12px;color:#EDE6FF}.tc-bao div{display:flex;flex-wrap:wrap;gap:8px}
+.tc-bao button:not(.tc-vao){background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:12px;min-height:44px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
+@media (max-width:700px){.tc-chon,.tc-ghep{grid-template-columns:1fr}.tc-bao{right:16px;top:12px}}
