@@ -33,7 +33,15 @@
     truoc.addEventListener('click', function () { if (i) { i--; ve(); } });
     sau.addEventListener('click', function () { if (i < qs.length - 1) { i++; ve(); } });
     nav.appendChild(truoc); nav.appendChild(sau);
-    sec.insertBefore(cham, qs[0]); sec.insertBefore(nav, qs[qs.length - 1].nextSibling); ve();
+    sec.insertBefore(cham, qs[0]); sec.insertBefore(nav, qs[qs.length - 1].nextSibling);
+    var goi = el('p', 'gdm-phim'); goi.innerHTML = 'Bàn phím: <kbd>1</kbd>–<kbd>4</kbd> chọn đáp án · <kbd>Enter</kbd> câu tiếp · <kbd>←</kbd> <kbd>→</kbd> chuyển ý'; sec.insertBefore(goi, nav.nextSibling);
+    sec.gdmPhim = function (key) {
+      var o = qs[i].querySelectorAll('button.opt');
+      if (/^[1-9]$/.test(key) && o[+key - 1]) { o[+key - 1].click(); return true; }
+      if (key === 'Enter' && i < qs.length - 1) { i++; ve(); return true; }
+      return false;
+    };
+    ve();
   }
 
   function mucNam(tom) {
@@ -69,6 +77,14 @@
     hero.appendChild(chu); hero.appendChild(b); view.insertBefore(hero, h.nextSibling ? h.nextSibling.nextSibling : null);
     [].forEach.call(view.children, function (x) { if (x.classList.contains('btnrow')) x.classList.add('gdm-thua'); }); // thẻ đầu trang đã là nút chính
   }
+
+  // phím số chọn đáp án, Enter sang câu tiếp; không can thiệp khi đang gõ chữ, đang ở nút khác hoặc đang mở mô hình 3D
+  document.addEventListener('keydown', function (e) {
+    if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || document.querySelector('.may')) return;
+    var t = e.target && e.target.tagName; if (/INPUT|TEXTAREA|SELECT/.test(t || '')) return;
+    if (e.key === 'Enter' && /BUTTON|A|SUMMARY/.test(t || '') && !(e.target.classList && e.target.classList.contains('opt'))) return;
+    var q = view.querySelector('section.quiz'); if (q && q.gdmPhim && q.gdmPhim(e.key)) e.preventDefault();
+  });
 
   var dang = false;
   function ap() {

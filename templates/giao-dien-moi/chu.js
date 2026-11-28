@@ -58,6 +58,10 @@
     });
     duong.appendChild(ol); set('hoc-hom-nay:lo-trinh', g);
   }
+  // hai cột trên máy tính: trái là việc cần làm ngay, phải là lộ trình
+  var trai = el('div', 'gdm-trai'), phai = el('div', 'gdm-phai');
+  [].slice.call(main.children).forEach(function (c) { (c === tab || c === duong ? phai : trai).appendChild(c); });
+  main.appendChild(trai); main.appendChild(phai);
   nhoms.forEach(function (g) { var b = el('button', g, LOAI[g]); b.type = 'button'; b.setAttribute('data-g', g); b.addEventListener('click', function () { ve(g); }); tab.appendChild(b); });
   var nho = get('hoc-hom-nay:lo-trinh'); ve(nhoms.indexOf(nho) >= 0 ? nho : moi.g);
   main.appendChild(el('p', 'gdm-chan', items.length + ' bài · dựng lúc ' + D.built + ' (giờ Việt Nam). Tiến độ chỉ lưu trên máy này.'));
