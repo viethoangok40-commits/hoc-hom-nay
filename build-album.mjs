@@ -39,6 +39,28 @@ function lopPhu(html, ten) { if (GD_CU) return html; const doc = (f) => fs.readF
 const p2 = (n) => String(n).padStart(2, '0');
 const vnNow = () => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Ho_Chi_Minh', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).format(new Date());
 
+// ============================================================ THAY HÌNH 2D BẰNG MÔ HÌNH 3D (chỉ trong lúc dựng, không sửa file bài)
+// templates/may/thay-the.json: khi bài còn khối [MÔ PHỎNG: <cu> …] thì thay bằng khối tháo-lắp <moi>. Câu khẳng định, các dòng "bước" và "nguồn" lấy NGUYÊN từ bài.
+// Số bước của bài khác số bước của mô hình → giữ hình cũ và cảnh báo. Bài đã dán khối mới (hết id cũ) → không làm gì.
+const THAY_FILE = path.join(ROOT, 'templates', 'may', 'thay-the.json');
+const DA_THAY = new Set();
+function thayHinh(src, mdName) {
+  if (!fs.existsSync(THAY_FILE)) return src;
+  let s = src.normalize('NFC').replace(/\r/g, '');
+  for (const r of JSON.parse(fs.readFileSync(THAY_FILE, 'utf8'))) {
+    const a = s.indexOf('[MÔ PHỎNG: ' + r.cu + ' |'); if (a < 0) continue;
+    const ket = '[/MÔ PHỎNG]', b = s.indexOf(ket, a); if (b < 0) continue;
+    const cu = s.slice(a, b).split('\n'), kd = (cu[0].match(/khẳng định: (.*?) \| chức năng:/) || [])[1];
+    const buoc = cu.filter((l) => l.startsWith('- bước:')), nguon = cu.find((l) => l.startsWith('- nguồn:')), mi = mayInfo(r.moi);
+    if (!kd || !nguon || !mi || buoc.length !== mi.nBuoc) { console.warn('  (thay hình: giữ "' + r.cu + '" trong ' + mdName + ' vì khối cũ không khớp mô hình ' + r.moi + ')'); continue; }
+    const moi = ['[MÔ PHỎNG: ' + r.moi + ' | kiểu: tháo-lắp | chỗ: phải | khẳng định: ' + kd + ' | chức năng: giải thích | nhìn: ' + r.nhin + ']', ...r.boPhan, ...buoc,
+      nguon.replace(/;\s*sơ đồ[^;]*$/i, '') + '; mô hình 3D tự dựng', r.gioiHan, ket].join('\n');
+    s = s.slice(0, a) + moi + s.slice(b + ket.length);
+    if (!DA_THAY.has(mdName + r.cu)) { DA_THAY.add(mdName + r.cu); console.log('  thay hình 2D "' + r.cu + '" → mô hình 3D "' + r.moi + '" (' + mdName + ')'); }
+  }
+  return s;
+}
+
 // ============================================================ ĐỌC MARKDOWN
 const SPECIAL = [
   ['tongket', /^tổng kết/i], ['endquiz', /^trắc nghiệm/i], ['dapan', /^đáp án/i], ['doichieu', /^đối chiếu/i],
@@ -1160,7 +1182,7 @@ async function main() {
   const items = [], parsed = []; let failed = 0;
   for (const md of all) {
     try {
-      const A = parseAlbum(fs.readFileSync(md, 'utf8'), md);
+      const A = parseAlbum(thayHinh(fs.readFileSync(md, 'utf8'), path.basename(md)), md);
       const name = pageName(A);
       const mdName = path.basename(md);
       if (A.the.length) console.log(`  thẻ v2 trong ${mdName}: ` + Object.entries(A.the.reduce((o, t) => (o[t.the] = (o[t.the] || 0) + 1, o), {})).map(([k, v]) => k + ' ×' + v).join(', ') + ' → giao diện ' + (A.v3 ? 'v3' : 'v2'));

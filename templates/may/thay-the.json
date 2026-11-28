@@ -1,0 +1,52 @@
+[
+ {
+  "cu": "q15-chien-be-sau-lien-tuc",
+  "moi": "chao-chien-lien-tuc",
+  "nhin": "bấm Chạy, băng chuyền đưa miếng nguyên liệu ngập qua dầu trên lớp gối nước, dòng dầu phía trước đi qua bơm, lọc, trao đổi nhiệt rồi trở lại chảo",
+  "boPhan": [
+   "- bộ phận: Chảo chiên hình hộp chữ nhật | mã: chao | chức năng: Chứa đầy shortening, nơi nguyên liệu ngập trong dầu (tr.259–260). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Băng chuyền | mã: bangchuyen | chức năng: Chuyển động tuần hoàn đưa nguyên liệu vào và tháo sản phẩm ra (tr.260). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lớp gối nước | mã: goinuoc | chức năng: Nằm trên đáy chảo, dưới lớp dầu: tiết kiệm dầu phải bơm vào và hạn chế hư hỏng chất béo (tr.260). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thiết bị trao đổi nhiệt | mã: traodoi | chức năng: Gia nhiệt shortening, dạng bản mỏng hoặc ống lồng (tr.259–260). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bộ lọc | mã: loc | chức năng: Lọc tạp chất cơ học khỏi dầu tháo ra (tr.260). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bơm | mã: bom | chức năng: Bơm dầu vào chảo và tháo dầu liên tục (tr.259–260). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo và không vẽ theo hình 2.1.18.2 (chữ trên hình trong bản OCR không đọc rõ): kích thước, đường ống, vị trí bơm, lọc, thiết bị trao đổi nhiệt là cách vẽ của album; không vẽ cửa nạp dầu, cửa thoát nước, bộ phận phun. Màu miếng nguyên liệu chỉ để thấy chiều đi. Không có số liệu nhiệt độ dầu, tốc độ băng chuyền hay lưu lượng bơm. Cần kiểm tra: slide của cô có hình thiết bị này và có chú thích số không."
+ },
+ {
+  "cu": "q9-chan-tang-soi",
+  "moi": "chan-tang-soi",
+  "nhin": "bấm Chạy, mũi tên chất lưu đi từ dưới lên qua đáy đục lỗ và các miếng nguyên liệu từ nằm đáy chuyển sang lơ lửng, đảo trộn",
+  "boPhan": [
+   "- bộ phận: Buồng đứng | mã: buong | chức năng: Chứa nguyên liệu (kiến thức thêm). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Miếng nguyên liệu | mã: nguyenlieu | chức năng: Lơ lửng và đảo trộn như đang sôi (kiến thức thêm). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đáy phân phối | mã: day | chức năng: Cho dòng chất lưu đi qua (kiến thức thêm). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dòng chất lưu nóng | mã: dong | chức năng: Đi từ dưới lên qua đáy, nâng các miếng nguyên liệu (kiến thức thêm). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mô hình nguyên lý do album vẽ, không phải số đo; slide không có hình hay chú thích của thiết bị này. Hình dạng buồng, đáy, hộp gió, miếng nguyên liệu và độ cao lơ lửng là cách vẽ. Không nêu tốc độ dòng, nhiệt độ hay thời gian. Cần kiểm tra: tác nhân gia nhiệt (nước hay khí) và nguyên lý cô giảng."
+ },
+ {
+  "cu": "q12-ghep-mi-con-lan",
+  "moi": "ghep-mi-con-lan",
+  "nhin": "con lăn cuộn 1 rồi con lăn cuộn 2 tiến vào mép hộp đang quay, mặt cắt phóng to bên phải cho thấy mép nắp và vành thân cuộn dần",
+  "boPhan": [
+   "- bộ phận: Thân hộp | mã: hop | chức năng: Vành thân hộp móc vào mép nắp (đọc từ hình mặt cắt, slide 24). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nắp | mã: nap | chức năng: Đặt lên miệng hộp (slide 24). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Con lăn ép | mã: lanep | chức năng: Nắp tì vào khi cho vào máy ghép (hình 1, slide 24). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Con lăn cuộn 1 | mã: cuon1 | chức năng: Cuộn mép nắp và vành thân hộp móc vào nhau (slide 24; việc móc vào nhau đọc từ hình). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Con lăn cuộn 2 | mã: cuon2 | chức năng: Ép chặt mối ghép (cách đọc hình của album). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: hình dạng con lăn và rãnh, vị trí con lăn ép, việc hộp quay trên mâm, số lớp kim loại, đường cong của mặt cắt phóng to là cách vẽ của album. Không mô phỏng máy ghép mí bán tự động tám bộ phận. Cần kiểm tra: cô giảng vai trò khác nhau của con lăn cuộn 1 và 2 thế nào; hộp hay con lăn quay."
+ },
+ {
+  "cu": "vo-hydrat-hoa",
+  "moi": "vo-hydrat-hoa-ion",
+  "nhin": "xoay mô hình: quanh Na⁺ các quả đỏ (O) quay vào trong, quanh Cl⁻ một quả trắng (H) của mỗi phân tử quay vào trong",
+  "boPhan": [
+   "- bộ phận: Ion Na⁺ | mã: na | chức năng: Ion dương, hút đầu O (δ−) của nước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Ion Cl⁻ | mã: cl | chức năng: Ion âm, hút đầu H (δ+) của nước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phân tử nước | mã: nuoc | chức năng: Bao quanh từng ion với đầu trái dấu hướng vào, tạo vỏ hydrat hóa giữ các ion rời nhau. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: mỗi ion vẽ sáu phân tử nước (Kuna nêu thường khoảng sáu) xếp theo sáu hướng đều nhau cho dễ nhìn; mẩu tinh thể 2×2×2 là tượng trưng; bán kính, khoảng cách, đường đi không đúng tỉ lệ; nước thật liên tục đổi chỗ. Hình không cho biết tốc độ tan."
+ }
+]
