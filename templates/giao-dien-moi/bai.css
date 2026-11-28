@@ -100,3 +100,16 @@ nav.toc li:last-child a:not(.done)::before{content:"≡"}
   .quiz .q>p,.quiz .q>.fb,.quiz .q>textarea,.quiz .q>details,.quiz .q>label{grid-column:1/-1}
   .sim .tl ol.tlbp{columns:2;column-gap:36px}.sim .tl ol.tlbp li{break-inside:avoid}
 }
+/* ===== sơ đồ hoạt hình: thẻ màu có chiều sâu, bước đang học nổi lên (bai.js tô màu theo bước) ===== */
+.sim .hh .stage{background:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--accent) 14%,var(--panel)),var(--bg) 78%);border-radius:18px;padding:18px;max-width:880px}
+.sim .hh .stage svg{margin:0 auto}
+.gdm-sd rect.gdm-khoi,.gdm-sd circle.gdm-khoi,.gdm-sd ellipse.gdm-khoi,.gdm-sd path.gdm-khoi,.gdm-sd polygon.gdm-khoi{fill:color-mix(in srgb,var(--gm) 24%,var(--panel));stroke:var(--gm);stroke-width:2.5;filter:drop-shadow(0 4px 0 color-mix(in srgb,var(--gm) 55%,#000)) drop-shadow(0 10px 10px rgba(0,0,0,.22))}
+.gdm-sd .gdm-net{stroke:var(--gm)}
+.gdm-sd .gdm-mui{fill:var(--gm)}
+.gdm-sd [data-buoc]{transition:opacity .3s}
+.gdm-sd [data-buoc].gdm-cu{opacity:.72}
+.gdm-sd [data-buoc].gdm-nay .gdm-khoi{stroke-width:4}
+@media (prefers-reduced-motion:no-preference){
+  .gdm-sd [data-buoc].gdm-nay{animation:gdm-noi .5s cubic-bezier(.2,1.5,.4,1);transform-box:fill-box;transform-origin:center}
+}
+@keyframes gdm-noi{from{transform:translateY(14px) scale(.96)}to{transform:none}}

@@ -86,14 +86,45 @@
     var q = view.querySelector('section.quiz'); if (q && q.gdmPhim && q.gdmPhim(e.key)) e.preventDefault();
   });
 
+  /* sơ đồ hoạt hình: tô mỗi bước một màu, khối rỗng thành thẻ nổi; chỉ đổi cách vẽ, không đổi chữ hay hình dạng.
+     Bước đang học = nhóm data-buoc lớn nhất đang hiện. */
+  var MAU = ['#4C8DFF', '#FF8A3D', '#2FB67C', '#B07CFF', '#F2556B', '#E0B02F', '#27B3C9'];
+  function soDo(hh) {
+    var svg = hh.querySelector('.stage svg'); if (!svg) return;
+    var nhom = [].slice.call(svg.querySelectorAll('[data-buoc]')); if (!nhom.length) return;
+    svg.classList.add('gdm-sd');
+    // khung = không tô, hoặc tô rất nhạt bằng currentColor
+    function rong(n) { var f = n.getAttribute('fill'), o = parseFloat(n.getAttribute('fill-opacity')); return f === 'none' || f === 'transparent' || (f === 'currentColor' && o <= 0.4); }
+    nhom.forEach(function (g) {
+      g.style.setProperty('--gm', MAU[(+g.getAttribute('data-buoc') - 1) % MAU.length]);
+      [].forEach.call(g.querySelectorAll('rect,circle,ellipse,polygon,path,line,polyline'), function (n) {
+        var tag = n.tagName.toLowerCase(), net = n.getAttribute('stroke') === 'currentColor';
+        if ((tag === 'rect' || tag === 'ellipse' || tag === 'circle') && rong(n) && net) {
+          var w = +(n.getAttribute('width') || 99), h = +(n.getAttribute('height') || 99), r = +(n.getAttribute('r') || n.getAttribute('rx') || 99);
+          if (tag === 'rect' ? (w >= 30 && h >= 22) : r >= 12) { n.classList.add('gdm-khoi'); n.style.fillOpacity = 1; if (tag === 'rect') n.setAttribute('rx', Math.max(12, +n.getAttribute('rx') || 0)); return; }
+        }
+        if (tag === 'polygon' && n.getAttribute('fill') === 'currentColor') n.classList.add('gdm-mui');
+        else if (net) n.classList.add('gdm-net');
+      });
+    });
+    function lamNoi() {
+      var hien = nhom.filter(function (g) { return g.style.display !== 'none'; }), lon = 0;
+      hien.forEach(function (g) { lon = Math.max(lon, +g.getAttribute('data-buoc')); });
+      nhom.forEach(function (g) { var n = +g.getAttribute('data-buoc'); g.classList.toggle('gdm-nay', n === lon); g.classList.toggle('gdm-cu', n < lon && lon > 1); });
+    }
+    new MutationObserver(lamNoi).observe(svg, { subtree: true, attributes: true, attributeFilter: ['style'] });
+    lamNoi();
+  }
+
   var dang = false;
   function ap() {
     if (dang) return; dang = true;
     [].forEach.call(view.querySelectorAll('section.quiz:not([data-gdm])'), function (s) { s.setAttribute('data-gdm', '1'); quiz(s); });
     var tom = view.querySelector('section.tom:not([data-gdm])'); if (tom) { tom.setAttribute('data-gdm', '1'); mucNam(tom); }
     if (!view.querySelector('.gdm-hero') && view.querySelector('section.hook:not(.rv)') && /^(#\/?(cover)?)?$/.test(location.hash || '')) moDau();
+    [].forEach.call(view.querySelectorAll('.sim .hh:not([data-gdm])'), function (h) { h.setAttribute('data-gdm', '1'); soDo(h); });
     dang = false;
   }
-  new MutationObserver(ap).observe(view, { childList: true });
+  new MutationObserver(ap).observe(view, { childList: true, subtree: true });
   ap();
 })();
