@@ -85,3 +85,18 @@ nav.toc li:first-child a:not(.done)::before{content:"▶"}
 nav.toc li:nth-last-child(2) a:not(.done)::before{content:"↻"}
 nav.toc li:last-child a:not(.done)::before{content:"≡"}
 #view .btnrow.gdm-thua{display:none}
+/* ===== máy tính là màn hình chính ===== */
+.gdm-phim{font-size:14px;color:var(--muted);margin:10px 0 0}
+.gdm-phim kbd{font:inherit;font-size:12px;font-weight:700;border:1px solid var(--line);border-bottom-width:3px;border-radius:6px;padding:0 6px;background:var(--panel)}
+@media (max-width:900px){.gdm-phim{display:none}}
+@media (min-width:1100px){
+  .wrap{max-width:1560px;grid-template-columns:300px minmax(0,1fr)}
+  main{padding:24px 48px 80px}
+  main>.bar,main>.prog,#view{max-width:1160px;margin-left:auto;margin-right:auto}
+  .khoi{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px;padding:28px 32px}
+  .khoi.solo{grid-template-columns:minmax(0,1fr)}
+  .khoi.solo p,.khoi.solo li{max-width:80ch}
+  .quiz .q:not(.gdm-an){display:grid;grid-template-columns:1fr 1fr;column-gap:14px;align-items:stretch}
+  .quiz .q>p,.quiz .q>.fb,.quiz .q>textarea,.quiz .q>details,.quiz .q>label{grid-column:1/-1}
+  .sim .tl ol.tlbp{columns:2;column-gap:36px}.sim .tl ol.tlbp li{break-inside:avoid}
+}
