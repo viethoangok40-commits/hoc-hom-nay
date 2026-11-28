@@ -10,7 +10,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [ ] CNTP-Ngay04 2.1 `q4-xuong-ca-ca-phe` — Sơ đồ xương cá xếp nguyên nhân vào các nhánh chính rồi nối tới quả là vấn đề cần giải quyết
 - [ ] CNTP-Ngay04 3.1 `q4-thap-haccp-prp` — Hình tháp của slide đặt HACCP trên chương trình tiên quyết gồm GMP và SSOP còn GFSI liệt kê sáu chương trình
 - [ ] CNTP-Ngay04 4.2 `q4-phan-luong-mot-chieu` — Mục 3.3.3 chia kiểm soát quá trình thành năm nhóm và ngăn ô nhiễm chéo bằng phân luồng một chiều từ vùng bẩn sang vùng sạch
-- [ ] CNTP-Ngay05 2.3 `q5-chan-hoi-nuoc` — Hệ thống chần hơi nước đưa nguyên liệu qua bảy bộ phận theo thứ tự 5, 1, 2, 3, 4 rồi ra cửa 7
+- [x] CNTP-Ngay05 2.3 `q5-chan-hoi-nuoc` — Hệ thống chần hơi nước đưa nguyên liệu qua bảy bộ phận theo thứ tự 5, 1, 2, 3, 4 rồi ra cửa 7 → chan-hoi-duong-ham
 - [ ] CNTP-Ngay05 3.4 `q5-nhiet-do-tam` — Nhiệt độ thanh trùng cần theo dõi là nhiệt độ tâm sản phẩm chứ không phải nhiệt độ của hơi hay nước nóng
 - [ ] CNTP-Ngay09 3.1 `q9-chan-ngam-phun` — Chần bằng nước nóng có hai cách là ngâm trong nước chần và phun nước chần lên bề mặt
 - [ ] CNTP-Ngay09 3.4 `q9-ong-xoan-nam-ngang` — Thiết bị gia nhiệt dạng ống xoắn nằm ngang dùng để đun nóng rau quả đã nghiền xé và nước quả
@@ -28,13 +28,13 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [ ] CNTP-Ngay16 3.3 `q16-prp-oprp-ccp` — CCP cũng kiểm soát mối nguy đáng kể nhưng có giới hạn tới hạn đo được và khi mất kiểm soát thì sản phẩm được xử lý theo cách đã định sẵn
 - [ ] CNTP-Ngay16 4.2 `q16-truoc-trong-sau` — Validation làm trước, giám sát làm trong lúc chạy và thẩm tra làm sau nên ba việc trả lời ba câu hỏi khác nhau
 - [ ] CNTP-Ngay17 4.2 `q17-sau-giai-doan-lanh-dong` — Nhiệt độ tâm khi lạnh đông đi qua sáu đoạn AS quá lạnh, SB tăng lên điểm lạnh đông, BC tạo phần lớn đá, CD tăng tới điểm eutectic, DE kết thúc và EF giảm tới nhiệt độ thiết bị
-- [ ] D006 2.1 `nacl-chuyen-electron` — Natri nhường, clo nhận: liên kết ion
+- [x] D006 2.1 `nacl-chuyen-electron` — Natri nhường, clo nhận: liên kết ion → lien-ket-ion-nacl
 - [ ] D006 3.2 `lien-ket-hydro` — Trong nước lỏng liên kết hydro liên tục hình thành và đứt
 - [ ] D007 1.2 `nuoc-bi-nhot` — Nước bị nhốt không bị hút chặt, chỉ bị giam trong cấu trúc
 - [ ] D010 2.1 `ban-do-on-dinh` — Mỗi loại phản ứng có một đường riêng trên bản đồ
 - [ ] D010 4.2 `hang-rao` — Nhiều rào nhỏ có thể hiệp đồng hơn một rào lớn
 - [ ] D011 2.3 `dong-phan-hexose` — Glucose, galactose và fructose cùng C6H12O6 nên là đồng phân của nhau
-- [ ] D011 4.1 `dong-vong-glucose` — Glucose đóng vòng khi nhóm OH ở C5 tấn công nhóm aldehyde ở C1
+- [x] D011 4.1 `dong-vong-glucose` — Glucose đóng vòng khi nhóm OH ở C5 tấn công nhóm aldehyde ở C1 → glucose-dong-vong
 - [ ] D012 1.2 `ngung-tu-glycoside` — Nối hai đường đơn là phản ứng mất nước; chiều ngược lại là thủy phân
 - [ ] D012 3.2 `phan-biet-duong-khu` — Maltose và lactose còn một carbon anomer tự do còn sucrose đã dùng cả hai
 - [ ] D013 3.1 `amylose-amylopectin-nhanh` — Amylopectin có chuỗi chính α-1,4 và các nhánh nối bằng liên kết α-1,6
