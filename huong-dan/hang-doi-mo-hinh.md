@@ -117,7 +117,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [x] Nhiệm vụ bất ngờ trong lúc học, lấy nội dung các bài đã học trên máy đó; bỏ qua được
 - [x] Trò: trả lời nhanh, ghép đôi, sắp thứ tự, chọn hình (ảnh chụp mô hình 3D)
 - [x] Đấu trường ôn tập ở trang chủ; câu sai quay lại sớm hơn (ôn giãn cách)
-- [ ] Thêm kiểu trò: điền khuyết thuật ngữ từ tu-dien, đúng/sai nhanh có tính giờ; thử thách tuần
+- [x] Điền khuyết thuật ngữ từ tu-dien, đúng/sai tính giờ 60 giây, thử thách tuần (01/12)
 
 ## E. Giao diện
 - Ưu tiên MÁY TÍNH (điện thoại chỉ cần không hỏng). Người dùng chê hình phẳng, giao diện chán; tham khảo cách làm của các app học.

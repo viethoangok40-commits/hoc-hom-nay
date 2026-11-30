@@ -42,7 +42,14 @@ function gomNgan(v3) {
   const quiz = [], mh = [];
   (v3.chapters || []).forEach((c, ci) => (c.extras || []).forEach((e) => { if (e.k === 'quiz') (e.qs || []).forEach((q, k) => { if (q.loai === 'trac-nghiem' && q.ans >= 0 && q.opts.length >= 2) quiz.push({ id: e.id + ':' + k, c: ci, q: q.q, o: q.opts, a: q.ans, v: q.expl || '' }); }); }));
   (v3.chapters || []).forEach((c, ci) => (function w(o) { if (!o || typeof o !== 'object') return; if (o.k === 'mo-phong' && o.tl) { mh.push({ id: o.tl.id, c: ci, ten: tenMoHinh(o.tl.id), bp: o.tl.bp.map((b) => [b.ten, b.chuc]), buoc: o.tl.buoc }); return; } for (const v of Object.values(o)) w(v); })(c));
-  return { quiz, mh };
+  const tn = [];
+  (v3.chapters || []).forEach((c, ci) => { for (const ma of new Set([...JSON.stringify(c).matchAll(/data-tu=\\?"([a-z0-9-]+)/g)].map((m) => m[1]))) tn.push({ c: ci, ma }); });
+  return { quiz, mh, tn };
+}
+// Thuật ngữ cho trò "điền khuyết": tên và dòng "Ngắn" lấy NGUYÊN từ tu-dien (chỉ bỏ dấu đánh dấu); mục có công thức thì bỏ.
+function gomThuatNgu(ds) {
+  const dung = new Set(ds.flatMap((b) => b.tn.map((x) => x.ma))), sach = (s) => stripT(s).replace(/\*\*?|`/g, '').trim();
+  return [...TD.terms.values()].filter((T) => dung.has(T.ma) && T.ngan && !/\$/.test(T.ngan)).map((T) => ({ ma: T.ma, ten: sach(T.ten), khac: [T.anh, ...T.khac].filter(Boolean).map(sach), ngan: sach(T.ngan) }));
 }
 function lopPhu(html, ten) { if (GD_CU) return html; const doc = (f) => fs.readFileSync(path.join(ROOT, 'templates', 'giao-dien-moi', f), 'utf8'); const js = (f) => '<script>' + doc(f).replace(/<\/script/gi, '<\\/script') + '</script>'; return html.replace('</body>', () => '<style>' + doc(ten + '.css') + doc('tro-choi.css') + '</style>' + js(ten + '.js') + js('tro-choi.js') + '</body>'); }
 const p2 = (n) => String(n).padStart(2, '0');
@@ -310,8 +317,8 @@ function theQuiz(lines) {
   for (const l of lines) {
     const mq = l.match(/^\s*(\d+)\.\s+(.*)$/), mo = l.match(/^\s+[-*]\s+([A-F])[.)]\s*(.*)$/), mk = l.match(/^\s+[-*]\s+(đáp|vì sao)\s*:\s*(.*)$/i);
     if (mq) {
-      const tl = /^\[\s*TỰ LUẬN\s*\]\s*/i.test(mq[2]), a = theArgs(mq[2].replace(/^\[\s*TỰ LUẬN\s*\]\s*/i, ''));
-      q = { loai: tl ? 'tu-luan' : 'trac-nghiem', q: a.main, opts: [], ans: -1, expl: '', mau: a.kv['mau'] || '' }; qs.push(q);
+      const tl = /^\[\s*TỰ LUẬN\s*\]\s*/i.test(mq[2]), [dau, ...duoi] = mq[2].replace(/^\[\s*TỰ LUẬN\s*\]\s*/i, '').split('|'), a = theArgs(duoi.join('|')); // đoạn đầu luôn là câu hỏi (kể cả "Hồ hóa là:")
+      q = { loai: tl ? 'tu-luan' : 'trac-nghiem', q: [dau.trim(), a.main].filter(Boolean).join(' | '), opts: [], ans: -1, expl: '', mau: a.kv['mau'] || '' }; qs.push(q);
     } else if (q && mo) q.opts.push(mo[2].trim());
     else if (q && mk) { if (/^đáp/i.test(mk[1])) q.ans = 'ABCDEF'.indexOf(mk[2].trim().charAt(0).toUpperCase()); else q.expl = mk[2].trim(); }
   }
@@ -1269,10 +1276,10 @@ async function main() {
   // danh sách mới nhất cho các trang bài (trang bài đọc file này; mở offline thì dùng danh sách nhúng sẵn)
   fs.writeFileSync(path.join(OUT, 'bai', 'danh-sach.json'), JSON.stringify({ items, built: vnNow() }), 'utf8');
   const ngan = items.map((it) => { const g = NGAN.get(it.f.slice(4)); return g && { code: it.code, f: it.f, ten: it.topic || it.title, ngay: it.date, nhom: it.nhom, ...g }; }).filter(Boolean);
-  fs.writeFileSync(path.join(OUT, 'nhiem-vu.json'), JSON.stringify({ bai: ngan }), 'utf8');
+  fs.writeFileSync(path.join(OUT, 'nhiem-vu.json'), JSON.stringify({ bai: ngan, tn: gomThuatNgu(ngan) }), 'utf8');
   const anhMay = path.join(ROOT, 'templates', 'may', 'anh'); // ảnh chụp mô hình cho trò "chọn hình"
   if (fs.existsSync(anhMay)) fs.cpSync(anhMay, path.join(OUT, 'may', 'anh'), { recursive: true });
-  console.log(`Ngân hàng trò chơi: ${ngan.reduce((a, b) => a + b.quiz.length, 0)} câu trắc nghiệm, ${ngan.reduce((a, b) => a + b.mh.length, 0)} mô hình → nhiem-vu.json`);
+  console.log(`Ngân hàng trò chơi: ${ngan.reduce((a, b) => a + b.quiz.length, 0)} câu trắc nghiệm, ${ngan.reduce((a, b) => a + b.mh.length, 0)} mô hình, ${gomThuatNgu(ngan).length} thuật ngữ → nhiem-vu.json`);
   let home = fs.readFileSync(HOME_TPL, 'utf8');
   home = home.replace('__FONTS__', () => fontCss()).replace('__DATA__', () => jsonForScript({ items, built: vnNow() }));
   fs.writeFileSync(path.join(OUT, 'index.html'), lopPhu(home, 'chu'), 'utf8');

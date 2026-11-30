@@ -34,3 +34,12 @@ button.tc-vao{background:#FFD84D;color:#2A1B00;border:0;border-bottom:4px solid 
 .tc-bao b{font-size:18px}.tc-bao p{margin:6px 0 12px;color:#EDE6FF}.tc-bao div{display:flex;flex-wrap:wrap;gap:8px}
 .tc-bao button:not(.tc-vao){background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:12px;min-height:44px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
 @media (max-width:700px){.tc-chon,.tc-ghep{grid-template-columns:1fr}.tc-bao{right:16px;top:12px}}
+.tc-the .tc-phu{width:100%;margin-top:10px;min-height:46px;background:rgba(255,255,255,.14);color:#fff;border:2px solid rgba(255,255,255,.35);border-radius:14px;font:inherit;font-weight:700;cursor:pointer}
+.tc-tuan{margin-top:16px;border-top:1px solid rgba(255,255,255,.25);padding-top:12px}.tc-tuan h3{margin:0 0 8px;font-size:16px}.tc-muc{margin-bottom:10px;font-size:14px}.tc-muc>div{display:flex;justify-content:space-between;gap:8px}
+.tc-muc progress{-webkit-appearance:none;appearance:none;width:100%;height:10px;border:0;border-radius:6px;overflow:hidden;background:rgba(255,255,255,.18)}.tc-muc progress::-webkit-progress-bar{background:rgba(255,255,255,.18)}.tc-muc progress::-webkit-progress-value{background:#FFD84D}.tc-muc progress::-moz-progress-bar{background:#FFD84D}
+.tc-tuan small{font-size:12px;color:#EDE6FF}
+.tc-khuyet{margin:0 0 14px;padding:14px 18px;border:2px dashed var(--v);border-radius:16px;font-size:18px;line-height:1.6}.tc-khuyet>b{color:#7C52E0}.tc-khuyet small{display:block;font-size:13px;color:var(--m)}
+.tc-gio{height:12px;border-radius:8px;background:var(--v);overflow:hidden}.tc-gio i{display:block;height:100%;background:#7C52E0}.tc-gio.gap i{background:var(--no)}
+.tc-gio-so{display:flex;justify-content:space-between;margin:6px 0 12px;font-size:14px;color:var(--m)}
+.tc-chop{margin-top:12px;border-radius:14px;padding:10px 16px;font-weight:800}.tc-chop.dung{background:var(--okn)}.tc-chop.sai{background:var(--non)}
+.tc-pa{list-style:upper-alpha;margin:6px 0;padding-left:24px}.tc-pa li.dung{font-weight:700;color:var(--ok)}
