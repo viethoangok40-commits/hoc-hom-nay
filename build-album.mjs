@@ -64,6 +64,7 @@ function thayHinh(src, mdName) {
   if (!fs.existsSync(THAY_FILE)) return src;
   let s = src.normalize('NFC').replace(/\r/g, '');
   for (const r of JSON.parse(fs.readFileSync(THAY_FILE, 'utf8'))) {
+    if (r.them) { s = chenHinh(s, r, mdName); continue; }
     const a = s.indexOf('[MÔ PHỎNG: ' + r.cu + ' |'); if (a < 0) continue;
     const ket = '[/MÔ PHỎNG]', b = s.indexOf(ket, a); if (b < 0) continue;
     const cu = s.slice(a, b).split('\n'), kd = (cu[0].match(/khẳng định: (.*?) \| chức năng:/) || [])[1];
@@ -75,6 +76,26 @@ function thayHinh(src, mdName) {
     if (!DA_THAY.has(mdName + r.cu)) { DA_THAY.add(mdName + r.cu); console.log('  thay hình 2D "' + r.cu + '" → mô hình 3D "' + r.moi + '" (' + mdName + ')'); }
   }
   return s;
+}
+
+// Mục "them": { them: { bai: "CNTP-Ngay18", canh: "2.1" } } — CHÈN khối tháo-lắp vào cảnh chưa có hình (chỉ lúc dựng). Khẳng định = nguyên tiêu đề cảnh.
+// Chèn trước dòng "- Nhớ:" của cảnh. Cảnh không còn, đã có mô phỏng/đúng id, hoặc số bước lệch mô hình → không chèn và cảnh báo.
+function chenHinh(s, r, mdName) {
+  if (!mdName.startsWith(r.them.bai + '_') && !mdName.startsWith(r.them.bai + '-')) return s;
+  if (s.includes('[MÔ PHỎNG: ' + r.moi + ' |')) return s;
+  const bo = (ly) => { console.warn('  (chèn hình: bỏ "' + r.moi + '" trong ' + mdName + ' vì ' + ly + ')'); return s; };
+  const dong = s.split('\n'), dau = dong.findIndex((l) => l.startsWith('### Cảnh ' + r.them.canh + ' '));
+  if (dau < 0) return bo('không thấy Cảnh ' + r.them.canh);
+  let het = dau + 1; while (het < dong.length && !/^(##|---|\[(VÍ DỤ GIẢI|TỰ GIẢI THÍCH|QUIZ|TÓM|HỎI TRƯỚC))/.test(dong[het])) het++;
+  const canh = dong.slice(dau, het), mi = mayInfo(r.moi);
+  if (canh.some((l) => l.startsWith('[MÔ PHỎNG:'))) return bo('cảnh đã có mô phỏng');
+  if (!mi || r.buoc.length !== mi.nBuoc) return bo('số bước không khớp mô hình');
+  const khang = stripT(dong[dau].replace(/^### Cảnh [\d.]+\s*[–-]\s*/, '')).replace(/\|/g, '/').trim();
+  let cho = canh.findIndex((l) => /^- Nhớ:/.test(l)); if (cho < 0) cho = canh.length;
+  const khoi = ['[MÔ PHỎNG: ' + r.moi + ' | kiểu: tháo-lắp | chỗ: phải | khẳng định: ' + khang + ' | chức năng: giải thích | nhìn: ' + r.nhin + ']', ...r.boPhan, ...r.buoc, r.nguon, r.gioiHan, '[/MÔ PHỎNG]'];
+  dong.splice(dau + cho, 0, ...khoi);
+  if (!DA_THAY.has(mdName + r.moi)) { DA_THAY.add(mdName + r.moi); console.log('  chèn mô hình 3D "' + r.moi + '" vào Cảnh ' + r.them.canh + ' (' + mdName + ')'); }
+  return dong.join('\n');
 }
 
 // ============================================================ ĐỌC MARKDOWN

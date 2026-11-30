@@ -123,5 +123,80 @@
    "- bộ phận: Thẩm thấu nghịch | mã: thamthau | chức năng: Dựa trên chênh lệch nồng độ hai bên màng bán thấm (slide); dùng áp suất đẩy nước qua màng là kiến thức thêm. | vì sao ở đó: Cần kiểm tra"
   ],
   "gioiHan": "- giới hạn: Ba bình do album vẽ, không phải hình slide; số hạt, mức dịch, tinh thể đá, màng và pittông là cách vẽ; không có số liệu nhiệt độ, áp suất hay hiệu suất. Đá vẽ là tinh khiết hoàn toàn; thật thì đá có thể giữ lại một phần chất tan (Cần kiểm tra). Kiến thức nền: Deshpande 1984; IFT. Cần kiểm tra: cô giải thích thẩm thấu nghịch thế nào."
+ },
+ {
+  "cu": "q18-dong-cham-gian-bao",
+  "moi": "te-bao-dong-cham",
+  "nhin": "bấm Chạy, tinh thể đá mọc ở khoảng giữa hai tế bào, mũi tên nước đi ra khỏi tế bào, tế bào co lại; cuối cùng đá tan mà tế bào không trương trở lại",
+  "boPhan": [
+   "- bộ phận: Tế bào | mã: tebao | chức năng: Mất nước dần, nồng độ chất hòa tan bên trong tăng, biến dạng và giảm thể tích; khi rã đông không trương trở lại (tr.282). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Gian bào | mã: gianbao | chức năng: Khoảng trống nằm giữa các tế bào; khi lạnh đông chậm, tinh thể đá phát triển ở đây (tr.281–282). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tinh thể đá | mã: da | chức năng: Phát triển ở gian bào và làm biến dạng hoặc phá vỡ các tế bào liền kề (tr.282). | vì sao ở đó: Giáo trình tr.282: đông chậm thì tinh thể đá phát triển ở các gian bào.",
+   "- bộ phận: Dòng nước | mã: nuoc | chức năng: Nước trong tế bào khuếch tán đến tinh thể đá (tr.282). | vì sao ở đó: Áp suất hơi riêng phần trên bề mặt tinh thể thường thấp hơn trong tế bào (tr.282)."
+  ],
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo và không vẽ theo hình 2.1.21.3 (hình trong bản OCR không xem được): hai tế bào, hình dạng và số tinh thể, mũi tên nước, mức co và vũng nước sau rã đông là cách vẽ của album. Không vẽ trường hợp thành tế bào bị rách. Cần kiểm tra: slide của cô có dùng hình này không."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay18",
+   "canh": "2.4"
+  },
+  "moi": "dong-nhanh-dong-cham",
+  "nhin": "bấm Chạy, hai khối mô giống nhau cùng đông: bên đông chậm đá lớn lên ở gian bào và tế bào co lại, bên đông nhanh nhiều tinh thể nhỏ hình thành gần như cùng lúc và tế bào ít đổi hình",
+  "boPhan": [
+   "- bộ phận: Mô đông chậm | mã: cham | chức năng: Tế bào mất nước, giảm thể tích và biến dạng (tr.282). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mô đông nhanh | mã: nhanh | chức năng: Chênh lệch áp suất riêng phần của hơi nước nhỏ hơn nên cấu trúc tế bào bị phá hủy ít hơn (tr.282). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tinh thể ở gian bào | mã: dalon | chức năng: Khi lạnh đông chậm, tinh thể đá phát triển ở gian bào (tr.282). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tinh thể nhỏ | mã: danho | chức năng: Khi đông nhanh, nước trong và ngoài tế bào đông gần như cùng lúc thành nhiều tinh thể nhỏ (giải thích của album, cần đối chiếu bài giảng). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước rời tế bào | mã: nuoc | chức năng: Khi đông chậm, nước trong tế bào khuếch tán đến tinh thể ở gian bào (tr.282). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Hai khối mô thực vật giống nhau, tế bào còn đầy nước. | vì sao: Trạng thái ban đầu trước khi lạnh đông.",
+   "- bước: 2 | chữ: Đông chậm: đá phát triển ở gian bào và nước rời tế bào. Đông nhanh: nhiều tinh thể nhỏ hình thành cả trong và ngoài tế bào. | vì sao: Vế đông chậm: giáo trình tr.282. Vế đông nhanh: giải thích của album, cần đối chiếu bài giảng.",
+   "- bước: 3 | chữ: Bên đông chậm tế bào co và biến dạng; bên đông nhanh tế bào ít bị phá hơn. Một vài sản phẩm đông nhanh vẫn bị vỡ cấu trúc mô. | vì sao: Giáo trình tr.282 nêu cả hai vế và không nói đó là sản phẩm nào."
+  ],
+  "nguon": "- nguồn: Lê Văn Việt Mẫn và cs. (2011), Công nghệ chế biến thực phẩm, mục 2.1.21, tr.282; đối chiếu thêm tổng quan \"Regulating ice formation for enhancing frozen food quality\" (ScienceDirect, PII S0924224423002224) và Penn State Extension, \"Understanding the Process of Freezing\"; mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: số tế bào, số và cỡ tinh thể, mức co, hai thanh tiến độ không có đơn vị và tỉ lệ thời gian giữa hai bên là cách vẽ của album. Không vẽ ngoại lệ sản phẩm đông nhanh bị vỡ mô vì giáo trình không nêu loại nào và vì sao."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay18",
+   "canh": "2.1"
+  },
+  "moi": "soi-thit-te-bao-thuc-vat",
+  "nhin": "bấm Chạy, tinh thể đá mọc trong hai mẫu: các sợi protein của thịt dạt ra xa nhau, còn bên thực vật có một thành tế bào bị nứt",
+  "boPhan": [
+   "- bộ phận: Sợi protein của thịt | mã: soi | chức năng: Thịt có cấu trúc sợi protein linh động; khi lạnh đông các sợi có xu hướng tách rời nhau chứ không bị phá vỡ (tr.281–282). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tế bào thực vật | mã: thucvat | chức năng: Cấu trúc tế bào có thể bị phá vỡ do tinh thể đá (tr.282). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tinh thể đá | mã: da | chức năng: Sự hình thành tinh thể đá trong khối nguyên liệu làm thay đổi cấu trúc, biến đổi quan trọng nhất của lạnh đông (tr.281). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Trước khi lạnh đông: sợi protein của thịt xếp sát nhau, tế bào thực vật còn nguyên. | vì sao: Trạng thái ban đầu.",
+   "- bước: 2 | chữ: Tinh thể đá hình thành bên trong khối nguyên liệu. | vì sao: Giáo trình tr.281: đây là biến đổi quan trọng nhất vì làm thay đổi cấu trúc.",
+   "- bước: 3 | chữ: Sợi thịt tách rời nhau chứ không bị phá vỡ; tế bào thực vật có thể bị phá vỡ. | vì sao: Giáo trình tr.282."
+  ],
+  "nguon": "- nguồn: Lê Văn Việt Mẫn và cs. (2011), Công nghệ chế biến thực phẩm, mục 2.1.21, tr.281–282; đối chiếu thêm tổng quan \"Regulating ice formation for enhancing frozen food quality\" (ScienceDirect, PII S0924224423002224); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: số sợi, số tế bào, cỡ và chỗ mọc của tinh thể là cách vẽ của album. Chỉ vẽ một thành tế bào nứt để thể hiện chữ \"có thể\"; mức thay đổi thật phụ thuộc kích thước tinh thể và tốc độ lạnh đông."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay18",
+   "canh": "3.1"
+  },
+  "moi": "kich-thuoc-tam-lanh-dong",
+  "nhin": "bấm Chạy, mặt đông tiến từ bề mặt vào trong ba miếng cắt đôi; chấm ở tâm đổi sang xanh khi mặt đông tới: miếng nhỏ trước, hai miếng dày sau, phần mỏng của miếng lệch đông xong khi phần dày còn đang đông",
+  "boPhan": [
+   "- bộ phận: Miếng nhỏ | mã: nho | chức năng: Kích thước càng nhỏ thì thời gian để tâm đạt nhiệt độ mong muốn càng ngắn (tr.283). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Miếng lớn | mã: lon | chức năng: Kích thước lớn hơn nên tâm đạt nhiệt độ mong muốn muộn hơn (tr.283). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Miếng không cân đối | mã: lech | chức năng: Hình dạng càng cân đối thì nhiệt càng đồng đều (tr.283); miếng chỗ dày chỗ mỏng thì phần mỏng đông xong trước (giải thích của album, cần đối chiếu bài giảng). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhiệt rời bề mặt | mã: nhiet | chức năng: Nhiệt đi từ tâm ra bề mặt rồi vào môi trường lạnh (giải thích trong bài, cần đối chiếu bài giảng). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Ba miếng cắt đôi đặt trong môi trường lạnh, nhiệt đi ra qua bề mặt. | vì sao: Diện tích bề mặt truyền nhiệt là phần mặt ngoài nơi nhiệt đi ra (giáo trình tr.283).",
+   "- bước: 2 | chữ: Tâm miếng nhỏ đạt trạng thái đông trước. | vì sao: Giáo trình tr.283: kích thước càng nhỏ thì thời gian để tâm đạt nhiệt độ mong muốn càng ngắn.",
+   "- bước: 3 | chữ: Miếng lớn muộn hơn; ở miếng không cân đối, phần mỏng đông xong trước phần dày. | vì sao: Hình dạng càng cân đối thì nhiệt càng đồng đều (tr.283); ý phần mỏng, phần dày là giải thích của album."
+  ],
+  "nguon": "- nguồn: Lê Văn Việt Mẫn và cs. (2011), Công nghệ chế biến thực phẩm, mục 2.1.21, tr.283; mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, KHÔNG phải lời giải truyền nhiệt: mặt đông được vẽ tiến đều cùng tốc độ từ mọi bề mặt, kể cả đáy. Chỉ đọc thứ tự miếng nào, phần nào đông trước; không đọc tỉ lệ thời gian, nhiệt độ hay bề dày lớp đông."
  }
 ]
