@@ -2,6 +2,69 @@
 
 Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình; xong thì đổi `[ ]` thành `[x]` và ghi id mô hình; không hợp 3D thì đổi thành `[-]` kèm lý do ngắn.
 
+## F. MỐC MỚI (01/12/2026): trung bình 10 mô hình 3D mỗi bài — LÀM MỤC NÀY TRƯỚC các mục A, B, C
+- Chất lượng giữ nguyên: đọc kỹ cảnh → tra nhiều nguồn → vật thể thật (không đám hạt chấm) → xem trên trình duyệt + --nghiem. Không hạ chất lượng cho đủ số.
+- Thứ tự: bài CNTP mới nhất trước, bài D xếp sau (bộ nhớ chung, mục QUY TRÌNH MỚI 01/12). Ngày 18, 16, 14 cũng nằm trong danh sách ưu tiên người dùng nêu cùng D012, D013, D015–D017; trong nhóm D thì làm D012, D013, D015, D016, D017 trước.
+- Mỗi mô hình = một cảnh. Cảnh chưa có hình: thêm mục "them" vào templates/may/thay-the.json (bộ dựng chèn khối lúc dựng, khẳng định lấy nguyên tiêu đề cảnh, không sửa bài trên Drive). Không dựng cho cảnh IELTS.
+- Sau mỗi đợt: cập nhật bảng dưới và báo số mô hình từng bài so với mốc 10. Bài ít cảnh có vật thể/quá trình thật (quản lý chất lượng) có thể không tới 10; ghi rõ, không dựng hình vô nghĩa.
+
+### Ứng viên Ngày 18 (cảnh)
+- [x] 2.1 sợi thịt tách rời, tế bào thực vật có thể vỡ → soi-thit-te-bao-thuc-vat
+- [x] 2.3 đông chậm: đá gian bào hút nước tế bào (thay 2D) → te-bao-dong-cham
+- [x] 2.4 đông nhanh so với đông chậm → dong-nhanh-dong-cham
+- [x] 3.1 kích thước, hình dạng và lúc tâm đóng băng → kich-thuoc-tam-lanh-dong
+- [ ] 1.1 nước thành đá nở thể tích (mạng liên kết hydro)
+- [ ] 1.4 nước nở, chất béo co: bù trừ
+- [ ] 2.2 đá trong tế bào tạo ứng suất lên thành
+- [ ] 3.3 chất hòa tan hạ điểm kết tinh
+- [ ] 3.4 dẫn nhiệt qua nguyên liệu và bao bì
+- [ ] 4.2 đối lưu ở bề mặt (tốc độ gió)
+- [ ] 4.4 mô hình Plank: mặt đá tiến vào tâm
+
+### Ứng viên Ngày 16 (ISO 22000; chỉ làm 3D nếu dễ hiểu hơn sơ đồ)
+- [ ] 2.1 hai vòng PDCA lồng nhau (thay 2D) · 3.1 PRP làm nền môi trường vệ sinh · 3.3 PRP/OPRP/CCP trên một dây chuyền (thay 2D) · 4.2 trước–trong–sau (thay 2D) · 4.3 khắc phục và giữ lô sản phẩm · 4.4 truy xuất và thu hồi lô. Dự kiến không tới 10 nếu không bịa hình.
+
+### Ứng viên Ngày 14
+- [ ] 1.1 nhiệt trở thành hộp (thủy tinh/sắt tây) · 1.2 bốn trường hợp truyền nhiệt (thay 2D) · 1.3 hộp dẹt và hộp cao · 1.4 hộp quay tạo đối lưu · 2.1 nhiệt cao thời gian ngắn · 2.2 pH và thành phần với độ bền nhiệt · 3.1 kho bảo ôn · 3.2 bốn đường gây hỏng do vi sinh vật · 3.3 ba nguyên nhân phồng hộp (thay 2D) · 3.4 phân loại hộp hỏng · 4.1 khâu sai và kiểu hỏng
+
+### Ứng viên D012, D013, D015–D017 (cảnh)
+- D012: 1.1, 1.2 (2D), 2.1, 2.2, 2.3, 2.4, 3.1, 3.2 (2D), 4.1, 4.3
+- D013: 2.1, 2.2, 2.3, 3.1 (2D), 3.2, 3.3, 4.1 (2D), 4.2, 4.3, 1.3
+- D015: 1.1, 1.2, 1.3, 2.1, 2.2 (2D), 2.3, 3.1, 3.2, 4.1, 4.3
+- D016: 1.2, 2.1, 2.2, 2.3, 3.1, 3.2 (2D), 3.3, 3.4, 4.1, 4.2
+- D017: 1.1, 1.2, 1.3, 2.2, 2.3, 2.4, 3.2 (2D), 4.1, 4.3, 4.4
+
+### Bảng số mô hình so với mốc 10 (cập nhật sau mỗi đợt)
+| Bài | Đang có | Còn thiếu |
+|---|---|---|
+| CNTP-Ngay18 | 4 | 6 |
+| CNTP-Ngay16 | 0 | 10 |
+| CNTP-Ngay14 | 0 | 10 |
+| CNTP-Ngay17 | 1 | 9 |
+| CNTP-Ngay15 | 1 | 9 |
+| CNTP-Ngay13 | 0 | 10 |
+| CNTP-Ngay12 | 1 | 9 |
+| CNTP-Ngay11 | 1 | 9 |
+| CNTP-Ngay10 | 4 | 6 |
+| CNTP-Ngay09 | 6 | 4 |
+| CNTP-Ngay05 | 3 | 7 |
+| CNTP-Ngay04 | 0 | 10 |
+| CNTP-Ngay03 | 4 | 6 |
+| CNTP-Ngay02 | 0 | 10 |
+| CNTP-Ngay01 | 3 | 7 |
+| D012 | 0 | 10 |
+| D013 | 0 | 10 |
+| D015 | 0 | 10 |
+| D016 | 0 | 10 |
+| D017 | 0 | 10 |
+| D014 | 1 | 9 |
+| D011 | 1 | 9 |
+| D010 | 1 | 9 |
+| D009 | 1 | 9 |
+| D008 | 3 | 7 |
+| D007 | 3 | 7 |
+| D006 | 4 | 6 |
+
 ## A. Hoạt hình 2D còn lại (37) — thay bằng templates/may/thay-the.json
 - [ ] CNTP-Ngay02 1.2 `q2-qua-trinh-quy-trinh` — Nguyên tắc tiếp cận theo quá trình nói về quá trình trả lời WHAT chứ không phải quy trình trả lời HOW
 - [ ] CNTP-Ngay02 1.3 `q2-pdca-bac-thang` — Cải tiến liên tục là các vòng PDCA lặp lại để nâng chuẩn từ hiện trạng lên chuẩn quốc gia rồi chuẩn quốc tế
