@@ -105,8 +105,8 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [ ] D015 2.2 `thoai-hoa-hai-toc-do` — Amylopectin thoái hóa chậm hơn, kéo dài từ vài ngày đến vài tuần, bên trong khung mà amylose đã dựng
 
 ## B. Cảnh "Cơ chế" chưa có hình (66)
-- [ ] CNTP-Ngay01 1.2 — Ly tâm xử lý bốn loại hỗn hợp và dùng vòng chặn để định mặt phân chia lỏng–lỏng
-- [ ] CNTP-Ngay01 1.3 — Độ nhớt, chênh lệch khối lượng riêng, nhiệt độ, vận tốc và thời gian lưu cùng quyết định hiệu quả tách
+- [x] CNTP-Ngay01 1.2 — Ly tâm xử lý bốn loại hỗn hợp và dùng vòng chặn để định mặt phân chia lỏng–lỏng → vong-chan-mat-phan-chia
+- [x] CNTP-Ngay01 1.3 — Độ nhớt, chênh lệch khối lượng riêng, nhiệt độ, vận tốc và thời gian lưu cùng quyết định hiệu quả tách → yeu-to-tach-ly-tam
 - [ ] CNTP-Ngay01 2.3 — Lọc phục vụ mục đích khai thác và hoàn thiện và chịu ảnh hưởng của ba nhóm yếu tố
 - [ ] CNTP-Ngay01 4.3 — Membrane phục vụ cả bốn mục đích công nghệ: chuẩn bị, khai thác, bảo quản và hoàn thiện
 - [ ] CNTP-Ngay01 5.2 — Dung môi phải thỏa bốn tiêu chí, trong đó nước phổ biến nhất còn hexane dễ cháy
