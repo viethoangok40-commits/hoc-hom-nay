@@ -996,5 +996,117 @@
   ],
   "nguon": "- nguồn: Schiraldi và cs. (2012) (qua Cảnh 5.4); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Không phải số đo: kim chỉ cao thấp tương đối; chấm vi sinh vật chỉ ý khả năng, không khẳng định bánh có vi sinh vật."
+ },
+ {
+  "them": {
+   "bai": "D009",
+   "canh": "1.1"
+  },
+  "moi": "binh-muoi-diem-can-bang",
+  "nhin": "bấm Chạy: mẫu trong bốn bình hút nước đến khi cân bằng, từng chấm vàng hiện ra và nối thành đường",
+  "boPhan": [
+   "- bộ phận: Bình kín | mã: binh | chức năng: Mỗi bình một mức RH. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dung dịch muối | mã: muoi | chức năng: Giữ RH ổn định. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mẫu | mã: mau | chức năng: Đạt độ ẩm cân bằng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hơi nước | mã: hoi | chức năng: RH cao thì độ ẩm cân bằng cao. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đường đẳng nhiệt | mã: duong | chức năng: Nối các điểm cân bằng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Đặt mẫu vào không khí có RH xác định, nhiệt độ không đổi. | vì sao: Bài.",
+   "- bước: 2 | chữ: Chờ đủ lâu thì mẫu đạt độ ẩm cân bằng. | vì sao: Bài.",
+   "- bước: 3 | chữ: Nối các điểm cân bằng được đường đẳng nhiệt. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Pantuso và cs. (2019) (qua Cảnh 1.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Không phải số đo của thực phẩm nào; dung dịch muối bão hòa để tạo RH là kiến thức nền; mức RH và hình dạng đường là cách vẽ."
+ },
+ {
+  "them": {
+   "bai": "D009",
+   "canh": "2.1"
+  },
+  "moi": "vong-tre-hai-nhanh",
+  "nhin": "kéo aw: hai chấm trắng trên hai nhánh và hai mẫu bên phải cho thấy nhánh giải hấp luôn nhiều nước hơn",
+  "boPhan": [
+   "- bộ phận: Nhánh hấp phụ | mã: happhu | chức năng: Khô lên ẩm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhánh giải hấp | mã: giaihap | chức năng: Ẩm xuống khô. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cùng aw | mã: cungaw | chức năng: Hai lượng nước khác nhau. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mẫu hấp phụ | mã: mau1 | chức năng: Ít nước hơn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mẫu giải hấp | mã: mau2 | chức năng: Nhiều nước hơn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Trục | mã: truc | chức năng: aw và lượng nước. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Hấp phụ đi từ khô lên ẩm. | vì sao: Bài.",
+   "- bước: 2 | chữ: Giải hấp đi từ ẩm xuống khô, hai đường tạo vòng trễ. | vì sao: Bài.",
+   "- bước: 3 | chữ: Cùng aw, nhánh giải hấp chứa nhiều nước hơn. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Dai và cs. (2025); Schiraldi và cs. (2012) (qua Cảnh 2.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Đường chữ S sơ đồ, không phải dữ liệu FOS hay inulin và không vẽ các điểm uốn; số hạt chỉ tương đối."
+ },
+ {
+  "them": {
+   "bai": "D009",
+   "canh": "2.3"
+  },
+  "moi": "hai-cach-lam-cung-aw",
+  "nhin": "bấm Chạy: hai dây chuyền cùng đạt một aw, sản phẩm giải hấp nhiều nước hơn và giọt béo sậm màu nhanh hơn",
+  "boPhan": [
+   "- bộ phận: Thêm chất giữ ẩm | mã: giaihap | chức năng: Đi theo giải hấp. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sấy rồi hút ẩm | mã: happhu | chức năng: Đi theo hấp phụ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sản phẩm giải hấp | mã: spgh | chức năng: Nhiều ẩm hơn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sản phẩm hấp phụ | mã: sphp | chức năng: Ít ẩm hơn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Oxy hóa lipid | mã: lipid | chức năng: Nhanh hơn 3–6 lần ở giải hấp. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Hai cách làm cùng đạt một aw. | vì sao: Bài.",
+   "- bước: 2 | chữ: Sản phẩm theo giải hấp chứa nhiều ẩm hơn. | vì sao: Bài.",
+   "- bước: 3 | chữ: Oxy hóa lipid ở đó nhanh hơn, nên phải ghi rõ nhánh. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Labuza (1971), báo cáo NASA (qua Cảnh 2.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Không phải số đo: số hạt, tốc độ đổi màu chỉ minh họa; con số 3–6 lần là của báo cáo cho thực phẩm ẩm trung bình."
+ },
+ {
+  "them": {
+   "bai": "D009",
+   "canh": "3.1"
+  },
+  "moi": "bet-nhieu-lop",
+  "nhin": "kéo aw: lớp thứ nhất phủ dần, các cột chồng cao lên; dòng chữ cảnh báo đổi khi vượt vùng BET khớp tốt",
+  "boPhan": [
+   "- bộ phận: Bề mặt | mã: bemat | chức năng: Nơi hấp phụ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vị trí hấp phụ | mã: vitri | chức năng: Chỗ bám trực tiếp. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lớp thứ nhất | mã: lop1 | chức năng: Thuyết đơn lớp. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Các lớp trên | mã: nhieulop | chức năng: BET mở rộng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hơi nước | mã: hoi | chức năng: Nguồn hấp phụ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vùng áp dụng | mã: vung | chức năng: Chỉ khớp ở aw thấp. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Nước bám lên các vị trí trên bề mặt. | vì sao: Bài.",
+   "- bước: 2 | chữ: BET cho phép chồng nhiều lớp. | vì sao: Bài.",
+   "- bước: 3 | chữ: Mô hình chỉ khớp tốt ở aw thấp. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Pantuso và cs. (2019); Giannakourou và cs. (2026) (qua Cảnh 3.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Hình minh họa giả thiết BET (kiến thức nền); C = 10 chọn để vẽ, không phải số của thực phẩm nào; không đọc số từ hình."
+ },
+ {
+  "them": {
+   "bai": "D009",
+   "canh": "5.1"
+  },
+  "moi": "mang-bao-bi-am-vao",
+  "nhin": "bấm Chạy: nước đi từ ngoài qua màng vào gói, cột aw trong gói dâng nhanh rồi chậm dần; giảm độ thấm màng thì dâng chậm hẳn",
+  "boPhan": [
+   "- bộ phận: Màng bao bì | mã: mang | chức năng: Độ thấm quyết định tốc độ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thực phẩm và khí trong gói | mã: banh | chức năng: aw trong gói. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Không khí ngoài | mã: ngoai | chức năng: aw ngoài. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước qua màng | mã: qua | chức năng: Theo chênh lệch aw. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: aw trong gói | mã: awtrong | chức năng: So với giới hạn. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Nước đi qua màng theo chênh lệch aw hai phía. | vì sao: Bài.",
+   "- bước: 2 | chữ: aw trong gói tăng dần, chậm lại khi chênh lệch nhỏ. | vì sao: Bài.",
+   "- bước: 3 | chữ: Màng thấm ít hơn thì lâu chạm giới hạn hơn. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Giannakourou và cs. (2026) (qua Cảnh 5.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Thời gian nén lại, không có đơn vị; dạng tăng theo hàm mũ ứng với đường đẳng nhiệt gần thẳng; mốc 0,6 là mức bài nêu cho ổn định vi sinh của thực phẩm khô."
  }
 ]
