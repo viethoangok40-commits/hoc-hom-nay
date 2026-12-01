@@ -352,5 +352,124 @@
   ],
   "nguon": "- nguồn: Lê Văn Việt Mẫn và cs. (2011), tr.310 (qua Cảnh 5.1); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: miếng nguyên liệu, hạt và hai cột nồng độ là cách vẽ; không có thời gian, nồng độ hay hiệu suất thật. Ý dòng truyền khối chậm dần là kiến thức nền."
+ },
+ {
+  "cu": "lien-ket-hydro",
+  "moi": "lien-ket-hydro-dong",
+  "nhin": "bấm Chạy: một láng giềng trượt ra làm nét đứt biến mất, phân tử khác đến tạo nét mới, cuối vòng có bốn nét quanh một phân tử",
+  "boPhan": [
+   "- bộ phận: Phân tử nước đang xét | mã: pta | chức năng: O mang δ−, hai H mang δ+. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Láng giềng trượt đi | mã: ptb | chức năng: Trượt ra xa thì liên kết hydro đứt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Láng giềng mới | mã: ptc | chức năng: Gặp phân tử khác thì tạo liên kết mới. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Liên kết hydro | mã: lk | chức năng: H (δ+) của phân tử này hút O (δ−) của phân tử kia. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đủ bốn liên kết | mã: bonlk | chức năng: Một phân tử nối được tối đa 4 phân tử khác. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, khoảng cách và thời gian không theo tỷ lệ; bốn hướng gần tứ diện là kiến thức nền; trong nước thật số liên kết trung bình thường nhỏ hơn 4."
+ },
+ {
+  "them": {
+   "bai": "D006",
+   "canh": "2.2"
+  },
+  "moi": "lien-ket-cong-hoa-tri",
+  "nhin": "bấm Chạy: cặp electron vàng quay giữa hai nguyên tử; so một, hai, ba cặp và cặp bị lệch về oxy",
+  "boPhan": [
+   "- bộ phận: Liên kết đơn | mã: don | chức năng: Dùng chung một cặp electron. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Liên kết đôi | mã: doi | chức năng: Dùng chung hai cặp electron. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Liên kết ba | mã: ba | chức năng: Dùng chung ba cặp electron. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dùng chung lệch O–H | mã: lech | chức năng: Electron bị hút lệch về O nên có điện tích từng phần. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Dùng chung một, hai hoặc ba cặp: liên kết đơn, đôi, ba. | vì sao: Bài.",
+   "- bước: 2 | chữ: Khác liên kết ion: electron vẫn thuộc về cả hai nguyên tử. | vì sao: Bài.",
+   "- bước: 3 | chữ: Dùng chung đều thì không phân cực. | vì sao: Bài.",
+   "- bước: 4 | chữ: Dùng chung không đều, như O–H, thì phân cực. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: OpenStax Biology 2e, mục 2.1 (qua Cảnh 2.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Chỉ vẽ cặp electron dùng chung; H–H, O=O, N≡N là ví dụ kiến thức nền (bài không nêu tên); kích thước và quỹ đạo không theo tỷ lệ thật."
+ },
+ {
+  "them": {
+   "bai": "D006",
+   "canh": "3.3"
+  },
+  "moi": "luc-van-der-waals",
+  "nhin": "kéo khoảng cách: nét lực hút vàng chỉ hiện khi gần; ở cặp dưới, đám electron lệch qua lại và hạt bên cạnh lệch theo",
+  "boPhan": [
+   "- bộ phận: Hai phân tử phân cực | mã: luongcuc | chức năng: Đầu dương phân tử này hút đầu âm phân tử kia. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phân tán London | mã: london | chức năng: Electron chuyển động tạo lưỡng cực tạm thời. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lực hút yếu | mã: hut | chức năng: Chỉ xảy ra khi rất gần nhau. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Đầu dương của phân tử này hút đầu âm của phân tử kia. | vì sao: Bài: lực lưỡng cực–lưỡng cực.",
+   "- bước: 2 | chữ: Electron chuyển động tạo lưỡng cực tạm thời: lực phân tán London. | vì sao: Bài.",
+   "- bước: 3 | chữ: Lực hút yếu, chỉ có khi rất gần nhau. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: OpenStax Biology 2e, mục 2.1; OpenStax Chemistry 2e, mục 10.1 (qua Cảnh 3.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Không phải số đo: khoảng cách không có đơn vị, không so độ bền giữa các loại lực; việc hạt bên cạnh lệch electron theo là kiến thức nền."
+ },
+ {
+  "them": {
+   "bai": "D006",
+   "canh": "4.2"
+  },
+  "moi": "da-noi-mang-thua",
+  "nhin": "so hai ô cùng thể tích: đá có 22 phân tử xếp mạng lục giác còn khoảng trống, nước lỏng có 24 phân tử chen sát; cốc bên phải có khối đá nổi",
+  "boPhan": [
+   "- bộ phận: Đá: mạng lục giác | mã: da | chức năng: Liên kết hydro giữ phân tử trong mạng có vòng lục giác. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Khoảng trống | mã: trong | chức năng: Làm đá kém đặc hơn nước lỏng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước lỏng cùng thể tích | mã: long | chức năng: Phân tử xếp sát hơn đá. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Khối đá nổi | mã: coc | chức năng: Nổi vì kém đặc hơn, không phải vì chứa không khí. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Khi đông, liên kết hydro giữ phân tử trong mạng lục giác. | vì sao: Bài.",
+   "- bước: 2 | chữ: Mạng có nhiều khoảng trống: cùng thể tích, đá ít phân tử hơn. | vì sao: Bài; tỷ lệ 22:24 ứng với mức nở khoảng 9% theo Kuna.",
+   "- bước: 3 | chữ: Đá kém đặc hơn nước lỏng nên nổi, không phải vì có không khí. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: OpenStax Biology 2e, mục 2.2, Hình 2.14; Kuna (qua Cảnh 4.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mạng đá vẽ rút gọn hai lớp, không phải cấu trúc tinh thể đầy đủ; con số 9% bài ghi là mới có một nguồn, cần kiểm tra lại."
+ },
+ {
+  "them": {
+   "bai": "D006",
+   "canh": "5.2"
+  },
+  "moi": "ua-nuoc-ky-nuoc",
+  "nhin": "bấm Chạy: cụm chất phân cực tản ra và được nước bám quanh; giọt dầu bị khuấy rồi gộp lại, nổi lên",
+  "boPhan": [
+   "- bộ phận: Chất phân cực | mã: phancuc | chức năng: Tương tác dễ hoặc tan trong nước: ưa nước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước bám quanh | mã: vo | chức năng: Có chỗ để nước bám vào. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Giọt dầu | mã: dau | chức năng: Không phân cực nên kỵ nước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước | mã: nuoc | chức năng: Dung môi phân cực. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Chất phân cực tương tác dễ với nước: ưa nước. | vì sao: Bài.",
+   "- bước: 2 | chữ: Nước bám quanh được nên chất phân tán trong nước. | vì sao: Bài: so với vỏ hydrat hóa.",
+   "- bước: 3 | chữ: Dầu không phân cực nên kỵ nước, tách thành giọt riêng. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: OpenStax Biology 2e, mục 2.2 (qua Cảnh 5.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo; ví dụ tinh dầu cam là áp dụng của album; dầu nổi còn do nhẹ hơn nước (kiến thức nền); không vẽ nhũ hóa."
+ },
+ {
+  "them": {
+   "bai": "D006",
+   "canh": "6.3"
+  },
+  "moi": "hoa-hoi-dut-lien-ket",
+  "nhin": "bấm Chạy: một phân tử trên mặt thoáng kéo giãn ba liên kết hydro, đứt hết rồi mới bay lên; hai cột bên phải so 75 và 540 cal cho mỗi gam",
+  "boPhan": [
+   "- bộ phận: Nước lỏng | mã: long | chức năng: Phân tử được giữ bằng liên kết hydro. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Liên kết hydro | mã: lk | chức năng: Phải thoát khỏi mới thành hơi. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phân tử thoát thành hơi | mã: bay | chức năng: Cần nhiều năng lượng hơn hẳn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhiệt cấp vào | mã: nhiet | chức năng: Năng lượng làm nóng và hóa hơi. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hai cột 75 và 540 cal/g | mã: cot | chức năng: So làm nóng 25–100 °C với hóa hơi. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Cấp nhiệt làm phân tử chuyển động mạnh hơn. | vì sao: Kiến thức nền.",
+   "- bước: 2 | chữ: Muốn thành hơi phải thoát khỏi liên kết hydro với láng giềng. | vì sao: Cách giải thích của album trong bài.",
+   "- bước: 3 | chữ: Vì vậy hóa hơi tốn nhiều năng lượng hơn hẳn làm nóng. | vì sao: Bài; số 75 và 540 cal/g theo Cảnh 6.2."
+  ],
+  "nguon": "- nguồn: Cách giải thích của album ở Cảnh 6.3; số theo Cảnh 6.2 (Kuna, OpenStax Chemistry 2e); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Lời giải thích là của album, không phải câu nguyên văn một nguồn; số liên kết, tốc độ và đường bay không phải số đo."
  }
 ]
