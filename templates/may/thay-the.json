@@ -471,5 +471,152 @@
   ],
   "nguon": "- nguồn: Cách giải thích của album ở Cảnh 6.3; số theo Cảnh 6.2 (Kuna, OpenStax Chemistry 2e); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Lời giải thích là của album, không phải câu nguyên văn một nguồn; số liên kết, tốc độ và đường bay không phải số đo."
+ },
+ {
+  "cu": "nuoc-bi-nhot",
+  "moi": "te-bao-nuoc-bi-nhot",
+  "nhin": "bấm Chạy: dao hạ xuống làm thành rách, mực nước trong tế bào hạ và dịch chảy ra khay, còn hàng hạt xanh đậm sát thành vẫn ở lại",
+  "boPhan": [
+   "- bộ phận: Thành tế bào | mã: thanh | chức năng: Cấu trúc đang giam nước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước bị nhốt | mã: nhot | chức năng: Không bị hút chặt, chỉ bị giam trong cấu trúc. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lớp nước bám sát thành | mã: sat | chức năng: Dính vào thành nên cắt không lấy ra. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dao | mã: dao | chức năng: Tác động cơ học làm hỏng cấu trúc. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước chảy ra | mã: chay | chức năng: Xử sự như nước tự do. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Một tế bào lý tưởng, không đúng tỉ lệ, không có số đo; vị trí lớp nước bám thành là cách vẽ để phân biệt, không phải phép đo."
+ },
+ {
+  "them": {
+   "bai": "D007",
+   "canh": "1.1"
+  },
+  "moi": "ep-nuoc-tu-do",
+  "nhin": "kéo mức ép: tấm ép hạ xuống, giọt xanh nhạt chảy qua đáy lưới vào cốc, hạt xanh đậm bám trên chất rắn vẫn ở lại",
+  "boPhan": [
+   "- bộ phận: Tấm ép | mã: piston | chức năng: Vắt, cắt hoặc ép. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Khung chất rắn | mã: mo | chức năng: Phần chất rắn của thực phẩm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước tự do | mã: tudo | chức năng: Không bị chất rắn giữ nên lấy ra dễ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước liên kết ở lại | mã: lienket | chức năng: Không ép ra được. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước ép được | mã: coc | chức năng: Phần nước lấy ra được. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Thực phẩm chưa sấy chứa nhiều nước, nước đó không đồng nhất. | vì sao: Bài (Kuna).",
+   "- bước: 2 | chữ: Vắt, cắt hoặc ép thì nước tự do ra dễ dàng. | vì sao: Bài (Kuna).",
+   "- bước: 3 | chữ: Nước liên kết không ép ra được. | vì sao: Bài, Cảnh 1.3 (Kuna)."
+  ],
+  "nguon": "- nguồn: Kuna, Water in food systems, e-PG Pathshala (qua Cảnh 1.1 và 1.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: tỷ lệ giữa nước tự do và nước liên kết, mức ép và khuôn ép là cách vẽ."
+ },
+ {
+  "them": {
+   "bai": "D007",
+   "canh": "1.4"
+  },
+  "moi": "co-ca-ba-ngan-nuoc",
+  "nhin": "kéo số lần đông rã: tinh thể đá hiện lên khi cấp đông, rồi nước trong tơ cơ thoát ra và vũng dịch rỉ trên khay lớn dần",
+  "boPhan": [
+   "- bộ phận: Tơ cơ và sợi protein | mã: toco | chức năng: Cấu trúc chia nước thành ngăn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước liên kết | mã: lienket | chức năng: Gắn chặt vào đại phân tử như protein. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước bị giữ | mã: bigiu | chức năng: Trong cấu trúc tơ cơ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước tự do | mã: tudo | chức năng: Ngoài tơ cơ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đá khi cấp đông | mã: da | chức năng: Đông rã làm cấu trúc hỏng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dịch rỉ | mã: ri | chức năng: Hao hụt khi rã đông tăng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Ba trạng thái: liên kết, bị giữ trong tơ cơ, tự do ngoài tơ cơ. | vì sao: Bài (Wang, Xie và Chen 2021).",
+   "- bước: 2 | chữ: Đông rã nhiều chu kỳ thì cấu trúc hỏng. | vì sao: Bài.",
+   "- bước: 3 | chữ: Nước rỉ ra nhiều hơn, khả năng giữ nước giảm. | vì sao: Bài (tóm tắt J Food Sci 2023)."
+  ],
+  "nguon": "- nguồn: Wang, Xie và Chen (2021); tóm tắt J Food Sci 2023, DOI 10.1111/1750-3841.16466 (qua Cảnh 1.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Không phải số đo: số tơ cơ, lượng nước và số chu kỳ chỉ định tính; vai trò tinh thể đá làm hỏng cấu trúc là kiến thức nền; bài chỉ đọc tóm tắt nghiên cứu cá rô phi."
+ },
+ {
+  "them": {
+   "bai": "D007",
+   "canh": "2.2"
+  },
+  "moi": "pho-t2-ba-dinh",
+  "nhin": "kéo trục từ tuyến tính sang logarit: ở trục tuyến tính hai đỉnh đầu dồn một chỗ, ở trục logarit ba đỉnh tách rõ",
+  "boPhan": [
+   "- bộ phận: Đỉnh T21 | mã: t21 | chức năng: Khoảng 0,48 ms. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đỉnh T22 | mã: t22 | chức năng: Khoảng 7,06 ms. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đỉnh T23 | mã: t23 | chức năng: Khoảng 69,08 ms. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Trục thời gian | mã: truc | chức năng: Thường vẽ theo thang logarit. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Ba đỉnh ở khoảng 0,48; 7,06 và 69,08 ms. | vì sao: Bài (Chen và cs. 2022).",
+   "- bước: 2 | chữ: T22 gấp khoảng 15 lần T21, T23 gấp khoảng 10 lần T22. | vì sao: Bài.",
+   "- bước: 3 | chữ: Vì vậy trục thời gian thường vẽ theo thang logarit. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Chen và cs. (2022), bã đậu nành, 0 giờ sấy (qua Cảnh 2.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Chỉ VỊ TRÍ ba đỉnh theo số của bài; chiều cao và bề rộng đỉnh là hình vẽ, không phải dữ liệu. Nhãn nước liên kết, bất động, tự do là cách gán của nghiên cứu đó (xem Cảnh 2.3)."
+ },
+ {
+  "them": {
+   "bai": "D007",
+   "canh": "3.3"
+  },
+  "moi": "chung-cat-dean-stark",
+  "nhin": "bấm Chạy: hơi bốc lên, ngưng ở sinh hàn rồi rơi vào bẫy; lớp nước xanh dưới đáy bẫy cao dần còn dung môi tràn về bình",
+  "boPhan": [
+   "- bộ phận: Bình mẫu và toluene | mã: binh | chức năng: Dung môi không tan trong nước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bếp gia nhiệt | mã: bep | chức năng: Làm sôi. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hơi bốc lên | mã: hoi | chức năng: Nước đi theo hơi dung môi. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Ống sinh hàn | mã: sinhhan | chức năng: Ngưng hơi. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bẫy có vạch chia | mã: bay | chức năng: Dung môi tràn về bình. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước thu được | mã: nuocthu | chức năng: Đọc riêng lượng nước. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Sấy tủ đo sai khi chất khác nước cũng mất: mất khối lượng không còn bằng mất nước. | vì sao: Bài (FAO 2003).",
+   "- bước: 2 | chữ: Thực phẩm nhiều chất bay hơi dùng Dean–Stark với dung môi không tan trong nước. | vì sao: Bài (FAO 2003).",
+   "- bước: 3 | chữ: Hạn chế là an toàn dung môi. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: FAO (2003) (qua Cảnh 3.3); nguyên lý tách pha trong bẫy là kiến thức nền; mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Dụng cụ đơn giản hóa, không có thể tích hay thời gian thật; nguyên lý nước lắng dưới toluene là kiến thức nền. Không dùng làm hướng dẫn thao tác."
+ },
+ {
+  "them": {
+   "bai": "D007",
+   "canh": "3.4"
+  },
+  "moi": "ly-tam-giu-nuoc",
+  "nhin": "kéo cường độ ly tâm: ống văng ngang, nước tách khỏi nền chảy xuống đáy ống và phần còn giữ ít đi",
+  "boPhan": [
+   "- bộ phận: Rô-to | mã: roto | chức năng: Tác động xác định. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Ống ly tâm | mã: ong | chức năng: Chứa mẫu và nước tách ra. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nền thực phẩm | mã: mau | chức năng: Nền được thử. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước còn giữ | mã: bigiu | chức năng: Còn lại sau tác động. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước tách ra | mã: tachra | chức năng: Không giữ được dưới tác động đó. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Độ ẩm hỏi có bao nhiêu nước, aw hỏi nước sẵn sàng đến đâu. | vì sao: Bài (Wiesman 2026).",
+   "- bước: 2 | chữ: Khả năng giữ nước hỏi nền giữ được dưới một tác động xác định, như ly tâm. | vì sao: Bài.",
+   "- bước: 3 | chữ: Phần tách ra và phần còn giữ cho biết khả năng giữ nước. | vì sao: Suy từ định nghĩa trong bài; bài không nêu công thức."
+  ],
+  "nguon": "- nguồn: Wiesman (2026) (qua Cảnh 3.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Chỉ minh họa một trong các tác động bài nêu (ly tâm); không có công thức hay số đo khả năng giữ nước; cường độ là định tính."
+ },
+ {
+  "them": {
+   "bai": "D007",
+   "canh": "4.1"
+  },
+  "moi": "can-say-ba-lan",
+  "nhin": "bấm Chạy: số trên cân lần lượt 25,0000, 28,0000 rồi 25,6360 g; khối bên phải tách thành phần nước và phần chất khô",
+  "boPhan": [
+   "- bộ phận: Cân phân tích | mã: can | chức năng: Cân ba lần. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cốc nhôm đã sấy khô | mã: coc | chức năng: 25,0000 g. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mẫu bã đậu nành | mã: mau | chức năng: Ướt 3,0000 g, khô 0,6360 g. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Số đọc | mã: so | chức năng: Ba giá trị cân. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phần nước và chất khô | mã: phan | chức năng: 2,3640 g và 0,6360 g. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Cân cốc nhôm đã sấy khô. | vì sao: Bài.",
+   "- bước: 2 | chữ: Cân cốc cùng mẫu ướt rồi trừ cốc ra khối lượng mẫu. | vì sao: Bài.",
+   "- bước: 3 | chữ: Sấy đến khối lượng không đổi rồi cân lại, ra chất khô. | vì sao: Bài.",
+   "- bước: 4 | chữ: Phần mất là nước: chia cho mẫu ướt hoặc chia cho chất khô. | vì sao: Bài; giả định mất khối lượng bằng mất nước."
+  ],
+  "nguon": "- nguồn: Đề bài giả định của album ở Cảnh 4.1; mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Số liệu là đề bài giả định, không phải thí nghiệm thật; hình cân và cốc là cách vẽ."
  }
 ]

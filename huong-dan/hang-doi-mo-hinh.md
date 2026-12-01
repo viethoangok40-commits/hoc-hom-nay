@@ -62,7 +62,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 | D010 | 1 | 9 |
 | D009 | 1 | 9 |
 | D008 | 3 | 7 |
-| D007 | 3 | 7 |
+| D007 | 10 | 0 |
 | D006 | 10 | 0 |
 
 ## A. Hoạt hình 2D còn lại (37) — thay bằng templates/may/thay-the.json
@@ -93,7 +93,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [ ] CNTP-Ngay17 4.2 `q17-sau-giai-doan-lanh-dong` — Nhiệt độ tâm khi lạnh đông đi qua sáu đoạn AS quá lạnh, SB tăng lên điểm lạnh đông, BC tạo phần lớn đá, CD tăng tới điểm eutectic, DE kết thúc và EF giảm tới nhiệt độ thiết bị
 - [x] D006 2.1 `nacl-chuyen-electron` — Natri nhường, clo nhận: liên kết ion → lien-ket-ion-nacl
 - [x] D006 3.2 `lien-ket-hydro` — Trong nước lỏng liên kết hydro liên tục hình thành và đứt → lien-ket-hydro-dong
-- [ ] D007 1.2 `nuoc-bi-nhot` — Nước bị nhốt không bị hút chặt, chỉ bị giam trong cấu trúc
+- [x] D007 1.2 `nuoc-bi-nhot` — Nước bị nhốt không bị hút chặt, chỉ bị giam trong cấu trúc → te-bao-nuoc-bi-nhot
 - [ ] D010 2.1 `ban-do-on-dinh` — Mỗi loại phản ứng có một đường riêng trên bản đồ
 - [ ] D010 4.2 `hang-rao` — Nhiều rào nhỏ có thể hiệp đồng hơn một rào lớn
 - [ ] D011 2.3 `dong-phan-hexose` — Glucose, galactose và fructose cùng C6H12O6 nên là đồng phân của nhau
