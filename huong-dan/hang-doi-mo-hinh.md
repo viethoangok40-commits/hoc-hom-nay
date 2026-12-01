@@ -61,7 +61,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 | D011 | 1 | 9 |
 | D010 | 1 | 9 |
 | D009 | 1 | 9 |
-| D008 | 3 | 7 |
+| D008 | 10 | 0 |
 | D007 | 10 | 0 |
 | D006 | 10 | 0 |
 
@@ -149,8 +149,8 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [ ] CNTP-Ngay17 4.4 — Tinh thể đá cần mầm, trong thực phẩm chủ yếu là mầm dị thể hình thành lúc quá lạnh, và lạnh đông càng nhanh thì càng nhiều mầm nên tinh thể càng nhiều và càng nhỏ
 - [ ] D006 6.3 — Vì sao hóa hơi tốn nhiều đến thế
 - [ ] D007 6.2 — Ý chính và năm ý mang về
-- [ ] D008 2.3 — aw tăng theo nhiệt độ, nên mọi con số aw phải ghi kèm °C
-- [ ] D008 4.2 — Vạch 0,85 là ngưỡng an toàn mầm bệnh, nhưng ngưỡng thực là một dải
+- [x] D008 2.3 — aw tăng theo nhiệt độ, nên mọi con số aw phải ghi kèm °C → aw-theo-nhiet-do
+- [x] D008 4.2 — Vạch 0,85 là ngưỡng an toàn mầm bệnh, nhưng ngưỡng thực là một dải → thuoc-do-nguong-aw
 - [ ] D008 7.3 — Đường đẳng nhiệt phản ánh tính chất bề mặt khi RH thấp và tính chất khối khi RH cao
 - [ ] D008 8.1 — Mọi khái niệm của bài nối với nhau qua một câu hỏi: nước sẵn sàng đến đâu
 - [ ] D009 3.3 — M0 là lượng nước phủ kín một lớp, nên là mục tiêu độ ẩm cho sản phẩm khô
