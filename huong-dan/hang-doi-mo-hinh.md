@@ -4,7 +4,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 
 ## F. MỐC MỚI (01/12/2026): trung bình 10 mô hình 3D mỗi bài — LÀM MỤC NÀY TRƯỚC các mục A, B, C
 - Chất lượng giữ nguyên: đọc kỹ cảnh → tra nhiều nguồn → vật thể thật (không đám hạt chấm) → xem trên trình duyệt + --nghiem. Không hạ chất lượng cho đủ số.
-- Thứ tự: bài CNTP mới nhất trước, bài D xếp sau (bộ nhớ chung, mục QUY TRÌNH MỚI 01/12). Ngày 18, 16, 14 cũng nằm trong danh sách ưu tiên người dùng nêu cùng D012, D013, D015–D017; trong nhóm D thì làm D012, D013, D015, D016, D017 trước.
+- Thứ tự (người dùng, 01/12 chiều): bài CŨ trước, bài mới sau cùng.
 - Mỗi mô hình = một cảnh. Cảnh chưa có hình: thêm mục "them" vào templates/may/thay-the.json (bộ dựng chèn khối lúc dựng, khẳng định lấy nguyên tiêu đề cảnh, không sửa bài trên Drive). Không dựng cho cảnh IELTS.
 - Sau mỗi đợt: cập nhật bảng dưới và báo số mô hình từng bài so với mốc 10. Bài ít cảnh có vật thể/quá trình thật (quản lý chất lượng) có thể không tới 10; ghi rõ, không dựng hình vô nghĩa.
 
@@ -51,7 +51,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 | CNTP-Ngay04 | 0 | 10 |
 | CNTP-Ngay03 | 4 | 6 |
 | CNTP-Ngay02 | 0 | 10 |
-| CNTP-Ngay01 | 3 | 7 |
+| CNTP-Ngay01 | 10 | 0 |
 | D012 | 0 | 10 |
 | D013 | 0 | 10 |
 | D015 | 0 | 10 |
@@ -63,7 +63,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 | D009 | 1 | 9 |
 | D008 | 3 | 7 |
 | D007 | 3 | 7 |
-| D006 | 4 | 6 |
+| D006 | 10 | 0 |
 
 ## A. Hoạt hình 2D còn lại (37) — thay bằng templates/may/thay-the.json
 - [ ] CNTP-Ngay02 1.2 `q2-qua-trinh-quy-trinh` — Nguyên tắc tiếp cận theo quá trình nói về quá trình trả lời WHAT chứ không phải quy trình trả lời HOW
@@ -92,7 +92,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [ ] CNTP-Ngay16 4.2 `q16-truoc-trong-sau` — Validation làm trước, giám sát làm trong lúc chạy và thẩm tra làm sau nên ba việc trả lời ba câu hỏi khác nhau
 - [ ] CNTP-Ngay17 4.2 `q17-sau-giai-doan-lanh-dong` — Nhiệt độ tâm khi lạnh đông đi qua sáu đoạn AS quá lạnh, SB tăng lên điểm lạnh đông, BC tạo phần lớn đá, CD tăng tới điểm eutectic, DE kết thúc và EF giảm tới nhiệt độ thiết bị
 - [x] D006 2.1 `nacl-chuyen-electron` — Natri nhường, clo nhận: liên kết ion → lien-ket-ion-nacl
-- [ ] D006 3.2 `lien-ket-hydro` — Trong nước lỏng liên kết hydro liên tục hình thành và đứt
+- [x] D006 3.2 `lien-ket-hydro` — Trong nước lỏng liên kết hydro liên tục hình thành và đứt → lien-ket-hydro-dong
 - [ ] D007 1.2 `nuoc-bi-nhot` — Nước bị nhốt không bị hút chặt, chỉ bị giam trong cấu trúc
 - [ ] D010 2.1 `ban-do-on-dinh` — Mỗi loại phản ứng có một đường riêng trên bản đồ
 - [ ] D010 4.2 `hang-rao` — Nhiều rào nhỏ có thể hiệp đồng hơn một rào lớn
