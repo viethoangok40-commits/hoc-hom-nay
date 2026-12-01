@@ -49,7 +49,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 | CNTP-Ngay09 | 6 | 4 |
 | CNTP-Ngay05 | 3 | 7 |
 | CNTP-Ngay04 | 0 | 10 |
-| CNTP-Ngay03 | 4 | 6 |
+| CNTP-Ngay03 | 10 | 0 |
 | CNTP-Ngay02 | 0 | 10 |
 | CNTP-Ngay01 | 10 | 0 |
 | D012 | 0 | 10 |
@@ -112,10 +112,10 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [ ] CNTP-Ngay01 5.2 — Dung môi phải thỏa bốn tiêu chí, trong đó nước phổ biến nhất còn hexane dễ cháy
 - [ ] CNTP-Ngay02 4.2 — HACCP đứng trên nền các chương trình tiên quyết vì muốn xây dựng HACCP trước tiên phải có GMP và SSOP
 - [ ] CNTP-Ngay02 6.2 — Khi nghe IELTS phải bắt từ đồng nghĩa và giữ đúng giới hạn số từ
-- [ ] CNTP-Ngay03 1.2 — Chà đẩy thịt quả mềm qua rây thành bột chà và thải xơ thành bã chà
-- [ ] CNTP-Ngay03 2.3 — Muốn tăng hiệu suất ép phải làm biến tính chất nguyên sinh bằng sơ chế như nghiền, đun nóng, lạnh đông chậm, enzyme và siêu âm
-- [ ] CNTP-Ngay03 4.4 — Phá keo là làm mất lớp bảo vệ hoặc trung hòa điện tích để hạt kết tụ rồi lắng, bằng enzyme, calci, bentonite, nhiệt hay chất hồ
-- [ ] CNTP-Ngay03 5.1 — Muốn giữ áp suất lọc không đổi thì giảm áp phía dưới vách thành chân không và khi đó tốc độ lọc giảm dần vì bã dày lên
+- [x] CNTP-Ngay03 1.2 — Chà đẩy thịt quả mềm qua rây thành bột chà và thải xơ thành bã chà → ray-cha-bot-ba
+- [x] CNTP-Ngay03 2.3 — Muốn tăng hiệu suất ép phải làm biến tính chất nguyên sinh bằng sơ chế như nghiền, đun nóng, lạnh đông chậm, enzyme và siêu âm → so-che-pha-te-bao
+- [x] CNTP-Ngay03 4.4 — Phá keo là làm mất lớp bảo vệ hoặc trung hòa điện tích để hạt kết tụ rồi lắng, bằng enzyme, calci, bentonite, nhiệt hay chất hồ → pha-keo-ket-tu
+- [x] CNTP-Ngay03 5.1 — Muốn giữ áp suất lọc không đổi thì giảm áp phía dưới vách thành chân không và khi đó tốc độ lọc giảm dần vì bã dày lên → loc-chan-khong
 - [ ] CNTP-Ngay03 6.2 — Part 1 nên trả lời theo mô hình Answer – Reason – Example để câu trả lời đủ dài và có lý do
 - [ ] CNTP-Ngay05 2.1 — Nhiệt độ và thời gian là hai thông số quan trọng nhất của chần nhưng tăng quá mức thì chất lượng giảm
 - [ ] CNTP-Ngay05 4.1 — Vi sinh vật chịu nhiệt và pH quyết định độ khắc nghiệt của chế độ với Clostridium botulinum là đối tượng chính ở đồ hộp ít chua

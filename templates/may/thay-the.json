@@ -618,5 +618,139 @@
   ],
   "nguon": "- nguồn: Đề bài giả định của album ở Cảnh 4.1; mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Số liệu là đề bài giả định, không phải thí nghiệm thật; hình cân và cốc là cách vẽ."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay03",
+   "canh": "1.2"
+  },
+  "moi": "ray-cha-bot-ba",
+  "nhin": "bấm Chạy: cánh chà quét ép thịt quả vào mặt rây, giọt bột chà rơi xuống máng, sợi xơ ở lại và ra thùng bã; kéo cỡ lỗ để đổi lượng qua rây",
+  "boPhan": [
+   "- bộ phận: Thịt quả mềm | mã: nguyenlieu | chức năng: Rau quả cấu tạo mềm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cánh chà | mã: canh | chức năng: Tạo lực ép vào mặt rây. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mặt rây | mã: ray | chức năng: Phần mềm qua lỗ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bột chà | mã: botcha | chức năng: Sản phẩm chính. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bã chà | mã: bacha | chức năng: Được đẩy ra ngoài. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Lực cơ học đẩy nguyên liệu văng ra rồi ép vào mặt rây. | vì sao: Bài.",
+   "- bước: 2 | chữ: Phần qua rây là bột chà, sản phẩm chính. | vì sao: Bài.",
+   "- bước: 3 | chữ: Phần còn trên rây là bã chà, được đẩy ra ngoài. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Slide bài giảng (qua Cảnh 1.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Phóng to một đoạn mặt rây, không phải số đo; cỡ lỗ chỉ đổi định tính, không vẽ xơ lọt khi lỗ quá to."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay03",
+   "canh": "2.3"
+  },
+  "moi": "so-che-pha-te-bao",
+  "nhin": "chọn cách sơ chế rồi bấm Chạy: vách đổi màu và mờ đi, tấm ép hạ xuống, dịch bào chảy ra nhiều hơn so với khi không sơ chế",
+  "boPhan": [
+   "- bộ phận: Tế bào và vách | mã: tebao | chức năng: Giữ dịch bào bên trong. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chất nguyên sinh | mã: nguyensinh | chức năng: Bị biến tính khi sơ chế. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tác nhân sơ chế | mã: tacnhan | chức năng: Xé nghiền, đun nóng, lạnh đông chậm, enzyme, siêu âm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tấm ép | mã: ep | chức năng: Ép sau sơ chế. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dịch bào | mã: dich | chức năng: Phần cần thu. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Chọn nguyên liệu nhiều dịch bào, thu hoạch đúng độ chín. | vì sao: Bài (slide).",
+   "- bước: 2 | chữ: Sơ chế để biến tính chất nguyên sinh hoặc làm chết tế bào. | vì sao: Bài (slide).",
+   "- bước: 3 | chữ: Ép thì dịch bào thoát ra được nhiều hơn. | vì sao: Bài: mục đích tăng hiệu suất ép."
+  ],
+  "nguon": "- nguồn: Slide bài giảng; giáo trình qua bài cũ (Lê Mỹ Hồng 2005; LVVM tr.174) (qua Cảnh 2.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Không phải số đo và không so hiệu quả giữa các cách; hình tác nhân là cách vẽ; số liệu 80–85 °C cần đối chiếu bài giảng."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay03",
+   "canh": "4.1"
+  },
+  "moi": "lang-trong-luc",
+  "nhin": "bấm Chạy: hạt nặng to chạm đáy trước, hạt nhỏ còn lơ lửng lâu, hạt nhẹ nổi lên mặt",
+  "boPhan": [
+   "- bộ phận: Hạt nặng to | mã: to | chức năng: Chìm nhanh. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hạt nặng vừa | mã: vua | chức năng: Chậm hơn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hạt nặng nhỏ | mã: nho | chức năng: Rất chậm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hạt nhẹ | mã: nhe | chức năng: Nổi. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Lắng dựa vào chênh khối lượng riêng dưới trọng lực. | vì sao: Bài.",
+   "- bước: 2 | chữ: Nặng hơn pha lỏng thì chìm, nhẹ hơn thì nổi. | vì sao: Bài.",
+   "- bước: 3 | chữ: Hạt càng to, càng thô thì lắng càng nhanh. | vì sao: Bài (lời cô)."
+  ],
+  "nguon": "- nguồn: LVVM tr.70 qua bài cũ; ghi chú lớp (qua Cảnh 4.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Tốc độ tương đối được nén lại cho xem được, không phải số đo; chiều phụ thuộc cỡ hạt theo định luật Stokes (kiến thức nền)."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay03",
+   "canh": "4.3"
+  },
+  "moi": "lang-roi-gan",
+  "nhin": "bấm Chạy: cặn lắng xuống rồi ống rút dịch trong sang bình; kéo khuấy bể để thấy cặn lơ lửng và dịch thu được bị đục",
+  "boPhan": [
+   "- bộ phận: Bể lắng | mã: be | chức năng: Tách tại chỗ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cặn | mã: can | chức năng: Ở đáy. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lớp dịch trên | mã: trong | chức năng: Trong dần. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Gạn | mã: gan | chức năng: Rút lớp trong không khuấy cặn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sản phẩm | mã: thu | chức năng: Lớp trong đã lấy ra. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Khuấy | mã: khuay | chức năng: Làm cặn trở lại. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Lắng chỉ tách cặn đáy và dịch trong ngay tại chỗ. | vì sao: Bài (diễn đạt của bài cũ).",
+   "- bước: 2 | chữ: Gạn rút lớp dịch trong ra mà không khuấy cặn. | vì sao: Bài.",
+   "- bước: 3 | chữ: Chưa lấy lớp trong ra thì chưa có sản phẩm. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Diễn đạt của bài cũ (chưa phải lời cô), Lê Mỹ Hồng 2005 (qua Cảnh 4.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Ống xi phông là cách gạn do album chọn để vẽ; không có số đo hay thời gian thật."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay03",
+   "canh": "4.4"
+  },
+  "moi": "pha-keo-ket-tu",
+  "nhin": "bấm Chạy: tác nhân bay tới, lớp vỏ và dấu điện tích biến mất, các hạt chụm lại thành khối rồi lắng, nước bớt đục",
+  "boPhan": [
+   "- bộ phận: Hạt keo | mã: hat | chức năng: Rất nhỏ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lớp bảo vệ | mã: vo | chức năng: Ưa nước như pectin. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Điện tích cùng dấu | mã: dien | chức năng: Đẩy nhau. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tác nhân phá keo | mã: tacnhan | chức năng: Pectinaza, PME + Ca²⁺, bentonite, nhiệt, chất hồ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Khối kết tụ | mã: can | chức năng: Lắng hoặc lọc được. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Hạt keo bền vì rất nhỏ, có lớp bảo vệ và cùng điện tích. | vì sao: Bài (diễn đạt của bài cũ, cần đối chiếu).",
+   "- bước: 2 | chữ: Phá keo: bỏ lớp vỏ hoặc trung hòa điện tích. | vì sao: Bài.",
+   "- bước: 3 | chữ: Hạt kết tụ thành khối to rồi lắng hoặc lọc được. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Diễn đạt của bài cũ, cần đối chiếu bài giảng; Lê Mỹ Hồng 2005; LVVM tr.73 (qua Cảnh 4.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Hạt phóng to rất nhiều lần; một hình gộp chung, mỗi tác nhân thật có cơ chế riêng; dấu trừ chỉ ý cùng dấu, bài không nêu dấu."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay03",
+   "canh": "5.1"
+  },
+  "moi": "loc-chan-khong",
+  "nhin": "bấm Chạy: bơm hút giữ chênh áp (cột tím đứng yên), lớp bã trên vách cao dần, giọt lọc thưa đi và cột xanh thấp dần",
+  "boPhan": [
+   "- bộ phận: Huyền phù | mã: huyenphu | chức năng: Phía trên vách, áp khí quyển. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vách ngăn | mã: vach | chức năng: Chênh áp hai bên là động lực. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lớp bã | mã: ba | chức năng: Dày làm trở lực tăng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bình hứng | mã: binh | chức năng: Chứa dịch lọc. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bơm chân không | mã: bom | chức năng: Giữ áp phía dưới thấp. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hai cột ΔP và tốc độ | mã: cot | chức năng: ΔP giữ, tốc độ giảm. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Bơm chân không giữ áp phía dưới vách thấp ổn định. | vì sao: Bài (diễn giải của bài cũ).",
+   "- bước: 2 | chữ: Chênh áp gần như không đổi đẩy dịch qua vách. | vì sao: Bài (LVVM tr.91–94).",
+   "- bước: 3 | chữ: Bã dày dần nên trở lực tăng, tốc độ lọc giảm. | vì sao: Bài (LVVM tr.93).",
+   "- bước: 4 | chữ: Muốn tốc độ lọc không đổi thì phải tăng chênh áp dần. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Ghi chú lớp; LVVM tr.91–94 qua bài cũ (qua Cảnh 5.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Dạng giảm tốc độ vẽ định tính (không phải số đo); phễu và bình hút là cách vẽ của album."
  }
 ]
