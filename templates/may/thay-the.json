@@ -843,5 +843,158 @@
   ],
   "nguon": "- nguồn: LVVM (2011) tr.140 (qua Cảnh 6.1); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Ba cơ cấu chỉ minh họa ba lực, không phải cấu tạo một máy nghiền cụ thể; hình mảnh vỡ không phải số đo."
+ },
+ {
+  "them": {
+   "bai": "D008",
+   "canh": "1.3"
+  },
+  "moi": "am-nhieu-aw-thap",
+  "nhin": "so hai buồng: mẫu A nhiều nước hơn nhưng nước bị chất tan giữ nên hơi phía trên ít; mẫu B ít nước hơn mà hơi nhiều hơn",
+  "boPhan": [
+   "- bộ phận: Mẫu A | mã: maua | chức năng: Nhiều nước hơn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước bị giữ | mã: giu | chức năng: Bị đường, muối, protein giữ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mẫu B | mã: maub | chức năng: Ít nước hơn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hơi phía trên | mã: hoi | chức năng: Phản ánh nước sẵn sàng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: So aw | mã: dongho | chức năng: So độ bền bằng aw. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: So cùng loại sản phẩm thì ẩm nhiều thường dễ hỏng hơn. | vì sao: Bài.",
+   "- bước: 2 | chữ: Khác thành phần thì nước có thể bị đường, muối, protein giữ lại. | vì sao: Bài.",
+   "- bước: 3 | chữ: So độ bền thì so aw, không so độ ẩm. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Cảnh 1.3 của bài; mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: số hạt, mức nước và hai đồng hồ chỉ tương đối."
+ },
+ {
+  "them": {
+   "bai": "D008",
+   "canh": "2.3"
+  },
+  "moi": "aw-theo-nhiet-do",
+  "nhin": "kéo nhiệt độ: phân tử chuyển động nhanh hơn, nhãn nhiệt độ đo đổi theo",
+  "boPhan": [
+   "- bộ phận: Hộp kín | mã: hop | chức năng: Giữ mẫu và hơi. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sản phẩm | mã: mau | chức năng: aw không phải hằng số. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hơi nước | mã: hoi | chức năng: Hình ảnh. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhiệt kế | mã: nhietke | chức năng: aw tăng theo nhiệt độ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhãn nhiệt độ | mã: nhan | chức năng: Ghi cùng aw. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Hoạt độ nước tăng theo nhiệt độ. | vì sao: Bài.",
+   "- bước: 2 | chữ: aw không phải hằng số của sản phẩm. | vì sao: Bài.",
+   "- bước: 3 | chữ: Báo cáo aw luôn kèm nhiệt độ đo. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: FDA (1984) (qua Cảnh 2.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Không hiển thị giá trị aw vì bài không cho độ lớn mức tăng; aw là tỷ số so với nước tinh khiết cùng nhiệt độ nên số hạt hơi chỉ là hình ảnh."
+ },
+ {
+  "them": {
+   "bai": "D008",
+   "canh": "4.2"
+  },
+  "moi": "thuoc-do-nguong-aw",
+  "nhin": "kéo aw của mẫu trên thước: dòng kết luận đổi khi qua vạch 0,85 và khi vào dải 0,93–0,96",
+  "boPhan": [
+   "- bộ phận: Thước aw | mã: thuoc | chức năng: Mốc đúng tỷ lệ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vạch 0,85 | mã: vach | chức năng: Ngưỡng an toàn mầm bệnh. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dải 0,93–0,96 | mã: dai | chức năng: C. botulinum. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mẫu | mã: mau | chức năng: Đặt aw. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: 0,85 là ngưỡng an toàn cho mầm bệnh. | vì sao: Bài.",
+   "- bước: 2 | chữ: C. botulinum: aw tối thiểu là một dải 0,93 đến 0,96. | vì sao: Bài.",
+   "- bước: 3 | chữ: pH, nhiệt độ, chất bảo quản cùng tác động lên ngưỡng. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: FDA (dự thảo Chương 4; 1984) (qua Cảnh 4.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Chỉ để nhớ mốc của bài, không dùng để quyết định an toàn thực tế; vùng nấm men, nấm mốc không vẽ vì bài không cho số."
+ },
+ {
+  "them": {
+   "bai": "D008",
+   "canh": "4.4"
+  },
+  "moi": "bao-tu-ngu-aw-thap",
+  "nhin": "kéo mức nước xuống thấp: tế bào co lại, đứng yên nhưng không biến mất; kéo lên cao thì phồng và nhân đôi",
+  "boPhan": [
+   "- bộ phận: Bề mặt | mã: bemat | chức năng: Không vô trùng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tế bào | mã: visinh | chức năng: Có thể còn sống. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bào tử | mã: baotu | chức năng: Tồn tại khi bảo quản. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước sẵn sàng | mã: nuoc | chức năng: Quyết định phát triển. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phát triển lại | mã: phattrien | chức năng: Khi đủ nước. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: aw thấp thì vi sinh vật không phát triển. | vì sao: Bài.",
+   "- bước: 2 | chữ: Một số mầm bệnh, nấm men, nấm mốc vẫn tồn tại. | vì sao: Bài.",
+   "- bước: 3 | chữ: Không phát triển không phải là bị tiêu diệt. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Alp và Bulantekin (2021) (qua Cảnh 4.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Phóng to rất nhiều, không phải số đo; việc phát triển lại khi có nước là kiến thức nền; mốc chuyển trong hình chỉ để minh họa, mỗi loài có ngưỡng riêng."
+ },
+ {
+  "them": {
+   "bai": "D008",
+   "canh": "5.2"
+  },
+  "moi": "may-do-aw-lech-nhiet",
+  "nhin": "kéo chênh nhiệt từ 0 đến 1 °C: thanh khoảng giá trị rộng dần và trùm qua vạch 0,93",
+  "boPhan": [
+   "- bộ phận: Buồng đo kín | mã: buong | chức năng: Chờ cân bằng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mẫu | mã: mau | chức năng: Tương ớt giả định. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Không khí | mã: khi | chức năng: Phải cân bằng nhiệt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cảm biến | mã: cambien | chức năng: Đọc không khí. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Khoảng giá trị | mã: khoang | chức năng: Rộng theo độ lệch nhiệt. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Chênh 0,1 °C sai khoảng 0,005 aw. | vì sao: Bài.",
+   "- bước: 2 | chữ: Chênh 1 °C có thể lệch khoảng 0,05. | vì sao: Bài.",
+   "- bước: 3 | chữ: Khoảng trùm qua 0,93 thì không kết luận an toàn, phải đo lại. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: FDA (1984); bài tính giả định của album (qua Cảnh 5.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Khoảng vẽ đối xứng quanh 0,91 và tỷ lệ thẳng theo độ lệch nhiệt theo hai mốc của bài; bài tính là giả định."
+ },
+ {
+  "them": {
+   "bai": "D008",
+   "canh": "5.3"
+  },
+  "moi": "thuy-tinh-nuoc-ket",
+  "nhin": "kéo chất nền sang trạng thái thủy tinh: mạng đứng cứng, nước bên trong gần như đứng yên, chỉ lớp bề mặt còn trao đổi với hơi",
+  "boPhan": [
+   "- bộ phận: Mạng chất nền | mã: nen | chức năng: Cứng khi ở trạng thái thủy tinh. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước trong khối | mã: nuocsau | chức năng: Kém linh động. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lớp bề mặt | mã: lopmat | chức năng: Cho RH biểu kiến. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hơi trong buồng | mã: khi | chức năng: Máy đo qua áp suất hơi. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Máy | mã: may | chức năng: Số đo. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Máy đo qua áp suất hơi nên đọc được là RH. | vì sao: Bài.",
+   "- bước: 2 | chữ: RH chỉ bằng aw khi nước đủ linh động để cân bằng. | vì sao: Bài.",
+   "- bước: 3 | chữ: Ở trạng thái thủy tinh chỉ có RH biểu kiến từ lớp bề mặt. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Schiraldi và cs. (2012) (qua Cảnh 5.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo; chuyển tiếp liên tục trên thanh trượt là cách vẽ."
+ },
+ {
+  "them": {
+   "bai": "D008",
+   "canh": "5.4"
+  },
+  "moi": "banh-mi-ngan-am",
+  "nhin": "kéo đầu đo từ ngoài vào lõi ổ bánh: kim nhảy cao hẳn khi tới lõi ẩm",
+  "boPhan": [
+   "- bộ phận: Lớp ngoài | mã: vo | chức năng: Khá khô. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lõi | mã: loi | chức năng: Ẩm hơn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước | mã: nuoc | chức năng: Không đều. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vi sinh vật có thể phát triển | mã: visinh | chức năng: Ở ngăn ẩm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đầu đo | mã: do | chức năng: Đo ngăn ẩm nhất. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Thực phẩm nhiều ngăn có thể có RH khác nhau. | vì sao: Bài.",
+   "- bước: 2 | chữ: Trông bảo quản tốt vẫn có thể giấu ngăn đủ ẩm. | vì sao: Bài.",
+   "- bước: 3 | chữ: Đo ngăn ẩm nhất. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Schiraldi và cs. (2012) (qua Cảnh 5.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Không phải số đo: kim chỉ cao thấp tương đối; chấm vi sinh vật chỉ ý khả năng, không khẳng định bánh có vi sinh vật."
  }
 ]
