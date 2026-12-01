@@ -752,5 +752,96 @@
   ],
   "nguon": "- nguồn: Ghi chú lớp; LVVM tr.91–94 qua bài cũ (qua Cảnh 5.1); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Dạng giảm tốc độ vẽ định tính (không phải số đo); phễu và bình hút là cách vẽ của album."
+ },
+ {
+  "cu": "q2-pdca-bac-thang",
+  "moi": "pdca-leo-doc",
+  "nhin": "bấm Chạy: bánh xe P-D-C-A lăn từ hiện trạng lên chuẩn quốc gia rồi chuẩn quốc tế, mỗi bậc đạt được có cái chêm đỏ giữ lại",
+  "boPhan": [
+   "- bộ phận: Hiện trạng | mã: hientrang | chức năng: Điểm xuất phát. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vòng PDCA | mã: banhxe | chức năng: Lập kế hoạch, thực hiện, kiểm tra, xử lý. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chuẩn quốc gia | mã: quocgia | chức năng: Mức mới. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chuẩn quốc tế | mã: quocte | chức năng: Bậc cao hơn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tiêu chuẩn hóa | mã: chem | chức năng: Giữ lại mức mới. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Hình định tính, không có trục thời gian hay đơn vị chất lượng; ba mức là của slide cô; cái chêm là cách vẽ liên hệ tiêu chuẩn hóa của album."
+ },
+ {
+  "cu": "q2-bac-thang-qlcl",
+  "moi": "bac-thang-qlcl",
+  "nhin": "bấm Chạy: năm bậc đi lên, mỗi bậc có một cảnh nhỏ gợi ý chính: rổ loại bỏ, bốn khối 4M, tấm khiên cho khách hàng, nhóm người, vòng các bên liên quan",
+  "boPhan": [
+   "- bộ phận: Kiểm tra | mã: bac1 | chức năng: Loại bỏ sản phẩm không đạt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Kiểm soát | mã: bac2 | chức năng: Kiểm soát 4M. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đảm bảo | mã: bac3 | chức năng: Tạo niềm tin cho khách hàng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: TQC | mã: bac4 | chức năng: Con người chủ đạo. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: TQM | mã: bac5 | chức năng: Bảo đảm lợi ích mọi bên. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Sơ đồ rút gọn theo slide 05/11; buổi 1 chỉ có bốn giai đoạn (không có TQC); số \"5 yếu tố 4M\" trên slide chưa khớp, cần kiểm tra; cảnh nhỏ trên mỗi bậc là cách vẽ của album."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay02",
+   "canh": "2.4"
+  },
+  "moi": "day-chuyen-kiem-loc",
+  "nhin": "bấm Chạy: chai đi qua trạm kiểm tra rồi chia hai ngả; kéo thanh đưa chất lượng vào từ thiết kế thì số chai lỗi làm ra giảm ngay từ đầu",
+  "boPhan": [
+   "- bộ phận: Nghiên cứu, thiết kế | mã: thietke | chức năng: Nơi đưa chất lượng vào sản phẩm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sản xuất | mã: sanxuat | chức năng: Làm ra sản phẩm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sản phẩm | mã: sanpham | chức năng: Qua kiểm tra không đổi chất lượng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Trạm kiểm tra | mã: kiemtra | chức năng: Phân loại, sàng lọc. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Ngả đạt | mã: dat | chức năng: Đi tiếp. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Ngả loại | mã: loai | chức năng: Bị loại. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Kiểm tra chỉ phân loại, sàng lọc sản phẩm. | vì sao: Bài (slide).",
+   "- bước: 2 | chữ: Loại hàng lỗi không làm chất lượng tốt lên. | vì sao: Bài: bản thân kiểm tra không cải tiến được chất lượng.",
+   "- bước: 3 | chữ: Chất lượng phải được đưa vào từ nghiên cứu, thiết kế. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Slide \"Những quan niệm sai trong quản lý\" (qua Cảnh 2.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Số chai và tỷ lệ lỗi chỉ để minh họa; không dùng con số 60–70% của slide vì chưa có nguồn kèm theo."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay02",
+   "canh": "3.3"
+  },
+  "moi": "xac-nhan-hai-kieu",
+  "nhin": "bấm Chạy: nhật ký điền dần dấu đạt, đĩa cấy sau chế độ bớt khuẩn lạc; đổi chế độ sang không đủ mạnh thì nhật ký vẫn đẹp nhưng đĩa còn khuẩn lạc",
+  "boPhan": [
+   "- bộ phận: Nồi thanh trùng | mã: noi | chức năng: Quá trình hằng ngày. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đọc nhật ký | mã: nhatky | chức năng: Verification. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Trước chế độ | mã: truoc | chức năng: Mốc ban đầu. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sau chế độ | mã: sau | chức năng: Validation. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Đọc nhật ký nhiệt độ mỗi ngày là verification. | vì sao: Bài (ví dụ giả định của album).",
+   "- bước: 2 | chữ: Thí nghiệm chứng minh chế độ đủ diệt vi sinh vật mục tiêu là validation. | vì sao: Bài.",
+   "- bước: 3 | chữ: Nhật ký đẹp không chứng minh chế độ đủ mạnh. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: TCVN ISO 9000:2015 điều 3.8.12, 3.8.13; ví dụ giả định của album (qua Cảnh 3.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Ví dụ giả định; khuẩn lạc, số lượng và chế độ đủ hay không đủ đều là minh họa, không phải kết quả thí nghiệm."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay02",
+   "canh": "6.1"
+  },
+  "moi": "ba-luc-nghien",
+  "nhin": "bấm Chạy: ba cơ cấu cho thấy tấm ép nén vỡ, búa rơi đập vỡ và hai mặt trượt mài vụn",
+  "boPhan": [
+   "- bộ phận: Nén ép | mã: nenep | chức năng: Ép giữa hai mặt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Va đập | mã: vadap | chức năng: Đập mạnh. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chà xát | mã: chaxat | chức năng: Mài giữa hai mặt trượt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vật liệu | mã: vatlieu | chức năng: Bị làm nhỏ. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Nén ép làm vật liệu vỡ giữa hai mặt. | vì sao: Bài nêu tên lực; cách vỡ là kiến thức nền.",
+   "- bước: 2 | chữ: Va đập làm vật liệu vỡ do cú đánh. | vì sao: Như trên.",
+   "- bước: 3 | chữ: Chà xát làm vật liệu mòn và vụn giữa hai mặt trượt. | vì sao: Như trên."
+  ],
+  "nguon": "- nguồn: LVVM (2011) tr.140 (qua Cảnh 6.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Ba cơ cấu chỉ minh họa ba lực, không phải cấu tạo một máy nghiền cụ thể; hình mảnh vỡ không phải số đo."
  }
 ]

@@ -50,7 +50,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 | CNTP-Ngay05 | 3 | 7 |
 | CNTP-Ngay04 | 0 | 10 |
 | CNTP-Ngay03 | 10 | 0 |
-| CNTP-Ngay02 | 0 | 10 |
+| CNTP-Ngay02 | 5 | 5 (bài quản lý: ít cảnh có vật thể thật, không dựng hình cho đủ số) |
 | CNTP-Ngay01 | 10 | 0 |
 | D012 | 0 | 10 |
 | D013 | 0 | 10 |
@@ -67,8 +67,8 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 
 ## A. Hoạt hình 2D còn lại (37) — thay bằng templates/may/thay-the.json
 - [ ] CNTP-Ngay02 1.2 `q2-qua-trinh-quy-trinh` — Nguyên tắc tiếp cận theo quá trình nói về quá trình trả lời WHAT chứ không phải quy trình trả lời HOW
-- [ ] CNTP-Ngay02 1.3 `q2-pdca-bac-thang` — Cải tiến liên tục là các vòng PDCA lặp lại để nâng chuẩn từ hiện trạng lên chuẩn quốc gia rồi chuẩn quốc tế
-- [ ] CNTP-Ngay02 2.1 `q2-bac-thang-qlcl` — Năm bậc thang đi từ loại bỏ sản phẩm lỗi đến bảo đảm lợi ích cho mọi bên liên quan
+- [x] CNTP-Ngay02 1.3 `q2-pdca-bac-thang` — Cải tiến liên tục là các vòng PDCA lặp lại để nâng chuẩn từ hiện trạng lên chuẩn quốc gia rồi chuẩn quốc tế → pdca-leo-doc
+- [x] CNTP-Ngay02 2.1 `q2-bac-thang-qlcl` — Năm bậc thang đi từ loại bỏ sản phẩm lỗi đến bảo đảm lợi ích cho mọi bên liên quan → bac-thang-qlcl
 - [x] CNTP-Ngay03 3.1 `q3-ep-bon-giai-doan` — ép bốn giai đoạn → ep-bon-giai-doan
 - [ ] CNTP-Ngay04 2.1 `q4-xuong-ca-ca-phe` — Sơ đồ xương cá xếp nguyên nhân vào các nhánh chính rồi nối tới quả là vấn đề cần giải quyết
 - [ ] CNTP-Ngay04 3.1 `q4-thap-haccp-prp` — Hình tháp của slide đặt HACCP trên chương trình tiên quyết gồm GMP và SSOP còn GFSI liệt kê sáu chương trình
