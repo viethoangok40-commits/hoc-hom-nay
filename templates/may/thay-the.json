@@ -285,5 +285,72 @@
   ],
   "nguon": "- nguồn: Lê Văn Việt Mẫn và cs. (2011), tr.105 (qua Cảnh 3.2); kiến thức nền: safewater.org về UF, NF, RO; mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Hạt và khe màng không theo tỉ lệ kích thước thật. Việc muối nhỏ đi qua NF là kiến thức thêm đã đơn giản hóa (thực tế NF giữ một phần muối), cần đối chiếu bài giảng."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay01",
+   "canh": "3.1"
+  },
+  "moi": "mang-hai-dong",
+  "nhin": "bấm Chạy: hạt cam lớn đi hết ống màng ra thành retentate, giọt xanh xuyên qua màng xuống thành permeate; kéo chênh lệch áp suất về 0 thì dòng qua màng dừng",
+  "boPhan": [
+   "- bộ phận: Dòng vào | mã: vao | chức năng: Pha lỏng chứa các cấu tử cùng tan hoặc hạt rắn rất nhỏ (tr.104). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bơm tạo chênh lệch áp suất | mã: bom | chức năng: Tạo động lực là chênh lệch áp suất hai bên màng (tr.104–105). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Membrane (trong vỏ kín chịu áp) | mã: mang | chức năng: Tách cấu tử có phân tử lượng khác nhau; thiết bị luôn kín, chịu áp (tr.104–105). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Permeate (đi qua màng) | mã: permeate | chức năng: Dòng đi qua màng (tr.104). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Retentate (bị giữ lại) | mã: retentate | chức năng: Dòng bị giữ lại (tr.104). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Pha lỏng chứa nhiều cấu tử đi vào màng. | vì sao: Bài.",
+   "- bước: 2 | chữ: Bơm tạo chênh lệch áp suất hai bên màng; thiết bị kín, chịu áp. | vì sao: Bài.",
+   "- bước: 3 | chữ: Phần đi qua màng là permeate. | vì sao: Bài.",
+   "- bước: 4 | chữ: Phần bị giữ lại là retentate. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Lê Văn Việt Mẫn và cs. (2011), tr.104–105 (qua Cảnh 3.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: mô-đun hình ống, kiểu dòng chảy dọc màng, bơm và đồng hồ áp suất là cách vẽ của album (bài không nêu cấu hình dòng). Thanh áp suất chỉ đổi định tính; không vẽ tắc màng."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay01",
+   "canh": "4.1"
+  },
+  "moi": "do-phan-rieng-r",
+  "nhin": "kéo Cp từ 0 đến 10 g/L khi Cr giữ 10 g/L: số hạt phía permeate đổi và cột R cao thấp theo đúng công thức",
+  "boPhan": [
+   "- bộ phận: Phía retentate (Cr) | mã: retentate | chức năng: Cr là nồng độ trong retentate (tr.106). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Membrane | mã: mang | chức năng: Ngăn hai phía. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phía permeate (Cp) | mã: permeate | chức năng: Cp là nồng độ trong permeate (tr.106). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: R = 1 − Cp/Cr (0 đến 1) | mã: cotr | chức năng: R = 1 khi không qua màng, R = 0 khi qua hoàn toàn (tr.106). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Đo nồng độ cấu tử ở hai phía: Cr trong retentate, Cp trong permeate. | vì sao: Bài.",
+   "- bước: 2 | chữ: R = 1 − Cp/Cr, ví dụ Cp = 2, Cr = 10 cho R = 0,8. | vì sao: Bài (ví dụ giả định).",
+   "- bước: 3 | chữ: Cấu tử không qua màng thì R = 1, qua hoàn toàn thì R = 0. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Lê Văn Việt Mẫn và cs. (2011), tr.106 (qua Cảnh 4.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Cr cố định 10 g/L theo ví dụ giả định của bài; mỗi hạt ứng 0,5 g/L; hình bình và màng là cách vẽ của album, không phải số đo."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay01",
+   "canh": "5.1"
+  },
+  "moi": "trich-ly-ran-long",
+  "nhin": "bấm Chạy: hạt vàng từ trong miếng nguyên liệu đi ra dung môi, hạt xám ở lại; cột xanh lá thấp dần, cột xanh dương cao dần và dòng ra chậm lại",
+  "boPhan": [
+   "- bộ phận: Nguyên liệu rắn | mã: nguyenlieu | chức năng: Chứa cấu tử cần trích (tr.310). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dung môi | mã: dungmoi | chức năng: Hòa tan chọn lọc cấu tử trong nguyên liệu (tr.310). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cấu tử được trích | mã: cautu | chức năng: Đi ra dung môi do chênh lệch nồng độ (tr.310). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phần không tan ở lại | mã: khongtan | chức năng: Thể hiện tính chọn lọc. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nồng độ: nguyên liệu và dung môi | mã: chenhlech | chức năng: Chênh lệch nồng độ là động lực truyền khối (tr.310). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Nguyên liệu rắn ngập trong dung môi. | vì sao: Bài: chủ yếu là trích ly rắn – lỏng.",
+   "- bước: 2 | chữ: Dung môi hòa tan chọn lọc cấu tử, phần khác ở lại. | vì sao: Bài: hòa tan chọn lọc.",
+   "- bước: 3 | chữ: Cấu tử đi ra do chênh lệch nồng độ: đây là truyền khối. | vì sao: Bài.",
+   "- bước: 4 | chữ: Chênh lệch nồng độ nhỏ dần thì dòng truyền khối chậm lại. | vì sao: Kiến thức nền suy từ động lực là chênh lệch nồng độ; cần đối chiếu bài giảng."
+  ],
+  "nguon": "- nguồn: Lê Văn Việt Mẫn và cs. (2011), tr.310 (qua Cảnh 5.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: miếng nguyên liệu, hạt và hai cột nồng độ là cách vẽ; không có thời gian, nồng độ hay hiệu suất thật. Ý dòng truyền khối chậm dần là kiến thức nền."
  }
 ]
