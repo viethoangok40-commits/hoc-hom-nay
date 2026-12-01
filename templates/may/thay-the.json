@@ -198,5 +198,92 @@
   ],
   "nguon": "- nguồn: Lê Văn Việt Mẫn và cs. (2011), Công nghệ chế biến thực phẩm, mục 2.1.21, tr.283; mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Mô hình minh họa, KHÔNG phải lời giải truyền nhiệt: mặt đông được vẽ tiến đều cùng tốc độ từ mọi bề mặt, kể cả đáy. Chỉ đọc thứ tự miếng nào, phần nào đông trước; không đọc tỉ lệ thời gian, nhiệt độ hay bề dày lớp đông."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay01",
+   "canh": "1.1"
+  },
+  "moi": "luc-ly-tam",
+  "nhin": "bấm Chạy rồi kéo vận tốc góc: hạt đỏ nặng ra sát thành, hạt vàng nhẹ dồn về gần trục, mũi tên lực dài ra bốn lần khi ω gấp đôi",
+  "boPhan": [
+   "- bộ phận: Thùng quay chứa chất lỏng | mã: thung | chức năng: Quay để tạo lực ly tâm (tr.80). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cấu tử khối lượng riêng lớn | mã: nang | chức năng: Bị đưa ra xa trục. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cấu tử khối lượng riêng nhỏ | mã: nhe | chức năng: Dồn về gần trục. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lực ly tâm F = m·R·ω² | mã: luc | chức năng: Tỷ lệ với bán kính và bình phương vận tốc góc (tr.86). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Thùng quay tạo lực ly tâm lên các cấu tử. | vì sao: Bài: ly tâm dùng lực ly tâm để phân riêng.",
+   "- bước: 2 | chữ: Cấu tử khối lượng riêng lớn ra xa trục, nhỏ dồn về gần trục. | vì sao: Bài: yếu tố tạo khác biệt là khối lượng riêng; chiều đi là hệ quả vật lý.",
+   "- bước: 3 | chữ: F = m·R·ω²: gấp đôi bán kính thì lực gấp đôi, gấp đôi ω thì lực gấp bốn. | vì sao: Bài: công thức F = m·R·ω²."
+  ],
+  "nguon": "- nguồn: Lê Văn Việt Mẫn và cs. (2011), tr.80, 86 (qua Cảnh 1.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo. Hình thùng, hạt, tốc độ quay và tốc độ tách là cách vẽ của album; mũi tên chỉ so tương đối theo m·R·ω², không có đơn vị."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay01",
+   "canh": "1.2"
+  },
+  "moi": "vong-chan-mat-phan-chia",
+  "nhin": "kéo mép vòng chặn: mặt phân chia trắng giữa lớp xanh nặng ở ngoài và lớp vàng nhẹ ở trong dịch ra hoặc vào",
+  "boPhan": [
+   "- bộ phận: Bát ly tâm (cắt để nhìn) | mã: bat | chức năng: Quay để hai chất lỏng tách lớp (tr.80–83). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chất lỏng nặng (sát thành) | mã: nang | chức năng: Ra sát thành. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chất lỏng nhẹ (gần tâm) | mã: nhe | chức năng: Ở gần tâm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mặt phân chia pha | mã: matpc | chức năng: Nằm giữa hai lớp. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vòng chặn / dĩa trọng lực | mã: vongchan | chức năng: Phân định mặt phân chia (tr.80–83). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Chất lỏng nặng ra sát thành, chất lỏng nhẹ ở gần tâm. | vì sao: Bài.",
+   "- bước: 2 | chữ: Giữa hai lớp là mặt phân chia pha. | vì sao: Bài.",
+   "- bước: 3 | chữ: Vòng chặn hay dĩa trọng lực phân định mặt phân chia. | vì sao: Bài; hướng dịch chuyển khi đổi vòng là kiến thức nền."
+  ],
+  "nguon": "- nguồn: Lê Văn Việt Mẫn và cs. (2011), tr.80–83 (qua Cảnh 1.2); kiến thức nền: tài liệu máy ly tâm đĩa Alfa Laval và hướng dẫn về gravity disc; mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: bát cắt một phần, không vẽ chồng đĩa, cửa ra vẽ đơn giản; vị trí mặt phân chia theo thanh trượt chỉ định tính. Bốn loại hỗn hợp của cảnh chỉ vẽ trường hợp lỏng–lỏng. Cần kiểm tra: chiều dịch chuyển mặt phân chia theo vòng chặn trong giáo trình."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay01",
+   "canh": "1.3"
+  },
+  "moi": "yeu-to-tach-ly-tam",
+  "nhin": "kéo bốn thanh độ nhớt, gia nhiệt, vận tốc quay, lưu lượng và xem bao nhiêu giọt chạm thành trước cửa ra, cột xanh bên phải đổi theo",
+  "boPhan": [
+   "- bộ phận: Khe tách chứa pha lỏng | mã: khe | chức năng: Độ nhớt càng lớn thì trở lực càng lớn, tách càng chậm (tr.86). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cấu tử cần tách | mã: giot | chức năng: Chênh lệch khối lượng riêng không nên thấp hơn 3% (tr.86). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thành thu cấu tử đã tách | mã: thanh | chức năng: Nơi cấu tử tách được đi tới. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tỷ lệ tách được (định tính) | mã: hieuqua | chức năng: Đổi theo các yếu tố vận hành. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Độ nhớt cao thì trở lực lớn, tách chậm. | vì sao: Bài.",
+   "- bước: 2 | chữ: Gia nhiệt làm giảm độ nhớt nhưng có thể làm biến đổi vitamin, protein. | vì sao: Bài (tách béo sữa thường khoảng 60 °C).",
+   "- bước: 3 | chữ: Quay nhanh hơn thì lực lớn, tách tốt hơn nhưng máy phải bền và đắt hơn. | vì sao: Bài.",
+   "- bước: 4 | chữ: Lưu lâu thì tách tốt nhưng năng suất giảm. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Lê Văn Việt Mẫn và cs. (2011), tr.86–87 (qua Cảnh 1.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình định tính, không phải phép tính Stokes: khe tách, giọt, các thanh trượt và cột tỷ lệ là cách vẽ của album; không có số đo. Không có thanh riêng cho chênh lệch khối lượng riêng."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay01",
+   "canh": "3.2"
+  },
+  "moi": "bon-loai-mang",
+  "nhin": "bấm Chạy, cùng một hỗn hợp đặt trên bốn màng; số chấm trắng cho biết thứ tự màng; càng sang phải càng nhiều loại bị giữ, RO chỉ cho giọt nước qua",
+  "boPhan": [
+   "- bộ phận: Vi lọc MF | mã: mf | chức năng: Mao dẫn 0,01–2 µm, giữ tế bào vi sinh vật (tr.105). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Siêu lọc UF | mã: uf | chức năng: Giữ đại phân tử 2.000–300.000 Da (tr.105). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lọc nano NF | mã: nf | chức năng: Tách phân tử 300–1.000 Da (tr.105). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thẩm thấu ngược RO | mã: ro | chức năng: Giữ chất hòa tan, chỉ cho nước qua (tr.105). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: MF giữ tế bào vi sinh vật, mao dẫn 0,01–2 µm. | vì sao: Bài.",
+   "- bước: 2 | chữ: UF giữ thêm đại phân tử 2.000–300.000 Da. | vì sao: Bài.",
+   "- bước: 3 | chữ: NF tách phân tử 300–1.000 Da. | vì sao: Bài.",
+   "- bước: 4 | chữ: RO giữ các chất hòa tan, chỉ cho nước đi qua. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Lê Văn Việt Mẫn và cs. (2011), tr.105 (qua Cảnh 3.2); kiến thức nền: safewater.org về UF, NF, RO; mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Hạt và khe màng không theo tỉ lệ kích thước thật. Việc muối nhỏ đi qua NF là kiến thức thêm đã đơn giản hóa (thực tế NF giữ một phần muối), cần đối chiếu bài giảng."
  }
 ]
