@@ -47,7 +47,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 | CNTP-Ngay11 | 1 | 9 |
 | CNTP-Ngay10 | 4 | 6 |
 | CNTP-Ngay09 | 6 | 4 |
-| CNTP-Ngay05 | 3 | 7 |
+| CNTP-Ngay05 | 7 | 3 (01/12: thêm chan-ba-giai-doan 1.1, nhiet-do-tam-ba-duong 3.4, thiet-bi-ban-mong 4.4, thung-quay-va-canh-khuay 5.1) |
 | CNTP-Ngay04 | 0 | 10 |
 | CNTP-Ngay03 | 10 | 0 |
 | CNTP-Ngay02 | 5 | 5 (bài quản lý: ít cảnh có vật thể thật, không dựng hình cho đủ số) |
@@ -74,7 +74,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [ ] CNTP-Ngay04 3.1 `q4-thap-haccp-prp` — Hình tháp của slide đặt HACCP trên chương trình tiên quyết gồm GMP và SSOP còn GFSI liệt kê sáu chương trình
 - [ ] CNTP-Ngay04 4.2 `q4-phan-luong-mot-chieu` — Mục 3.3.3 chia kiểm soát quá trình thành năm nhóm và ngăn ô nhiễm chéo bằng phân luồng một chiều từ vùng bẩn sang vùng sạch
 - [x] CNTP-Ngay05 2.3 `q5-chan-hoi-nuoc` — Hệ thống chần hơi nước đưa nguyên liệu qua bảy bộ phận theo thứ tự 5, 1, 2, 3, 4 rồi ra cửa 7 → chan-hoi-duong-ham
-- [ ] CNTP-Ngay05 3.4 `q5-nhiet-do-tam` — Nhiệt độ thanh trùng cần theo dõi là nhiệt độ tâm sản phẩm chứ không phải nhiệt độ của hơi hay nước nóng
+- [x] CNTP-Ngay05 3.4 `q5-nhiet-do-tam` — Nhiệt độ thanh trùng cần theo dõi là nhiệt độ tâm sản phẩm chứ không phải nhiệt độ của hơi hay nước nóng → nhiet-do-tam-ba-duong
 - [x] CNTP-Ngay09 3.1 `q9-chan-ngam-phun` — chần ngâm và phun → chan-ngam-va-phun
 - [ ] CNTP-Ngay09 3.4 `q9-ong-xoan-nam-ngang` — Thiết bị gia nhiệt dạng ống xoắn nằm ngang dùng để đun nóng rau quả đã nghiền xé và nước quả
 - [x] CNTP-Ngay10 1.2 `q10-ba-phuong-phap` — ba phương pháp cô đặc → co-dac-ba-phuong-phap

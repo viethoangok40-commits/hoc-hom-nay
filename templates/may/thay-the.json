@@ -1108,5 +1108,85 @@
   ],
   "nguon": "- nguồn: Giannakourou và cs. (2026) (qua Cảnh 5.1); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Thời gian nén lại, không có đơn vị; dạng tăng theo hàm mũ ứng với đường đẳng nhiệt gần thẳng; mốc 0,6 là mức bài nêu cho ổn định vi sinh của thực phẩm khô."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay05",
+   "canh": "1.1"
+  },
+  "moi": "chan-ba-giai-doan",
+  "nhin": "bấm Chạy, nguyên liệu trên băng lưới nhúng lần lượt qua hai ngăn nước nóng rồi ngăn nước lạnh, chấm vàng chạy trên đường nhiệt độ tăng, giữ ngang rồi giảm nhanh",
+  "boPhan": [
+   "- bộ phận: Giai đoạn 1: gia nhiệt | mã: gianhiet | chức năng: Gia nhiệt nguyên liệu đến nhiệt độ chần (tr.222). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Giai đoạn 2: giữ nhiệt | mã: giunhiet | chức năng: Giữ ở nhiệt độ chần trong một khoảng thời gian xác định (tr.222). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Giai đoạn 3: làm nguội nhanh | mã: lamnguoi | chức năng: Làm nguội nhanh, hoặc chuyển nhanh sang công đoạn chế biến tiếp theo (tr.222). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nguyên liệu rau quả | mã: nguyenlieu | chức năng: Với nước nóng thì nguyên liệu được nhúng vào nước (tr.222). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đường nhiệt độ theo giai đoạn | mã: duongnhiet | chức năng: Cách vẽ định tính của ba giai đoạn. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Gia nhiệt nguyên liệu đến nhiệt độ chần. | vì sao: Bài (LVVM tr.222).",
+   "- bước: 2 | chữ: Giữ ở nhiệt độ chần trong một khoảng thời gian xác định. | vì sao: Bài (LVVM tr.222).",
+   "- bước: 3 | chữ: Làm nguội nhanh, hoặc chuyển nhanh sang công đoạn chế biến tiếp theo. | vì sao: Bài (LVVM tr.222)."
+  ],
+  "nguon": "- nguồn: Lê Văn Việt Mẫn và cs. (2011), tr.222 (qua Cảnh 1.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải một máy chần cụ thể trong giáo trình: máng ba ngăn, băng lưới, hơi bốc và đường nhiệt độ là cách vẽ của album; không có số nhiệt độ, thời gian; độ dài ngăn không phải tỉ lệ thời gian. Không vẽ chần bằng hơi nước (xem Cảnh 2.3)."
+ },
+ {
+  "cu": "q5-nhiet-do-tam",
+  "moi": "nhiet-do-tam-ba-duong",
+  "nhin": "bấm Chạy, ba đường nhiệt độ của tác nhân gia nhiệt, bao bì và tâm hộp được vẽ lần lượt, ba đầu đo trên hộp cắt hở sáng theo từng đường, cuối cùng một vạch quét qua cả ba",
+  "boPhan": [
+   "- bộ phận: Tác nhân gia nhiệt (đường đỏ) | mã: tacnhan | chức năng: Hơi nước hoặc nước nóng gia nhiệt cho sản phẩm trong bao bì (tr.235). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bao bì (đường vàng) | mã: baobi | chức năng: Nhiệt độ tâm tăng chậm hơn nhiệt độ bề mặt hay bao bì (tr.235). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tâm sản phẩm (đường xanh) | mã: tam | chức năng: Là nhiệt độ cần theo dõi; có thể thấp hơn nhiệt độ tác nhân gia nhiệt (tr.235). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sản phẩm trong hộp | mã: sanpham | chức năng: Được xử lý nhiệt trong bao bì (tr.235). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Ba đường nhiệt độ theo thời gian | mã: dothi | chức năng: Nhiệt độ tâm không phải hằng số trong quá trình (tr.235). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Đồ thị minh họa định tính, không có số đo và không có trục chia độ; hộp cắt hở, buồng hơi, ba đầu đo, hình dạng đường cong và việc đỉnh đường tâm đến muộn là cách vẽ của album. Không cho biết tâm chậm bao nhiêu phút (xem Cảnh 4.2). Cần kiểm tra: cô chưa chắc dùng hình này."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay05",
+   "canh": "4.4"
+  },
+  "moi": "thiet-bi-ban-mong",
+  "nhin": "bấm Chạy, thực phẩm lỏng màu vàng đi lên và môi chất nóng màu đỏ đi xuống trong các khe xen kẽ giữa những bản mỏng có gân, mũi tên cam là nhiệt đi qua thành bản; bấm Tách để thấy bản, gioăng và hai dòng (mô hình thêm sau, dựng theo mô tả của sách và trang kỹ thuật Alfa Laval, chưa đối chiếu slide; câu “không dựng hoạt hình” ở phần chữ được viết trước khi có mô hình này)",
+  "boPhan": [
+   "- bộ phận: Bản mỏng có khe lồi lõm | mã: ban | chức năng: Bề mặt có khe lồi lõm để tăng hệ số truyền nhiệt (tr.240–250). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Gioăng | mã: gioang | chức năng: Làm kín và dẫn hai lưu chất vào các khe xen kẽ (Alfa Laval). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thực phẩm lỏng | mã: sanpham | chức năng: Nhóm xử lý ngoài bao bì chỉ áp dụng cho thực phẩm lỏng, kết hợp rót vô trùng vào bao bì vô trùng (tr.240–250). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Môi chất gia nhiệt | mã: moichat | chức năng: Chảy trong khe xen kẽ với thực phẩm để cấp nhiệt (Alfa Laval). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhiệt đi qua thành bản | mã: nhiet | chức năng: Nhiệt truyền qua thành bản giữa hai khe (Alfa Laval). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Khung ép | mã: khung | chức năng: Cần kiểm tra | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Nhiều bản mỏng có khe lồi lõm xếp song song, viền gioăng. | vì sao: Bài: khe lồi lõm để tăng hệ số truyền nhiệt.",
+   "- bước: 2 | chữ: Thực phẩm lỏng và môi chất nóng đi trong các khe xen kẽ. | vì sao: Trang kỹ thuật Alfa Laval về thiết bị bản mỏng có gioăng (nguồn ngoài bài).",
+   "- bước: 3 | chữ: Nhiệt qua thành bản sang thực phẩm; hai dòng không trộn nhau; sau đó rót vô trùng. | vì sao: Bài: ngoài bao bì, kết hợp rót vô trùng; truyền qua thành bản theo Alfa Laval."
+  ],
+  "nguon": "- nguồn: Lê Văn Việt Mẫn và cs. (2011), tr.240–250 (qua Cảnh 4.4); Alfa Laval, \"How gasketed plate heat exchangers work\" (https://www.alfalaval.com/microsites/gasketed-plate-heat-exchangers/tools/how-gphes-work/); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: sáu bản kéo rời cho dễ thấy (máy thật ép sát), số khe, hình gân, màu, tốc độ và chiều lên xuống là cách vẽ; hai dòng vẽ ngược chiều là cách bố trí thường nêu, không phải lúc nào cũng vậy; chỉ vẽ đoạn gia nhiệt, không vẽ giữ nhiệt, hồi nhiệt, làm nguội và đường ống. Cần đối chiếu với bài giảng vì chưa có slide của cô về thiết bị này."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay05",
+   "canh": "5.1"
+  },
+  "moi": "thung-quay-va-canh-khuay",
+  "nhin": "bấm Chạy, thùng quay đảo hai loại hạt rời cho xen vào nhau, sau đó cánh khuấy mái chèo trộn hai lớp chất lỏng cho cùng một màu",
+  "boPhan": [
+   "- bộ phận: Thùng quay | mã: thungquay | chức năng: Thiết bị cho vật liệu rời (slide mục 4.1). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hai loại vật liệu rời | mã: vatlieuroi | chức năng: Đảo trộn là khuấy trộn cơ học để các thành phần phân bố đều nhau (slide mục 4.1). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cánh khuấy mái chèo | mã: canhkhuay | chức năng: Dùng cho hai chất lỏng độ nhớt thấp (slide mục 4.1). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hai chất lỏng | mã: chatlong | chức năng: Hai cấu tử được pha trộn để thu hỗn hợp đáp ứng yêu cầu (phối chế). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thùng khuấy | mã: binh | chức năng: Cần kiểm tra | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Trước khi trộn, mỗi cấu tử còn nằm riêng một chỗ. | vì sao: Trạng thái ban đầu (cách vẽ).",
+   "- bước: 2 | chữ: Vật liệu rời: thùng quay đảo cho các thành phần phân bố đều. | vì sao: Bài: thùng quay cho vật liệu rời.",
+   "- bước: 3 | chữ: Hai chất lỏng độ nhớt thấp: cánh khuấy trộn cho đều. | vì sao: Bài: cánh khuấy mái chèo và turbine cho hai chất lỏng độ nhớt thấp."
+  ],
+  "nguon": "- nguồn: Bài CNTP-Ngay05 Cảnh 5.1 (slide mục 4.1, ghi chú lớp 28/10); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: thùng chọn dạng hai hình nón vì là một dạng thùng quay phổ biến (bài nói có 5 dạng nhưng không liệt kê), hạt, màu, đường trộn, tốc độ quay và thời gian trộn là cách vẽ; mức đều trên hình không phải kết quả tính. Không vẽ trộn ribbon và cánh turbine."
  }
 ]
