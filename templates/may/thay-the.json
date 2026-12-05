@@ -2059,5 +2059,110 @@
   ],
   "nguon": "- nguồn: LibreTexts, Smith; OpenStax Biology 2e (qua Cảnh 4.2); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Mỗi đĩa sáu cạnh tượng trưng một gốc glucose; kích thước, số gốc và khoảng cách không theo thật. Không khẳng định enzyme nào làm bước cuối hay cắt loại liên kết nào."
+ },
+ {
+  "them": {
+   "bai": "D014",
+   "canh": "1.1"
+  },
+  "moi": "hat-ban-tinh-the",
+  "nhin": "hạt cắt đôi lộ các lớp tinh thể xanh xen lớp vô định hình cam",
+  "boPhan": [
+   "- bộ phận: Vùng tinh thể | mã: tinhthe | chức năng: Nơi các chuỗi xếp trật tự. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vùng vô định hình | mã: vdh | chức năng: Xen kẽ giữa các vùng tinh thể. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hạt tinh bột | mã: hat | chức năng: Vật liệu bán tinh thể. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước xung quanh | mã: nuoc | chức năng: Bài hỏi điều gì xảy ra khi có nước và nhiệt. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Hạt tinh bột là vật liệu bán tinh thể. | vì sao: Bài.",
+   "- bước: 2 | chữ: Vùng tinh thể chứa chuỗi xếp trật tự. | vì sao: Bài.",
+   "- bước: 3 | chữ: Xen kẽ vùng vô định hình. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Ratnayake và Jackson (2006) (qua Cảnh 1.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, kích thước, số hạt và thời gian không theo thật. Các lớp đồng tâm là cách vẽ."
+ },
+ {
+  "them": {
+   "bai": "D014",
+   "canh": "1.2"
+  },
+  "moi": "xoan-kep-nhanh-ngoai",
+  "nhin": "bốn cặp xoắn kép dựng từ điểm nhánh, chấm vàng nối giữa chúng, amylose nằm vùng dưới",
+  "boPhan": [
+   "- bộ phận: Xoắn kép của nhánh ngoài | mã: xoankep | chức năng: Hai chuỗi nhánh quấn nhau. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Liên kết hydro | mã: hydro | chức năng: Nối các xoắn thành tinh thể. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Điểm nhánh | mã: diemnhanh | chức năng: Nằm ở vùng vô định hình. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Amylose | mã: amylose | chức năng: Chủ yếu ở vùng vô định hình. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Nhánh ngoài amylopectin xếp thành xoắn kép. | vì sao: Bài.",
+   "- bước: 2 | chữ: Liên kết hydro giữ thành tinh thể. | vì sao: Bài.",
+   "- bước: 3 | chữ: Amylose và điểm nhánh tạo vùng vô định hình. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Ratnayake và Jackson (2006); Teng và cs. (2025) (qua Cảnh 1.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, kích thước, số hạt và thời gian không theo thật."
+ },
+ {
+  "them": {
+   "bai": "D014",
+   "canh": "2.3"
+  },
+  "moi": "ho-hoa-khong-cat-chuoi",
+  "nhin": "bấm Chạy: nhiệt tăng, chuỗi rối tung nhưng vẫn liền; hai đỉnh đo giữ nguyên vị trí",
+  "boPhan": [
+   "- bộ phận: Các chuỗi tinh bột | mã: chuoi | chức năng: Mất trật tự nhưng không đứt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhiệt độ 35–90 °C | mã: nhiet | chức năng: Các mức đã thử trong nghiên cứu. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hai đỉnh HPSEC | mã: pho | chức năng: Vị trí đỉnh giữ nguyên giữa các mức. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hồ hóa không phải thủy phân | mã: ten | chức năng: Phá trật tự chứ không cắt chuỗi. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Gia nhiệt làm chuỗi mất trật tự. | vì sao: Bài.",
+   "- bước: 2 | chữ: Vị trí đỉnh amylopectin và amylose không đổi. | vì sao: Bài.",
+   "- bước: 3 | chữ: Hồ hóa không cắt đứt chuỗi. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Ratnayake và Jackson (2006) (qua Cảnh 2.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, kích thước, số hạt và thời gian không theo thật. Hình dạng đỉnh vẽ định tính."
+ },
+ {
+  "them": {
+   "bai": "D014",
+   "canh": "3.2"
+  },
+  "moi": "hat-lon-hat-nho-vo",
+  "nhin": "kéo nhiệt độ từ 30 đến 80: hạt lớn trương và vỡ trước, hạt nhỏ vỡ sau",
+  "boPhan": [
+   "- bộ phận: Hạt lớn | mã: hatlon | chức năng: Trương trước, bắt đầu vỡ khoảng 55–60 °C. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hạt nhỏ | mã: hatnho | chức năng: Bắt đầu vỡ muộn hơn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mảnh hạt vỡ | mã: manh | chức năng: Các hạt không đồng nhất nên không vỡ cùng lúc. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhiệt độ | mã: nhiet | chức năng: Mỗi loại tinh bột có khoảng riêng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Đến 50 °C hạt còn nguyên. | vì sao: Bài.",
+   "- bước: 2 | chữ: Hạt lớn trương và vỡ trước. | vì sao: Bài.",
+   "- bước: 3 | chữ: Hạt nhỏ vỡ muộn hơn: nên là một khoảng. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Ratnayake và Jackson (2006) (qua Cảnh 3.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, kích thước, số hạt và thời gian không theo thật. Mốc vỡ của hạt nhỏ là cách vẽ."
+ },
+ {
+  "them": {
+   "bai": "D014",
+   "canh": "4.1"
+  },
+  "moi": "it-nuoc-nhieu-duong",
+  "nhin": "kéo lượng nước và đường: ít nước hoặc nhiều đường thì cột nhiệt độ cần dâng cao và hạt trương ít hơn",
+  "boPhan": [
+   "- bộ phận: Hạt tinh bột | mã: hat | chức năng: Thiếu nước thì chưa hydrat hóa đủ, còn giữ cấu trúc. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước sẵn có | mã: nuoc | chức năng: Ít nước thì hồ hóa có thể chưa hoàn tất. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đường | mã: duong | chức năng: Có thể giữ nước nên tinh bột còn ít nước hơn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhiệt độ hồ hóa | mã: nhiet | chức năng: Cao hơn khi ít nước hoặc nhiều đường. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Ít nước thì hạt không hydrat hóa đủ. | vì sao: Bài.",
+   "- bước: 2 | chữ: Cần nhiệt độ cao hơn. | vì sao: Bài.",
+   "- bước: 3 | chữ: Đường cũng làm tăng nhiệt độ hồ hóa. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Chiodetti và cs. (2024); bách khoa thực phẩm (qua Cảnh 4.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Cột nhiệt độ chỉ đúng chiều tăng giảm, không có số; việc đường giữ nước là một giả thuyết."
  }
 ]
