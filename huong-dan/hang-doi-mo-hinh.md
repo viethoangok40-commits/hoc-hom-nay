@@ -59,7 +59,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 | D017 | 0 | 10 |
 | D014 | 1 | 9 |
 | D011 | 1 | 9 |
-| D010 | 1 | 9 |
+| D010 | 5 | 5 |
 | D009 | 6 | 4 |
 | D008 | 10 | 0 |
 | D007 | 10 | 0 |
@@ -94,8 +94,8 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [x] D006 2.1 `nacl-chuyen-electron` — Natri nhường, clo nhận: liên kết ion → lien-ket-ion-nacl
 - [x] D006 3.2 `lien-ket-hydro` — Trong nước lỏng liên kết hydro liên tục hình thành và đứt → lien-ket-hydro-dong
 - [x] D007 1.2 `nuoc-bi-nhot` — Nước bị nhốt không bị hút chặt, chỉ bị giam trong cấu trúc → te-bao-nuoc-bi-nhot
-- [ ] D010 2.1 `ban-do-on-dinh` — Mỗi loại phản ứng có một đường riêng trên bản đồ
-- [ ] D010 4.2 `hang-rao` — Nhiều rào nhỏ có thể hiệp đồng hơn một rào lớn
+- [x] D010 2.1 `ban-do-on-dinh` — Mỗi loại phản ứng có một đường riêng trên bản đồ → ban-do-on-dinh-3d
+- [x] D010 4.2 `hang-rao` — Nhiều rào nhỏ có thể hiệp đồng hơn một rào lớn → hang-rao-bon-lop
 - [ ] D011 2.3 `dong-phan-hexose` — Glucose, galactose và fructose cùng C6H12O6 nên là đồng phân của nhau
 - [x] D011 4.1 `dong-vong-glucose` — Glucose đóng vòng khi nhóm OH ở C5 tấn công nhóm aldehyde ở C1 → glucose-dong-vong
 - [ ] D012 1.2 `ngung-tu-glycoside` — Nối hai đường đơn là phản ứng mất nước; chiều ngược lại là thủy phân
@@ -157,7 +157,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [ ] D009 5.1 — Nước đi qua màng theo chênh lệch aw, nên aw trong gói tăng dần
 - [ ] D009 6.2 — Họ thấy hai nhánh đều dạng S và vòng trễ lớn ở aw thấp
 - [ ] D010 1.2 — Báo cáo NASA của Labuza nhìn đúng vào câu hỏi này
-- [ ] D010 2.2 — Maillard có đỉnh vì hai lực ngược nhau
+- [x] D010 2.2 — Maillard có đỉnh vì hai lực ngược nhau → maillard-hai-luc
 - [ ] D011 3.2 — Glucose và galactose là epimer: chỉ khác ở một tâm bất đối là C4
 - [ ] D012 4.1 — Thủy phân sucrose bằng acid loãng hoặc enzyme cho hỗn hợp glucose và fructose 1:1
 - [ ] D012 4.3 — Đường nghịch đảo tan trong dung dịch dễ hơn sucrose nên dùng trong mứt kẹo và đồ hộp

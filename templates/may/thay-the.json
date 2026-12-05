@@ -1521,5 +1521,81 @@
   ],
   "nguon": "- nguồn: Slide thời gian cô đặc (qua Cảnh 5.2); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Đơn vị thời gian là tương đối, không phải phút; việc liên tục ít chịu nhiệt hơn là giải thích của album."
+ },
+ {
+  "cu": "ban-do-on-dinh",
+  "moi": "ban-do-on-dinh-3d",
+  "nhin": "kéo aw: mặt cắt xanh chạy dọc trục, bốn chấm cho thấy mỗi phản ứng ở mức khác nhau; đường Maillard có đỉnh rồi hạ",
+  "boPhan": [
+   "- bộ phận: Trục aw | mã: truc | chức năng: Không có số trên trục đứng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vi sinh vật | mã: vsv | chức năng: Tăng mạnh từ ẩm trung bình. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Enzyme | mã: enzyme | chức năng: Hoạt động cả ở aw thấp. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Maillard | mã: maillard | chức năng: Có đỉnh. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Oxy hóa lipid | mã: lipid | chức năng: Cực đại ở ẩm trung bình. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mặt cắt | mã: chon | chức năng: So tại một aw. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Định tính, không có số trên trục đứng; hình dạng và vị trí đỉnh chỉ minh họa xu hướng, không so được vị trí đỉnh giữa các đường; báo cáo gốc nói về hệ mô hình."
+ },
+ {
+  "cu": "hang-rao",
+  "moi": "hang-rao-bon-lop",
+  "nhin": "bấm Chạy: đường sau bị một rào cao chặn; đường trước lần lượt dựng bốn rào thấp, vi sinh vật qua được ít dần rồi bị chặn hết",
+  "boPhan": [
+   "- bộ phận: Một rào cao | mã: lon | chức năng: Một yếu tố mạnh. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Rào aw | mã: aw | chức năng: Mức vừa. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Rào pH | mã: ph | chức năng: Đích khác. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Rào nhiệt độ | mã: nhietdo | chức năng: Rào quan trọng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Rào chất bảo quản | mã: baoquan | chức năng: Đủ bốn thì chặn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vi sinh vật | mã: vsv | chức năng: Phải vượt rào. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Ẩn dụ, không có số; không nói bốn rào này đủ cho sản phẩm nào; hiệp đồng là giả thuyết của tác giả; độ cao rào không theo đơn vị."
+ },
+ {
+  "them": {
+   "bai": "D010",
+   "canh": "2.2"
+  },
+  "moi": "maillard-hai-luc",
+  "nhin": "kéo aw từ thấp lên cao: cột \"gặp nhau\" tăng, rồi cột \"bị cản\" tăng theo, cột tốc độ lên đỉnh rồi hạ",
+  "boPhan": [
+   "- bộ phận: Môi trường | mã: hop | chức năng: Chứa chất phản ứng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đường khử | mã: duong | chức năng: Chất phản ứng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhóm amin | mã: amin | chức năng: Chất phản ứng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước | mã: nuoc | chức năng: Môi trường và pha loãng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sản phẩm nâu | mã: nau | chức năng: Kèm nước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lực tăng | mã: lucgap | chức năng: Dễ gặp nhau. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lực giảm | mã: luccan | chức năng: Pha loãng, ức chế. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tốc độ | mã: tong | chức năng: Có đỉnh. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Nước nhiều hơn giúp chất phản ứng gặp nhau. | vì sao: Bài.",
+   "- bước: 2 | chữ: aw cao thì pha loãng và nước ức chế sản phẩm. | vì sao: Bài.",
+   "- bước: 3 | chữ: Hai lực cộng lại cho tốc độ có đỉnh. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Labuza (1971) (qua Cảnh 2.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Định tính: vị trí đỉnh và độ cao các cột chỉ để ra dạng có đỉnh, không phải số liệu."
+ },
+ {
+  "them": {
+   "bai": "D010",
+   "canh": "3.2"
+  },
+  "moi": "chong-oxy-hoa-bha",
+  "nhin": "bấm Chạy: gốc tự do lan dọc chuỗi lipid rồi bị chất chống oxy hóa chặn; kim thời gian đi qua hai thanh hạn dùng dưới 3 tháng và khoảng một năm",
+  "boPhan": [
+   "- bộ phận: Lipid | mã: chuoi | chức năng: Bị oxy hóa. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Gốc tự do | mã: goc | chức năng: Lan truyền. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chất chống oxy hóa | mã: bha | chức năng: Cắt chuỗi. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Giải hấp | mã: giaihap | chức năng: Dưới 3 tháng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hấp phụ | mã: happhu | chức năng: Khoảng một năm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thời gian | mã: truc | chức năng: Tháng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Chất chống oxy hóa cắt chuỗi gốc tự do. | vì sao: Bài.",
+   "- bước: 2 | chữ: Sản phẩm giải hấp vẫn chỉ bền dưới 3 tháng. | vì sao: Bài.",
+   "- bước: 3 | chữ: Sản phẩm hấp phụ thêm BHA có thể bền khoảng một năm. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Labuza (1971) (qua Cảnh 3.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Cơ chế BHA cắt chuỗi là kiến thức nền; hai mốc thời gian là của báo cáo cho thực phẩm ẩm trung bình, không dùng cho sản phẩm cụ thể."
  }
 ]
