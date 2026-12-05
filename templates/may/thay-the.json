@@ -1758,5 +1758,157 @@
   ],
   "nguon": "- nguồn: LibreTexts, Riverland (qua Cảnh 4.3); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: 100 hạt tượng trưng; tốc độ đổi dạng không theo thật."
+ },
+ {
+  "them": {
+   "bai": "D012",
+   "canh": "1.1"
+  },
+  "moi": "cau-glycoside",
+  "nhin": "hai vòng đường nối qua một oxy, vòng vàng khoanh carbon anomer",
+  "boPhan": [
+   "- bộ phận: Đường thứ nhất | mã: duong1 | chức năng: Góp carbon anomer. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đường thứ hai | mã: duong2 | chức năng: Góp một nhóm OH. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Carbon anomer | mã: canomer | chức năng: C1 của glucose, từng là nhóm aldehyde. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cầu oxy | mã: cauo | chức năng: Liên kết carbon – oxy – carbon. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Carbon anomer của đường thứ nhất tham gia. | vì sao: Bài.",
+   "- bước: 2 | chữ: Nối với một nhóm OH của đường thứ hai qua oxy. | vì sao: Bài.",
+   "- bước: 3 | chữ: Hai đường đơn thành một đường đôi. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: LibreTexts, Brevard College (qua Cảnh 1.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Vòng đường vẽ phẳng, lược phần lớn nhóm OH; độ dài và góc liên kết không theo thật."
+ },
+ {
+  "cu": "ngung-tu-glycoside",
+  "moi": "ngung-tu-mat-nuoc",
+  "nhin": "bấm Chạy: hai glucose tiến lại, một phân tử nước rời ra, cầu oxy hiện ra nối hai vòng",
+  "boPhan": [
+   "- bộ phận: Glucose thứ nhất | mã: duong1 | chức năng: OH ở C1 hướng xuống. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Glucose thứ hai | mã: duong2 | chức năng: Có OH ở C4. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phần sẽ rời ra | mã: phanroi | chức năng: OH ở C1 và H của OH ở C4. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phân tử nước | mã: nuoc | chức năng: Phản ứng nối là phản ứng mất nước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cầu oxy mới | mã: cau | chức năng: Liên kết glycoside C1 – C4. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Vòng đường vẽ phẳng, lược phần lớn nhóm OH; độ dài và góc liên kết không theo thật. Không biểu diễn cơ chế trung gian."
+ },
+ {
+  "them": {
+   "bai": "D012",
+   "canh": "2.1"
+  },
+  "moi": "maltose-alpha-1-4",
+  "nhin": "hai glucose nối bằng cầu α-1,4 phía dưới, glucose bên phải còn OH ở C1",
+  "boPhan": [
+   "- bộ phận: Glucose thứ nhất | mã: duong1 | chức năng: Góp C1. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Glucose thứ hai | mã: duong2 | chức năng: Góp C4. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Liên kết α-1,4 | mã: cau | chức năng: Nối đầu nối đuôi. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: OH ở C1 còn tự do | mã: tudo | chức năng: Carbon anomer của glucose bên phải chưa dùng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Hai D-glucose. | vì sao: Bài.",
+   "- bước: 2 | chữ: Nối đầu nối đuôi C1 – C4 kiểu α. | vì sao: Bài.",
+   "- bước: 3 | chữ: Thủy phân cho hai glucose. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: LibreTexts; OpenStax Biology 2e (qua Cảnh 2.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Vòng đường vẽ phẳng, lược phần lớn nhóm OH; độ dài và góc liên kết không theo thật."
+ },
+ {
+  "them": {
+   "bai": "D012",
+   "canh": "2.2"
+  },
+  "moi": "lactose-beta-1-4",
+  "nhin": "galactose và glucose nối bằng cầu β-1,4 phía trên",
+  "boPhan": [
+   "- bộ phận: Galactose | mã: duong1 | chức năng: Góp C1. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Glucose | mã: duong2 | chức năng: Góp C4. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Liên kết β-1,4 | mã: cau | chức năng: Hướng cầu khác maltose. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: OH ở C1 còn tự do | mã: tudo | chức năng: Carbon anomer của glucose chưa dùng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Một galactose và một glucose. | vì sao: Bài.",
+   "- bước: 2 | chữ: Nối bằng liên kết β-1,4. | vì sao: Bài.",
+   "- bước: 3 | chữ: Thủy phân bằng acid hoặc lactase cho hai đường đơn. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: LibreTexts (qua Cảnh 2.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Vòng đường vẽ phẳng, lược phần lớn nhóm OH; độ dài và góc liên kết không theo thật."
+ },
+ {
+  "them": {
+   "bai": "D012",
+   "canh": "2.3"
+  },
+  "moi": "sucrose-dau-doi-dau",
+  "nhin": "glucose vòng sáu và fructose vòng năm nối đầu với đầu",
+  "boPhan": [
+   "- bộ phận: Glucose | mã: duong1 | chức năng: Góp C1, một carbon anomer. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Fructose | mã: duong2 | chức năng: Góp C2, cũng là carbon anomer. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Liên kết α-1,β-2 | mã: cau | chức năng: Nối đầu với đầu. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: D-glucose và D-fructose. | vì sao: Bài.",
+   "- bước: 2 | chữ: C1 của glucose nối C2 của fructose. | vì sao: Bài.",
+   "- bước: 3 | chữ: Cả hai carbon anomer đã tham gia liên kết. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: OpenStax Biology 2e (qua Cảnh 2.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Vòng đường vẽ phẳng, lược phần lớn nhóm OH; độ dài và góc liên kết không theo thật."
+ },
+ {
+  "them": {
+   "bai": "D012",
+   "canh": "3.1"
+  },
+  "moi": "duong-khu-vong-mo",
+  "nhin": "bấm Chạy: vòng mở lộ nhóm aldehyde rồi đóng lại ở dạng khác",
+  "boPhan": [
+   "- bộ phận: Vòng đường | mã: vong | chức năng: Mở được khi carbon anomer còn tự do. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Carbon anomer tự do | mã: c1 | chức năng: Chưa nằm trong liên kết glycoside. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: OH ở C1 | mã: oh | chức năng: Đổi hướng giữa α và β. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhóm aldehyde khi mở vòng | mã: cho | chức năng: Đặc trưng của đường khử. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Đường khử còn một carbon anomer tự do. | vì sao: Bài.",
+   "- bước: 2 | chữ: Vòng mở được thành nhóm aldehyde. | vì sao: Bài.",
+   "- bước: 3 | chữ: Dạng α và β chuyển qua lại. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: LibreTexts (qua Cảnh 3.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Vòng đường vẽ phẳng, lược phần lớn nhóm OH; độ dài và góc liên kết không theo thật. Thời gian chuyển dạng không theo thật."
+ },
+ {
+  "cu": "phan-biet-duong-khu",
+  "moi": "ba-duong-doi-khu",
+  "nhin": "ba hàng maltose, lactose, sucrose; vòng vàng chỉ carbon anomer còn tự do ở hai hàng đầu",
+  "boPhan": [
+   "- bộ phận: Maltose | mã: maltose | chức năng: Còn một carbon anomer tự do. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lactose | mã: lactose | chức năng: Còn một carbon anomer tự do. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sucrose | mã: sucrose | chức năng: Cả hai carbon anomer đã dùng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Carbon anomer còn tự do | mã: tudo | chức năng: Dấu hiệu của đường khử. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Vòng đường vẽ phẳng, lược phần lớn nhóm OH; độ dài và góc liên kết không theo thật."
+ },
+ {
+  "them": {
+   "bai": "D012",
+   "canh": "4.1"
+  },
+  "moi": "nghich-dao-sucrose",
+  "nhin": "bấm Chạy: nước vào cắt cầu, sucrose tách thành glucose và fructose, kim chỉ chiều quay đảo sang bên kia",
+  "boPhan": [
+   "- bộ phận: Glucose | mã: glucose | chức năng: Một trong hai sản phẩm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Fructose | mã: fructose | chức năng: Sản phẩm còn lại, tỉ lệ mol 1:1. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cầu glycoside | mã: cau | chức năng: Bị cắt khi thủy phân. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước | mã: nuoc | chức năng: Được thêm vào liên kết. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Acid loãng hoặc invertase | mã: xuctac | chức năng: Xúc tác thủy phân. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chiều quay ánh sáng phân cực | mã: quay | chức năng: Đảo chiều nên gọi là đường nghịch đảo. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Thêm nước với acid loãng hoặc invertase. | vì sao: Bài.",
+   "- bước: 2 | chữ: Sucrose tách thành glucose và fructose 1:1. | vì sao: Bài.",
+   "- bước: 3 | chữ: Chiều quay ánh sáng đảo ngược: đường nghịch đảo. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: LibreTexts (qua Cảnh 4.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Vòng đường vẽ phẳng, lược phần lớn nhóm OH; độ dài và góc liên kết không theo thật. Góc của kim không phải số đo độ quay."
  }
 ]
