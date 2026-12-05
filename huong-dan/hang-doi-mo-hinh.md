@@ -52,7 +52,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 | CNTP-Ngay03 | 10 | 0 |
 | CNTP-Ngay02 | 5 | 5 (bài quản lý: ít cảnh có vật thể thật, không dựng hình cho đủ số) |
 | CNTP-Ngay01 | 10 | 0 |
-| D012 | 0 | 10 |
+| D012 | 8 | 2 |
 | D013 | 0 | 10 |
 | D015 | 0 | 10 |
 | D016 | 0 | 10 |
@@ -98,8 +98,8 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [x] D010 4.2 `hang-rao` — Nhiều rào nhỏ có thể hiệp đồng hơn một rào lớn → hang-rao-bon-lop
 - [x] D011 2.3 `dong-phan-hexose` — Glucose, galactose và fructose cùng C6H12O6 nên là đồng phân của nhau → ba-hexose-dong-phan
 - [x] D011 4.1 `dong-vong-glucose` — Glucose đóng vòng khi nhóm OH ở C5 tấn công nhóm aldehyde ở C1 → glucose-dong-vong
-- [ ] D012 1.2 `ngung-tu-glycoside` — Nối hai đường đơn là phản ứng mất nước; chiều ngược lại là thủy phân
-- [ ] D012 3.2 `phan-biet-duong-khu` — Maltose và lactose còn một carbon anomer tự do còn sucrose đã dùng cả hai
+- [x] D012 1.2 `ngung-tu-glycoside` — Nối hai đường đơn là phản ứng mất nước; chiều ngược lại là thủy phân → ngung-tu-mat-nuoc
+- [x] D012 3.2 `phan-biet-duong-khu` — Maltose và lactose còn một carbon anomer tự do còn sucrose đã dùng cả hai → ba-duong-doi-khu
 - [ ] D013 3.1 `amylose-amylopectin-nhanh` — Amylopectin có chuỗi chính α-1,4 và các nhánh nối bằng liên kết α-1,6
 - [ ] D013 4.1 `iot-amylose-amylopectin` — Amylose cho màu xanh tím với iot, còn amylopectin chỉ cho màu nâu đỏ nhạt hơn
 - [ ] D015 2.2 `thoai-hoa-hai-toc-do` — Amylopectin thoái hóa chậm hơn, kéo dài từ vài ngày đến vài tuần, bên trong khung mà amylose đã dựng
@@ -159,7 +159,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [ ] D010 1.2 — Báo cáo NASA của Labuza nhìn đúng vào câu hỏi này
 - [x] D010 2.2 — Maillard có đỉnh vì hai lực ngược nhau → maillard-hai-luc
 - [ ] D011 3.2 — Glucose và galactose là epimer: chỉ khác ở một tâm bất đối là C4
-- [ ] D012 4.1 — Thủy phân sucrose bằng acid loãng hoặc enzyme cho hỗn hợp glucose và fructose 1:1
+- [x] D012 4.1 — Thủy phân sucrose bằng acid loãng hoặc enzyme cho hỗn hợp glucose và fructose 1:1 → nghich-dao-sucrose
 - [ ] D012 4.3 — Đường nghịch đảo tan trong dung dịch dễ hơn sucrose nên dùng trong mứt kẹo và đồ hộp
 - [ ] D013 2.2 — Chuỗi amylose cuộn thành xoắn khoảng 6 glucose mỗi vòng nhờ liên kết hydro
 - [ ] D013 4.2 — Amylase cắt tinh bột qua dextrin và maltose cuối cùng thành glucose
