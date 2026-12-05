@@ -1597,5 +1597,166 @@
   ],
   "nguon": "- nguồn: Labuza (1971) (qua Cảnh 3.2); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Cơ chế BHA cắt chuỗi là kiến thức nền; hai mốc thời gian là của báo cáo cho thực phẩm ẩm trung bình, không dùng cho sản phẩm cụ thể."
+ },
+ {
+  "them": {
+   "bai": "D011",
+   "canh": "1.2"
+  },
+  "moi": "do-trung-hop-dp",
+  "nhin": "bốn hàng từ một, hai, sáu đến mười ba đơn vị đường, mỗi hàng một nhóm theo DP",
+  "boPhan": [
+   "- bộ phận: Đường đơn (DP 1) | mã: don | chức năng: Glucose, galactose, fructose. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đường đôi (DP 2) | mã: doi | chức năng: Sucrose, lactose, trehalose. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Oligosaccharide | mã: oligo | chức năng: Từ 3 đến 9 đơn vị. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Polysaccharide | mã: poly | chức năng: Từ 10 đơn vị trở lên, như tinh bột và cellulose. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: DP 1–2 là nhóm đường. | vì sao: Bài.",
+   "- bước: 2 | chữ: DP 3–9 là oligosaccharide. | vì sao: Bài.",
+   "- bước: 3 | chữ: Từ 10 đơn vị là polysaccharide. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: FAO (qua Cảnh 1.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mỗi vòng sáu cạnh tượng trưng một đơn vị; không biểu diễn kiểu liên kết hay phân nhánh."
+ },
+ {
+  "them": {
+   "bai": "D011",
+   "canh": "2.1"
+  },
+  "moi": "so-carbon-duong",
+  "nhin": "kéo số carbon từ 3 đến 7: mạch dài ngắn theo và tên đổi",
+  "boPhan": [
+   "- bộ phận: Mạch carbon | mã: mach | chức năng: Đường đơn thường có từ 3 đến 7 carbon. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đầu mạch | mã: dau | chức năng: Đếm carbon bắt đầu từ đây. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Số thứ tự carbon | mã: dem | chức năng: Kéo thanh để đổi số carbon. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tên theo số carbon | mã: ten | chức năng: Glucose, galactose, fructose là hexose. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Đường đơn thường có 3 đến 7 carbon. | vì sao: Bài.",
+   "- bước: 2 | chữ: Tên theo số carbon: triose, pentose, hexose. | vì sao: Bài.",
+   "- bước: 3 | chữ: Glucose, galactose, fructose đều là hexose. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: OpenStax Biology 2e (qua Cảnh 2.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mạch vẽ chỉ để đếm carbon, không biểu diễn cấu hình thật; tên tetrose, heptose là kiến thức nền."
+ },
+ {
+  "them": {
+   "bai": "D011",
+   "canh": "2.2"
+  },
+  "moi": "aldose-hay-ketose",
+  "nhin": "hai mạch cạnh nhau, vòng vàng khoanh nhóm carbonyl ở đầu mạch và ở giữa mạch",
+  "boPhan": [
+   "- bộ phận: Aldose (glucose) | mã: aldose | chức năng: Ghép với số carbon: aldohexose. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhóm aldehyde ở đầu mạch | mã: cho | chức năng: CHO ở carbon số 1. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Ketose (fructose) | mã: ketose | chức năng: Fructose là ketohexose. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhóm ketone giữa mạch | mã: ceto | chức năng: C=O không nằm ở đầu mạch. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Aldose: nhóm CHO ở đầu mạch. | vì sao: Bài.",
+   "- bước: 2 | chữ: Ketose: nhóm C=O ở giữa mạch. | vì sao: Bài.",
+   "- bước: 3 | chữ: Glucose, galactose là aldose; fructose là ketose. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: OpenStax Biology 2e; LibreTexts (qua Cảnh 2.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Hình chiếu Fischer dựng thành khối; độ dài liên kết và góc không theo thật."
+ },
+ {
+  "cu": "dong-phan-hexose",
+  "moi": "ba-hexose-dong-phan",
+  "nhin": "ba mạch đường cạnh nhau, vòng vàng khoanh C4 nơi glucose và galactose khác nhau",
+  "boPhan": [
+   "- bộ phận: Glucose | mã: glucose | chức năng: Aldose; OH ở C2, C4, C5 bên phải, C3 bên trái. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Galactose | mã: galactose | chức năng: Chỉ khác glucose ở C4. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Fructose | mã: fructose | chức năng: Ketose; C3 đến C6 như glucose. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vị trí C4 | mã: c4 | chức năng: Nơi glucose và galactose khác nhau. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Chỉ để so vị trí OH; vị trí OH của galactose và fructose vẽ theo phát biểu của nguồn, cần đối chiếu hình Fischer trong giáo trình."
+ },
+ {
+  "them": {
+   "bai": "D011",
+   "canh": "3.2"
+  },
+  "moi": "epimer-c4",
+  "nhin": "kéo thanh để lật nhóm OH ở C4: tên đổi từ D-glucose sang D-galactose còn phần khác giữ nguyên",
+  "boPhan": [
+   "- bộ phận: Phần giống nhau | mã: mach | chức năng: C1, C2, C3, C5, C6 như nhau. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhóm OH ở C4 | mã: oh4 | chức năng: Hướng của nhóm này đổi thì thành đường khác tên. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tâm bất đối C4 | mã: vong | chức năng: Chỉ một tâm khác nhau: cặp epimer. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tên đường | mã: ten | chức năng: Glucose hoặc galactose. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Epimer chỉ khác nhau ở một tâm bất đối. | vì sao: Bài.",
+   "- bước: 2 | chữ: Glucose và galactose chỉ khác ở C4. | vì sao: Bài.",
+   "- bước: 3 | chữ: Đổi hướng một nhóm OH là thành đường khác. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Biology LibreTexts; Osborne (qua Cảnh 3.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Lật nhóm OH chỉ để so cấu trúc, không phải cơ chế phản ứng."
+ },
+ {
+  "them": {
+   "bai": "D011",
+   "canh": "3.3"
+  },
+  "moi": "duong-d-hay-l",
+  "nhin": "hai mạch đối xứng qua gương, vòng vàng khoanh nhóm OH ở C5",
+  "boPhan": [
+   "- bộ phận: D-glucose | mã: d | chức năng: OH ở C5 sang phải. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: L-glucose (ảnh gương) | mã: l | chức năng: OH ở tâm bất đối xa nhất sang trái. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mặt gương | mã: guong | chức năng: Hai dạng đối xứng qua gương. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tâm bất đối xa nhất (C5) | mã: c5 | chức năng: Quyết định chữ D hay L, không cho biết chiều quay ánh sáng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Nhìn tâm bất đối xa nhóm carbonyl nhất. | vì sao: Bài.",
+   "- bước: 2 | chữ: OH sang phải là D, sang trái là L. | vì sao: Bài.",
+   "- bước: 3 | chữ: D hay L không cho biết chiều quay ánh sáng phân cực. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: LibreTexts (qua Cảnh 3.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: L-glucose vẽ là ảnh gương của D-glucose (kiến thức nền)."
+ },
+ {
+  "them": {
+   "bai": "D011",
+   "canh": "4.2"
+  },
+  "moi": "anomer-alpha-beta",
+  "nhin": "bấm Chạy: vòng mở rồi đóng lại, nhóm OH ở C1 đổi từ hướng xuống sang hướng lên",
+  "boPhan": [
+   "- bộ phận: Vòng đường | mã: vong | chức năng: Có thể mở rồi đóng lại. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Carbon anomer C1 | mã: c1 | chức năng: Vốn là carbon carbonyl ở mạch hở. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: OH ở C1 | mã: oh1 | chức năng: Xuống là α, lên là β. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhóm CH2OH để định hướng | mã: ch2oh | chức năng: Mốc để biết phía trên của vòng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dạng hiện tại | mã: dang | chức năng: Hai dạng liên tục chuyển qua lại: mutarotation. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: C1 trở thành carbon anomer. | vì sao: Bài.",
+   "- bước: 2 | chữ: α: OH hướng xuống; β: OH hướng lên. | vì sao: Bài.",
+   "- bước: 3 | chữ: Vòng mở rồi đóng nên hai dạng chuyển qua lại. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: LibreTexts; OpenStax Biology 2e (qua Cảnh 4.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Vòng vẽ phẳng kiểu Haworth, lược các OH khác; không theo tỉ lệ thời gian."
+ },
+ {
+  "them": {
+   "bai": "D011",
+   "canh": "4.3"
+  },
+  "moi": "can-bang-glucose",
+  "nhin": "bấm Chạy: các hạt đổi dạng qua lại nhưng tỉ lệ 36 và 64 giữ nguyên, mạch hở chỉ lóe lên",
+  "boPhan": [
+   "- bộ phận: Dạng α (36 hạt) | mã: alpha | chức năng: Khoảng 36% ở cân bằng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dạng β (64 hạt) | mã: beta | chức năng: Khoảng 64% ở cân bằng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mạch hở thoáng qua | mã: mach | chức năng: Dưới 0,02% nên rất hiếm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tỉ lệ ở cân bằng | mã: cot | chức năng: Hai dạng vòng chiếm gần hết. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dung dịch nước | mã: be | chức năng: Nơi glucose đổi dạng liên tục. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Khoảng 36% là α. | vì sao: Bài.",
+   "- bước: 2 | chữ: Khoảng 64% là β. | vì sao: Bài.",
+   "- bước: 3 | chữ: Mạch hở dưới 0,02% dù sách hay vẽ. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: LibreTexts, Riverland (qua Cảnh 4.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: 100 hạt tượng trưng; tốc độ đổi dạng không theo thật."
  }
 ]

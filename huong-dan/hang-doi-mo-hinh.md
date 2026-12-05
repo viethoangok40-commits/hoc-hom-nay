@@ -58,7 +58,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 | D016 | 0 | 10 |
 | D017 | 0 | 10 |
 | D014 | 1 | 9 |
-| D011 | 1 | 9 |
+| D011 | 9 | 1 |
 | D010 | 5 | 5 |
 | D009 | 6 | 4 |
 | D008 | 10 | 0 |
@@ -96,7 +96,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [x] D007 1.2 `nuoc-bi-nhot` — Nước bị nhốt không bị hút chặt, chỉ bị giam trong cấu trúc → te-bao-nuoc-bi-nhot
 - [x] D010 2.1 `ban-do-on-dinh` — Mỗi loại phản ứng có một đường riêng trên bản đồ → ban-do-on-dinh-3d
 - [x] D010 4.2 `hang-rao` — Nhiều rào nhỏ có thể hiệp đồng hơn một rào lớn → hang-rao-bon-lop
-- [ ] D011 2.3 `dong-phan-hexose` — Glucose, galactose và fructose cùng C6H12O6 nên là đồng phân của nhau
+- [x] D011 2.3 `dong-phan-hexose` — Glucose, galactose và fructose cùng C6H12O6 nên là đồng phân của nhau → ba-hexose-dong-phan
 - [x] D011 4.1 `dong-vong-glucose` — Glucose đóng vòng khi nhóm OH ở C5 tấn công nhóm aldehyde ở C1 → glucose-dong-vong
 - [ ] D012 1.2 `ngung-tu-glycoside` — Nối hai đường đơn là phản ứng mất nước; chiều ngược lại là thủy phân
 - [ ] D012 3.2 `phan-biet-duong-khu` — Maltose và lactose còn một carbon anomer tự do còn sucrose đã dùng cả hai
