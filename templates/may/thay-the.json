@@ -1188,5 +1188,140 @@
   ],
   "nguon": "- nguồn: Bài CNTP-Ngay05 Cảnh 5.1 (slide mục 4.1, ghi chú lớp 28/10); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: thùng chọn dạng hai hình nón vì là một dạng thùng quay phổ biến (bài nói có 5 dạng nhưng không liệt kê), hạt, màu, đường trộn, tốc độ quay và thời gian trộn là cách vẽ; mức đều trên hình không phải kết quả tính. Không vẽ trộn ribbon và cánh turbine."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay05",
+   "canh": "3.1"
+  },
+  "moi": "tiet-trung-hay-thanh-trung",
+  "nhin": "bấm Chạy: hộp giữa mất vi sinh vật gây bệnh nhưng còn bào tử; hộp phải mất hết và nội dung sậm màu",
+  "boPhan": [
+   "- bộ phận: Ban đầu | mã: bandau | chức năng: Nhiều loại vi sinh vật. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thanh trùng | mã: thanhtrung | chức năng: Diệt vi sinh vật gây bệnh. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tiệt trùng | mã: tiettrung | chức năng: Diệt toàn bộ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vi sinh vật gây bệnh | mã: gaybenh | chức năng: Phải diệt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bào tử | mã: baotu | chức năng: Có thể còn sau thanh trùng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Tiệt trùng tiêu diệt toàn bộ vi sinh vật. | vì sao: Bài.",
+   "- bước: 2 | chữ: Thanh trùng chỉ diệt vi sinh vật gây bệnh. | vì sao: Bài.",
+   "- bước: 3 | chữ: Sau thanh trùng vẫn còn vi sinh vật, nhất là bào tử. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: LVVM (2011) tr.231–233 (qua Cảnh 3.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Không phải số đo: số vi sinh vật còn lại và mức sậm màu chỉ để minh họa."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay05",
+   "canh": "4.3"
+  },
+  "moi": "cong-thuc-thanh-trung",
+  "nhin": "bấm Chạy: chấm trắng chạy theo đường nhiệt độ 5 – 13 – 15 phút, nước và hộp trong nồi nóng lên rồi nguội",
+  "boPhan": [
+   "- bộ phận: Thiết bị | mã: noi | chức năng: Có thể tạo áp suất đối kháng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đồ hộp | mã: hop | chức năng: Được nâng nhiệt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: A nâng nhiệt | mã: nang | chức năng: 5 phút. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: B giữ nhiệt | mã: giu | chức năng: 13 phút ở 100 °C. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: C làm nguội | mã: nguoi | chức năng: 15 phút trong thiết bị. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: A: nâng nhiệt 5 phút đến 100 °C. | vì sao: Bài.",
+   "- bước: 2 | chữ: B: giữ 13 phút. | vì sao: Bài.",
+   "- bước: 3 | chữ: C: làm nguội trong thiết bị 15 phút. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Công thức trong giáo trình đồ hộp (qua Cảnh 4.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Trục thời gian đúng tỷ lệ 5 : 13 : 15; đoạn nâng và hạ vẽ thẳng là cách vẽ, đường nhiệt thật cong; không ghi nhiệt độ ban đầu."
+ },
+ {
+  "cu": "q4-thap-haccp-prp",
+  "moi": "nen-mong-haccp",
+  "nhin": "bấm Chạy: dựng GMP, SSOP trên nền rồi đặt HACCP lên; kéo rút GMP thì phần trên đổ nghiêng",
+  "boPhan": [
+   "- bộ phận: Nền PRP | mã: prp | chức năng: Điều kiện cơ bản. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: GMP | mã: gmp | chức năng: Thực hành sản xuất tốt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: SSOP | mã: ssop | chức năng: Quy phạm vệ sinh. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: HACCP | mã: haccp | chức năng: Xây trên PRP. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Hình rút gọn chỉ GMP và SSOP trong khi slide 3.1 liệt kê nhiều PRP hơn; việc đổ khi rút nền là cách minh họa của album; HACCP không bảo đảm an toàn tuyệt đối."
+ },
+ {
+  "cu": "q4-phan-luong-mot-chieu",
+  "moi": "xuong-mot-chieu",
+  "nhin": "bấm Chạy: thùng nguyên liệu đi một chiều qua cửa chuyển sang vùng sạch; mũi tên ngược chiều bị gạch đỏ",
+  "boPhan": [
+   "- bộ phận: Vùng bẩn | mã: ban | chức năng: Nguyên liệu thô. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Ngăn cách | mã: tuong | chức năng: Biệt lập hai khu. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vùng sạch | mã: sach | chức năng: Đóng gói. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sản phẩm | mã: sanpham | chức năng: Đi một chiều. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chiều cấm | mã: nguoc | chức năng: Không đi ngược. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mặt bằng tối giản do album vẽ: slide không nêu cách ngăn, đường đi của người, dụng cụ, không khí."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay04",
+   "canh": "3.2"
+  },
+  "moi": "gap-bon-an",
+  "nhin": "một nông trại thu nhỏ: luống rau, người mặc bảo hộ đang tưới, nguồn nước và cây vùng đệm, thùng có thẻ truy xuất lên xe",
+  "boPhan": [
+   "- bộ phận: An toàn thực phẩm | mã: thucpham | chức năng: Không tác nhân gây hại. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Người sản xuất | mã: nguoisx | chức năng: Bảo vệ người lao động. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Môi trường | mã: moitruong | chức năng: Giữ đất, nước, hệ sinh thái. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Pháp lý, truy xuất | mã: phaply | chức năng: Minh bạch nguồn gốc. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: An toàn cho thực phẩm. | vì sao: Bài.",
+   "- bước: 2 | chữ: An toàn cho người sản xuất. | vì sao: Bài.",
+   "- bước: 3 | chữ: An toàn môi trường và hệ sinh thái. | vì sao: Bài.",
+   "- bước: 4 | chữ: An toàn pháp lý, truy xuất được nguồn gốc. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Slide Chương 3 (qua Cảnh 3.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Nông trại là cách vẽ của album, không phải bố trí theo tiêu chuẩn GAP."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay04",
+   "canh": "4.1"
+  },
+  "moi": "san-nha-xuong",
+  "nhin": "bấm Chạy: nước trên sàn dốc chảy về rãnh thoát hết; ô sàn phẳng nứt thì nước đọng thành vũng giữ bẩn",
+  "boPhan": [
+   "- bộ phận: Sàn đạt | mã: sandoc | chức năng: Nhẵn, dốc, bền, chống trượt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thoát nước | mã: ranh | chức năng: Không đọng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chân tường | mã: chantuong | chức năng: Dễ khử trùng, không chỗ ẩn náu. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sàn không đạt | mã: sanxau | chức năng: Đọng nước, giữ bẩn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước rửa | mã: nuoc | chức năng: Phải thoát hết. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Sàn nhẵn, không xốp, liền mạch, bền, chống trượt. | vì sao: Bài.",
+   "- bước: 2 | chữ: Có độ dốc và thoát nước. | vì sao: Bài.",
+   "- bước: 3 | chữ: Sàn phẳng, nứt thì đọng nước và giữ bẩn. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Slide GMP mục 3.3.1 (qua Cảnh 4.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Không phải số đo; độ dốc phóng đại; bo tròn chân tường là cách vẽ thường gặp, bài chỉ nêu dễ vệ sinh và không chỗ ẩn náu."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay04",
+   "canh": "4.4"
+  },
+  "moi": "ssop-nuoc-mot-chieu",
+  "nhin": "bấm Chạy: nước từ bể qua lọc (giữ hạt bẩn), qua đèn UV (vi sinh vật biến mất), qua van một chiều rồi ra vòi",
+  "boPhan": [
+   "- bộ phận: Bể nước | mã: be | chức năng: Thau rửa định kỳ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lọc | mã: loc | chức năng: Liên tục. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Khử trùng | mã: khutrung | chức năng: UV hoặc clo. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Van một chiều | mã: van | chức năng: Chống chảy ngược. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vòi | mã: voi | chức năng: Giám sát hằng ngày. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Lọc và khử trùng nước liên tục. | vì sao: Bài.",
+   "- bước: 2 | chữ: Đường ống một chiều có van chống chảy ngược. | vì sao: Bài.",
+   "- bước: 3 | chữ: Giám sát hằng ngày tại vòi trên dây chuyền. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Slide SSOP 1 (qua Cảnh 4.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Thứ tự và hình thiết bị là cách vẽ của album; chỉ minh họa SSOP 1 trong mười một quy phạm."
  }
 ]
