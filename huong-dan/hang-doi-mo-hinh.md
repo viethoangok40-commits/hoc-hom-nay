@@ -45,8 +45,8 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 | CNTP-Ngay13 | 0 | 10 |
 | CNTP-Ngay12 | 1 | 9 |
 | CNTP-Ngay11 | 1 | 9 |
-| CNTP-Ngay10 | 4 | 6 |
-| CNTP-Ngay09 | 6 | 4 |
+| CNTP-Ngay10 | 10 | 0 |
+| CNTP-Ngay09 | 10 | 0 |
 | CNTP-Ngay05 | 9 | 1 |
 | CNTP-Ngay04 | 5 | 5 (bài quản lý) |
 | CNTP-Ngay03 | 10 | 0 |
@@ -76,7 +76,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [x] CNTP-Ngay05 2.3 `q5-chan-hoi-nuoc` — Hệ thống chần hơi nước đưa nguyên liệu qua bảy bộ phận theo thứ tự 5, 1, 2, 3, 4 rồi ra cửa 7 → chan-hoi-duong-ham
 - [x] CNTP-Ngay05 3.4 `q5-nhiet-do-tam` — Nhiệt độ thanh trùng cần theo dõi là nhiệt độ tâm sản phẩm chứ không phải nhiệt độ của hơi hay nước nóng → nhiet-do-tam-ba-duong
 - [x] CNTP-Ngay09 3.1 `q9-chan-ngam-phun` — chần ngâm và phun → chan-ngam-va-phun
-- [ ] CNTP-Ngay09 3.4 `q9-ong-xoan-nam-ngang` — Thiết bị gia nhiệt dạng ống xoắn nằm ngang dùng để đun nóng rau quả đã nghiền xé và nước quả
+- [x] CNTP-Ngay09 3.4 `q9-ong-xoan-nam-ngang` — Thiết bị gia nhiệt dạng ống xoắn nằm ngang dùng để đun nóng rau quả đã nghiền xé và nước quả → ong-xoan-gia-nhiet
 - [x] CNTP-Ngay10 1.2 `q10-ba-phuong-phap` — ba phương pháp cô đặc → co-dac-ba-phuong-phap
 - [ ] CNTP-Ngay11 1.3 `q11-12-buoc` — Bảy nguyên tắc HACCP khớp bảy bước cuối của mười hai bước còn năm bước đầu là chuẩn bị
 - [ ] CNTP-Ngay11 3.3 `q11-ba-bien-phap-vsv` — Vi sinh vật vào thực phẩm qua con đường lây nhiễm nên có ba nhóm biện pháp: không để nhiễm, không để sinh sôi và diệt vi sinh vật

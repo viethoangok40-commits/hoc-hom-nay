@@ -1323,5 +1323,203 @@
   ],
   "nguon": "- nguồn: Slide SSOP 1 (qua Cảnh 4.4); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Thứ tự và hình thiết bị là cách vẽ của album; chỉ minh họa SSOP 1 trong mười một quy phạm."
+ },
+ {
+  "cu": "q9-ong-xoan-nam-ngang",
+  "moi": "ong-xoan-gia-nhiet",
+  "nhin": "bấm Chạy: hạt nguyên liệu đi dọc ống xoắn trong thân trụ nằm ngang, màu đổi dần từ xanh sang đỏ cam rồi ra đầu phải",
+  "boPhan": [
+   "- bộ phận: Thân trụ | mã: than | chức năng: Vỏ thiết bị. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Ống xoắn | mã: ongxoan | chức năng: Đun nóng nguyên liệu. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đầu vào | mã: vao | chức năng: Nguyên liệu vào. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nguyên liệu | mã: nguyenlieu | chức năng: Rau quả nghiền, nước quả, bột quả. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đầu ra | mã: ra | chức năng: Đã đun nóng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Số vòng xoắn, đường kính, tác nhân gia nhiệt và việc nguyên liệu đi trong hay ngoài ống là chưa rõ (cần xem lại ảnh slide 13); hình trụ và hướng vào ra là cách vẽ."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay09",
+   "canh": "1.2"
+  },
+  "moi": "kich-thuoc-mieng-chan",
+  "nhin": "bấm Chạy: tâm các miếng nhỏ đỏ lên trước miếng lớn và hạt vàng chất tan thoát ra nhiều hơn; kéo nhiệt độ để thấy nhanh chậm",
+  "boPhan": [
+   "- bộ phận: Miếng lớn | mã: to | chức năng: Nóng chậm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Miếng nhỏ | mã: nho | chức năng: Nóng nhanh, mất nhiều. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tâm | mã: tam | chức năng: Đổi màu khi nóng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chất tan | mã: tan | chức năng: Ra nước chần. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước chần | mã: nuoc | chức năng: Nhiệt độ, tỉ lệ ảnh hưởng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Sáu yếu tố cùng quyết định chế độ chần. | vì sao: Bài.",
+   "- bước: 2 | chữ: Miếng nhỏ nóng nhanh hơn miếng lớn. | vì sao: Bài.",
+   "- bước: 3 | chữ: Miếng nhỏ mất chất tan nhiều hơn. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Slide yếu tố ảnh hưởng đến chế độ chần; giải thích theo LVVM qua bài (Cảnh 1.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Không phải số đo; chỉ minh họa kích thước, thời gian, nhiệt độ trong sáu yếu tố."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay09",
+   "canh": "2.3"
+  },
+  "moi": "hoi-ngung-vo-ngoai",
+  "nhin": "bấm Chạy: hơi vào phòng hơi, ngưng ở thành vỏ trong; đóng van tháo thì nước ngưng dâng lên và mũi tên nhiệt thưa đi",
+  "boPhan": [
+   "- bộ phận: Thành vỏ trong | mã: votrong | chức năng: Hơi ngưng, truyền nhiệt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vỏ ngoài | mã: vongoai | chức năng: Phòng hơi. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hơi | mã: hoi | chức năng: Nhả nhiệt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước ngưng | mã: nuocngung | chức năng: Phải thải. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Van tháo 6 | mã: van6 | chức năng: Tháo nước ngưng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Van an toàn, áp kế | mã: antoan | chức năng: An toàn áp suất. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nguyên liệu | mã: nl | chức năng: Không tiếp xúc hơi. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Hơi gặp thành vỏ trong thì ngưng và nhả nhiệt. | vì sao: Bài.",
+   "- bước: 2 | chữ: Nước ngưng đọng ở đáy phải tháo qua van. | vì sao: Bài.",
+   "- bước: 3 | chữ: Áp kế và van an toàn giữ an toàn. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Chú thích slide nồi hai vỏ; nguyên lý chung theo bài (Cảnh 2.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Nguyên lý là kiến thức thêm của bài, không phải chữ trên slide; mực nước ngưng và số mũi tên nhiệt chỉ định tính."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay09",
+   "canh": "3.3"
+  },
+  "moi": "duong-ham-chan-bang-tai",
+  "nhin": "bấm Chạy: nguyên liệu rơi qua phễu 9, đi trên băng tải qua vùng phun và vùng mũi tên hướng xuống rồi ra ở 10",
+  "boPhan": [
+   "- bộ phận: Phễu nạp 9 | mã: nap | chức năng: Vào. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đường hầm | mã: ham | chức năng: Chia vùng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Băng tải | mã: bang | chức năng: Liên tục. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vòi phun | mã: voiphun | chức năng: Phun trên một vùng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vùng mũi tên xuống | mã: huongxuong | chức năng: Chưa ghi tác nhân. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Ống 5 | mã: ong | chức năng: Chưa ghi công dụng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đầu ra 10 | mã: ra | chức năng: Ra. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Nạp nguyên liệu ở 9. | vì sao: Bài.",
+   "- bước: 2 | chữ: Băng tải đưa qua các vùng liên tục. | vì sao: Bài.",
+   "- bước: 3 | chữ: Ra ở 10; các số còn lại cần xem lại chú thích. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Ảnh slide thiết bị chần dạng đường hầm (qua Cảnh 3.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Chỉ chắc 9 là chỗ nạp và 10 là chỗ ra; công dụng các vùng khác chưa có chú thích; hình dạng là cách vẽ của album."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay10",
+   "canh": "1.1"
+  },
+  "moi": "co-dac-tang-nong-do",
+  "nhin": "kéo lượng nước đã bay hơi: mực dịch hạ, số hạt chất khô giữ nguyên nên màu đậm lên, số thùng chứa giảm",
+  "boPhan": [
+   "- bộ phận: Nồi | mã: noi | chức năng: Đun. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhiệt | mã: nhiet | chức năng: Cô đặc bằng nhiệt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước | mã: dich | chức năng: Giảm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chất khô | mã: chatkho | chức năng: Ở lại. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hơi | mã: hoi | chức năng: Bay đi. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thùng | mã: thung | chức năng: Bớt chi phí. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Đun làm bay hơi nước trong thực phẩm. | vì sao: Bài.",
+   "- bước: 2 | chữ: Chất khô ở lại nên nồng độ tăng. | vì sao: Bài.",
+   "- bước: 3 | chữ: Bớt thể tích: đỡ chi phí vận chuyển, bao gói. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Slide Chương 7 (qua Cảnh 1.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Không phải số đo: số thùng và mức nước chỉ tương đối."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay10",
+   "canh": "1.4"
+  },
+  "moi": "can-bam-chay-ong",
+  "nhin": "bấm Chạy: cặn dày dần ở một chỗ trên bề mặt đun, chỗ đó đỏ rồi cháy sẫm; hạt vitamin đi qua bị teo và đổi màu",
+  "boPhan": [
+   "- bộ phận: Bề mặt nhiệt | mã: ong | chức năng: Truyền nhiệt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phân tử lớn | mã: phantulon | chức năng: Lắng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cặn | mã: can | chức năng: Cháy. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vùng quá nhiệt | mã: nong | chức năng: Caramel, Maillard. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Enzyme, vitamin | mã: vitamin | chức năng: Hao. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hơi | mã: hoi | chức năng: Nguồn nhiệt. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Chất phân tử lớn lắng thành cặn trên bề mặt. | vì sao: Bài.",
+   "- bước: 2 | chữ: Chỗ có cặn bị gia nhiệt cục bộ và cháy. | vì sao: Bài.",
+   "- bước: 3 | chữ: Sản phẩm sẫm màu, enzyme và vitamin hao hụt. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Slide vấn đề khi cô đặc nước quả (qua Cảnh 1.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Không phải số đo; vị trí cặn và tốc độ cháy là cách vẽ."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay10",
+   "canh": "2.3"
+  },
+  "moi": "cuong-do-boc-hoi",
+  "nhin": "kéo nồng độ, tuần hoàn và bật cánh khuấy: lượng hơi bốc lên và cột cường độ đổi theo",
+  "boPhan": [
+   "- bộ phận: Nồi | mã: noi | chức năng: Chứa dịch. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bề mặt nhiệt | mã: ao | chức năng: Sạch thì cao. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dịch | mã: dich | chức năng: Đặc thì chậm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cánh khuấy | mã: khuay | chức năng: Tăng 50%. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hơi | mã: hoi | chức năng: Nhiều khi nhanh. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cường độ | mã: cuongdo | chức năng: Đúng chiều. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Dịch càng đặc, nhớt thì bốc hơi càng chậm. | vì sao: Bài.",
+   "- bước: 2 | chữ: Tuần hoàn mạnh, có cánh khuấy thì nhanh hơn. | vì sao: Bài.",
+   "- bước: 3 | chữ: Bề mặt sạch, thải hết nước ngưng giữ cường độ cao. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Slide Chương 7 (qua Cảnh 2.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Cột cường độ chỉ đúng chiều tăng giảm, không phải công thức; riêng bật khuấy nhân 1,5 theo con số của bài."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay10",
+   "canh": "4.4"
+  },
+  "moi": "thap-ngung-tu-chan-khong",
+  "nhin": "bấm Chạy: hơi từ nồi sang tháp gặp nước lạnh ngưng lại chảy xuống, khí còn lại bị bơm hút đi",
+  "boPhan": [
+   "- bộ phận: Nồi | mã: noi | chức năng: Nơi cô đặc. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Áo hơi | mã: aohoi | chức năng: Cấp nhiệt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hơi bốc ra | mã: hoithu | chức năng: Sang tháp. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tháp ngưng 17 | mã: thap | chức năng: Chỉ ngưng hơi. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước lạnh | mã: nuoclanh | chức năng: Làm ngưng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước ra | mã: nuocngung | chức năng: Hơi thành lỏng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bơm 19 | mã: bom | chức năng: Giữ chân không. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Dịch cô đặc trong nồi có áo hơi. | vì sao: Bài.",
+   "- bước: 2 | chữ: Tháp ngưng tụ chỉ ngưng hơi bốc ra. | vì sao: Bài.",
+   "- bước: 3 | chữ: Bơm chân không giữ chân không. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Chú thích slide Chương 4 (qua Cảnh 4.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Công dụng tháp và bơm suy từ tên gọi (bài ghi là kiến thức thêm); kiểu tháp phun nước lạnh là cách minh họa."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay10",
+   "canh": "5.2"
+  },
+  "moi": "gian-doan-va-lien-tuc",
+  "nhin": "bấm Chạy: một phần tử đánh dấu trắng ở nồi mẻ ở lại suốt mẻ và dịch sậm dần, phần tử ở thiết bị liên tục đi ra nhanh",
+  "boPhan": [
+   "- bộ phận: Gián đoạn | mã: me | chức năng: Từng mẻ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Liên tục | mã: lientuc | chức năng: Lưu ngắn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phần dịch trong mẻ | mã: dau1 | chức năng: Chịu nhiệt lâu. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phần dịch liên tục | mã: dau2 | chức năng: Ra sớm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thời gian | mã: thoigian | chức năng: Lâu thì giảm chất lượng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Gián đoạn: nạp mẻ, cô đến đạt rồi tháo. | vì sao: Bài.",
+   "- bước: 2 | chữ: Liên tục: dịch đi qua, lưu ngắn. | vì sao: Bài.",
+   "- bước: 3 | chữ: Chịu nhiệt càng lâu chất lượng càng giảm. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Slide thời gian cô đặc (qua Cảnh 5.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Đơn vị thời gian là tương đối, không phải phút; việc liên tục ít chịu nhiệt hơn là giải thích của album."
  }
 ]
