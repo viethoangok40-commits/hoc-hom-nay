@@ -53,7 +53,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 | CNTP-Ngay02 | 5 | 5 (bài quản lý: ít cảnh có vật thể thật, không dựng hình cho đủ số) |
 | CNTP-Ngay01 | 10 | 0 |
 | D012 | 8 | 2 |
-| D013 | 0 | 10 |
+| D013 | 8 | 2 |
 | D015 | 0 | 10 |
 | D016 | 0 | 10 |
 | D017 | 0 | 10 |
@@ -100,8 +100,8 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [x] D011 4.1 `dong-vong-glucose` — Glucose đóng vòng khi nhóm OH ở C5 tấn công nhóm aldehyde ở C1 → glucose-dong-vong
 - [x] D012 1.2 `ngung-tu-glycoside` — Nối hai đường đơn là phản ứng mất nước; chiều ngược lại là thủy phân → ngung-tu-mat-nuoc
 - [x] D012 3.2 `phan-biet-duong-khu` — Maltose và lactose còn một carbon anomer tự do còn sucrose đã dùng cả hai → ba-duong-doi-khu
-- [ ] D013 3.1 `amylose-amylopectin-nhanh` — Amylopectin có chuỗi chính α-1,4 và các nhánh nối bằng liên kết α-1,6
-- [ ] D013 4.1 `iot-amylose-amylopectin` — Amylose cho màu xanh tím với iot, còn amylopectin chỉ cho màu nâu đỏ nhạt hơn
+- [x] D013 3.1 `amylose-amylopectin-nhanh` — Amylopectin có chuỗi chính α-1,4 và các nhánh nối bằng liên kết α-1,6 → chuoi-chinh-va-nhanh
+- [x] D013 4.1 `iot-amylose-amylopectin` — Amylose cho màu xanh tím với iot, còn amylopectin chỉ cho màu nâu đỏ nhạt hơn → iot-trong-loi-xoan
 - [ ] D015 2.2 `thoai-hoa-hai-toc-do` — Amylopectin thoái hóa chậm hơn, kéo dài từ vài ngày đến vài tuần, bên trong khung mà amylose đã dựng
 
 ## B. Cảnh "Cơ chế" chưa có hình (66)
@@ -161,8 +161,8 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [ ] D011 3.2 — Glucose và galactose là epimer: chỉ khác ở một tâm bất đối là C4
 - [x] D012 4.1 — Thủy phân sucrose bằng acid loãng hoặc enzyme cho hỗn hợp glucose và fructose 1:1 → nghich-dao-sucrose
 - [ ] D012 4.3 — Đường nghịch đảo tan trong dung dịch dễ hơn sucrose nên dùng trong mứt kẹo và đồ hộp
-- [ ] D013 2.2 — Chuỗi amylose cuộn thành xoắn khoảng 6 glucose mỗi vòng nhờ liên kết hydro
-- [ ] D013 4.2 — Amylase cắt tinh bột qua dextrin và maltose cuối cùng thành glucose
+- [x] D013 2.2 — Chuỗi amylose cuộn thành xoắn khoảng 6 glucose mỗi vòng nhờ liên kết hydro → amylose-xoan-sau-goc
+- [x] D013 4.2 — Amylase cắt tinh bột qua dextrin và maltose cuối cùng thành glucose → amylase-cat-tinh-bot
 - [ ] D014 1.2 — Tinh thể do nhánh ngoài của amylopectin xếp thành xoắn kép, còn vùng vô định hình chủ yếu là amylose và điểm nhánh
 - [ ] D014 3.2 — Hồ hóa xảy ra trong một khoảng vì các hạt không đồng nhất và mỗi loại tinh bột có khoảng riêng
 - [ ] D014 4.1 — Khi nước ít hạt không được hydrat hóa đủ nên cần nhiệt độ cao hơn và hồ hóa có thể chưa hoàn tất

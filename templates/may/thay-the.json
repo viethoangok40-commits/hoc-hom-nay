@@ -1910,5 +1910,154 @@
   ],
   "nguon": "- nguồn: LibreTexts (qua Cảnh 4.1); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Vòng đường vẽ phẳng, lược phần lớn nhóm OH; độ dài và góc liên kết không theo thật. Góc của kim không phải số đo độ quay."
+ },
+ {
+  "them": {
+   "bai": "D013",
+   "canh": "1.3"
+  },
+  "moi": "hat-tinh-bot-hai-polymer",
+  "nhin": "một khối tinh bột chứa chuỗi amylose xanh dương và amylopectin xanh lá có nhánh; hai cột so tỉ lệ",
+  "boPhan": [
+   "- bộ phận: Tinh bột (hỗn hợp) | mã: hat | chức năng: Không phải một chất duy nhất. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Amylose | mã: amylose | chức năng: Chuỗi không nhánh. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Amylopectin | mã: amylopectin | chức năng: Chuỗi có nhánh, thường chiếm phần lớn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tỉ lệ | mã: tile | chức năng: Amylose khoảng 10–30%, còn lại là amylopectin. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Tinh bột là hỗn hợp hai polymer glucose. | vì sao: Bài.",
+   "- bước: 2 | chữ: Amylose không nhánh, amylopectin có nhánh. | vì sao: Bài.",
+   "- bước: 3 | chữ: Amylopectin thường nhiều hơn. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: OpenStax Biology 2e; LibreTexts (qua Cảnh 1.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mỗi đĩa sáu cạnh tượng trưng một gốc glucose; kích thước, số gốc và khoảng cách không theo thật."
+ },
+ {
+  "them": {
+   "bai": "D013",
+   "canh": "2.1"
+  },
+  "moi": "amylose-chuoi-alpha14",
+  "nhin": "chuỗi gốc glucose nối bằng liên kết vàng, vòng trắng khoanh một đoạn giống maltose",
+  "boPhan": [
+   "- bộ phận: Gốc glucose trong chuỗi | mã: chuoi | chức năng: Mỗi gốc giữa chuỗi có hai chỗ nối. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Liên kết α-1,4 | mã: lienket | chức năng: Kiểu nối duy nhất trong amylose. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hai đầu chuỗi | mã: dau | chức năng: Chỉ có một chỗ nối. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Một đoạn giống maltose | mã: maltose | chức năng: Cầu C–O–C từ C1 đơn vị trước đến C4 đơn vị sau. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Chuỗi glucose không phân nhánh. | vì sao: Bài.",
+   "- bước: 2 | chữ: Chỉ có liên kết α-1,4. | vì sao: Bài.",
+   "- bước: 3 | chữ: Giống liên kết trong maltose. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: OpenStax Biology 2e; LibreTexts (qua Cảnh 2.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mỗi đĩa sáu cạnh tượng trưng một gốc glucose; kích thước, số gốc và khoảng cách không theo thật. Chuỗi vẽ trải phẳng để đếm liên kết."
+ },
+ {
+  "them": {
+   "bai": "D013",
+   "canh": "2.2"
+  },
+  "moi": "amylose-xoan-sau-goc",
+  "nhin": "chuỗi cuộn thành lò xo sáu gốc mỗi vòng, chấm vàng nối giữa các vòng, lõi tím rỗng",
+  "boPhan": [
+   "- bộ phận: Chuỗi amylose xoắn | mã: chuoi | chức năng: Cuộn như lò xo. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Liên kết hydro giữa các vòng | mã: hydro | chức năng: Giữ cho xoắn ổn định. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lõi rỗng | mã: loi | chức năng: Có thể chứa phân tử nhỏ như iot. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Một vòng xoắn | mã: vong | chức năng: Khoảng sáu glucose mỗi vòng, bước khoảng 8 Å. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Amylose cuộn khoảng 6 glucose mỗi vòng. | vì sao: Bài.",
+   "- bước: 2 | chữ: Liên kết hydro giữ cấu trúc xoắn. | vì sao: Bài.",
+   "- bước: 3 | chữ: Lõi xoắn rỗng chứa được phân tử nhỏ. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: OpenStax; Smith; LibreTexts Roosevelt University (qua Cảnh 2.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mỗi đĩa sáu cạnh tượng trưng một gốc glucose; kích thước, số gốc và khoảng cách không theo thật."
+ },
+ {
+  "them": {
+   "bai": "D013",
+   "canh": "2.3"
+  },
+  "moi": "amylose-khac-cellulose",
+  "nhin": "hàng trên amylose cuộn xoắn, hàng dưới cellulose duỗi dài, cả hai không có nhánh",
+  "boPhan": [
+   "- bộ phận: Amylose (xoắn) | mã: amylose | chức năng: Mạch thẳng nhưng cuộn như lò xo. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cellulose (duỗi) | mã: cellulose | chức năng: Nối β-1,4 nên không xoắn như amylose. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Điểm chung | mã: chung | chức năng: Thẳng ở đây nghĩa là không phân nhánh. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Amylose không phải que duỗi thẳng. | vì sao: Bài.",
+   "- bước: 2 | chữ: Cellulose không nhánh, nối β-1,4 nên duỗi dài. | vì sao: Bài.",
+   "- bước: 3 | chữ: Mạch thẳng nghĩa là không nhánh. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: LibreTexts, Smith (qua Cảnh 2.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mỗi đĩa sáu cạnh tượng trưng một gốc glucose; kích thước, số gốc và khoảng cách không theo thật. Cách lật luân phiên gốc β là kiến thức nền."
+ },
+ {
+  "cu": "amylose-amylopectin-nhanh",
+  "moi": "chuoi-chinh-va-nhanh",
+  "nhin": "bấm Chạy: chuỗi chính giống amylose rồi từng nhánh cam mọc ra tại điểm nhánh",
+  "boPhan": [
+   "- bộ phận: Amylose: không nhánh | mã: amylose | chức năng: Chỉ có α-1,4. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chuỗi chính α-1,4 | mã: chuoi | chức năng: Cùng khung với amylose. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhánh nối bằng α-1,6 | mã: nhanh | chức năng: Gắn tại điểm nhánh. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Điểm nhánh lặp lại | mã: lap | chức năng: Khoảng mỗi 25–30 đơn vị. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mỗi đĩa sáu cạnh tượng trưng một gốc glucose; kích thước, số gốc và khoảng cách không theo thật. Khoảng cách nhánh vẽ ngắn lại."
+ },
+ {
+  "them": {
+   "bai": "D013",
+   "canh": "3.2"
+  },
+  "moi": "dem-nhanh-amylopectin",
+  "nhin": "kéo khoảng cách nhánh từ 25 đến 30: số nhánh ước tính và số chấm sáng đổi theo",
+  "boPhan": [
+   "- bộ phận: Phân tử amylopectin (một phần) | mã: cay | chức năng: Có thể chứa nhiều nghìn glucose. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Điểm nhánh | mã: diem | chức năng: Khoảng mỗi 25–30 đơn vị. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Số nhánh ước tính | mã: so | chức năng: Ví dụ giả định 10.000 gốc. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Phân tử rất lớn, hàng nghìn glucose. | vì sao: Bài.",
+   "- bước: 2 | chữ: Điểm nhánh khoảng mỗi 25–30 đơn vị. | vì sao: Bài.",
+   "- bước: 3 | chữ: Nên có hàng trăm nhánh. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: LibreTexts, Smith (qua Cảnh 3.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Cây phân nhánh là hình tượng trưng; 10.000 gốc là giả định minh họa; mỗi chấm tượng trưng 10 nhánh."
+ },
+ {
+  "cu": "iot-amylose-amylopectin",
+  "moi": "iot-trong-loi-xoan",
+  "nhin": "bấm Chạy: iot chui vào lõi xoắn amylose, ống trên đổi xanh tím; amylopectin giữ được ít iot nên ống dưới nâu đỏ nhạt",
+  "boPhan": [
+   "- bộ phận: Xoắn amylose | mã: xoan | chức năng: Khoảng 6 glucose mỗi vòng, lõi rỗng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Iot trong lõi | mã: iot | chức năng: Tạo phức amylose – iot màu xanh tím. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Amylopectin có nhánh | mã: amylopectin | chức năng: Nhánh làm gián đoạn cấu trúc xoắn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Màu quan sát | mã: mau | chức năng: Amylopectin giữ iot kém nên màu nâu đỏ kém đậm. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mỗi đĩa sáu cạnh tượng trưng một gốc glucose; kích thước, số gốc và khoảng cách không theo thật. Màu ống chỉ minh họa."
+ },
+ {
+  "them": {
+   "bai": "D013",
+   "canh": "4.2"
+  },
+  "moi": "amylase-cat-tinh-bot",
+  "nhin": "bấm Chạy: chuỗi dài bị cắt dần thành đoạn sáu, đoạn hai rồi từng glucose",
+  "boPhan": [
+   "- bộ phận: Tinh bột | mã: tinhbot | chức năng: Chuỗi dài glucose. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dextrin | mã: dextrin | chức năng: Mảnh cỡ trung bình. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Maltose | mã: maltose | chức năng: Đoạn hai glucose. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Glucose | mã: glucose | chức năng: Sản phẩm cuối, được tế bào hấp thu. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Amylase | mã: amylase | chức năng: Cắt tinh bột thành phân tử nhỏ hơn. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Amylase cắt tinh bột thành dextrin. | vì sao: Bài.",
+   "- bước: 2 | chữ: Tiếp tục thành maltose. | vì sao: Bài.",
+   "- bước: 3 | chữ: Cuối cùng thành glucose. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: LibreTexts, Smith; OpenStax Biology 2e (qua Cảnh 4.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mỗi đĩa sáu cạnh tượng trưng một gốc glucose; kích thước, số gốc và khoảng cách không theo thật. Không khẳng định enzyme nào làm bước cuối hay cắt loại liên kết nào."
  }
 ]
