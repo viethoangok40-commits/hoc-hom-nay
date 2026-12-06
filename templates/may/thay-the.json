@@ -3029,5 +3029,67 @@
   ],
   "nguon": "- nguồn: slide Chọn nhiệt độ thanh trùng theo độ acid (Ngày 12) (qua Cảnh 5.4); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Các số pH, nhiệt độ lấy từ slide; thanh cà chua cô đặc vẽ kéo dài sang phải vì slide chỉ ghi \"pH trên 4,2\". Slide không nêu lý do từng trường hợp nên mô hình không giải thích, chỉ đặt sản phẩm lên thước. Mốc 4,2 chỉ là gần đúng theo slide."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay13",
+   "canh": "1.3"
+  },
+  "moi": "so-do-quy-trinh-3d",
+  "nhin": "kéo ô số đầu vào đã vẽ trên sơ đồ từ 0 đến 4: đầu vào đã vẽ sáng và chảy vào dây chuyền, đầu vào còn thiếu mờ đi và có vòng đỏ; người xác nhận đi dọc dây chuyền",
+  "boPhan": [
+   "- bộ phận: Các công đoạn | mã: congdoan | chức năng: Sơ đồ phải bao gồm mọi công đoạn sản xuất một sản phẩm cụ thể. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phần làm lại (rework) | mã: lamlai | chức năng: Sơ đồ có cả phần làm lại nếu có. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Các đầu vào | mã: daovao | chức năng: Nên thể hiện mọi đầu vào gồm nguyên liệu, vật liệu tiếp xúc thực phẩm, nước và không khí khi liên quan. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Người xác nhận tại chỗ | mã: nguoi | chức năng: Người hiểu đủ về quá trình chế biến so sánh sơ đồ với thực tế ở mọi giai đoạn và mọi giờ vận hành; sai thì sửa sơ đồ. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Sơ đồ có mọi công đoạn và phần làm lại. | vì sao: Bài.",
+   "- bước: 2 | chữ: Sơ đồ thể hiện mọi đầu vào: nguyên liệu, vật liệu tiếp xúc, nước, không khí. | vì sao: Bài.",
+   "- bước: 3 | chữ: Người hiểu quá trình đi dọc dây chuyền so sơ đồ ở mọi giờ vận hành, sai thì sửa. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Codex mục 19.4 và 19.5; slide 12/11 (Ngày 13); lý do bỏ sót mối nguy là suy luận của album (qua Cảnh 1.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Năm công đoạn, vòng làm lại và bốn đầu vào là cách vẽ; Codex chỉ nói sơ đồ phải có mọi công đoạn, phần làm lại và mọi đầu vào (nguyên liệu, vật liệu tiếp xúc thực phẩm, nước, không khí) khi liên quan. Ý đầu vào thiếu thì mối nguy bị bỏ sót là suy luận của album (Cần kiểm tra)."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay13",
+   "canh": "2.2"
+  },
+  "moi": "bien-phap-va-ccp-3d",
+  "nhin": "kéo ô chọn một biện pháp trên dây chuyền (rửa tay, lưới chắn côn trùng, kiểm tra nguyên liệu, thanh trùng trên 100 °C): cổng đó sáng lên, hạt mối nguy đỏ sau cổng nhỏ đi hoặc mất; chữ cho biết biện pháp thuộc chương trình tiên quyết hay là CCP",
+  "boPhan": [
+   "- bộ phận: Dây chuyền | mã: bangchuyen | chức năng: Đường đi của sản phẩm và mối nguy qua các bước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bốn cổng biện pháp | mã: cong | chức năng: Biện pháp kiểm soát là hành động hay hoạt động ngăn ngừa, loại bỏ mối nguy hoặc giảm tới mức chấp nhận được; phần lớn thuộc chương trình tiên quyết. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hạt mối nguy | mã: mongu | chức năng: Mối nguy đi theo dây chuyền cho tới khi gặp biện pháp kiểm soát. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sản phẩm | mã: sp | chức năng: CCP là bước áp dụng biện pháp thiết yếu để kiểm soát một mối nguy đáng kể; ở đồ hộp pH trên 4,2 khâu thanh trùng trên 100 °C thường được coi là CCP (kiến thức thêm). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Dây chuyền có nhiều biện pháp kiểm soát: rửa tay, lưới chắn, kiểm tra nguyên liệu. | vì sao: Bài.",
+   "- bước: 2 | chữ: Mỗi biện pháp ngăn, loại bỏ hoặc giảm mối nguy tới mức chấp nhận được. | vì sao: Bài.",
+   "- bước: 3 | chữ: Chỉ bước có biện pháp thiết yếu cho mối nguy đáng kể mới là CCP. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Codex mục 6 (Ngày 13); ví dụ thanh trùng đồ hộp là kiến thức thêm, cần đối chiếu bài giảng (qua Cảnh 2.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Chỉ có thanh trùng đồ hộp pH trên 4,2 là ví dụ riêng của album (kiến thức thêm); ba biện pháp còn lại là ví dụ biện pháp kiểm soát nêu ở slide và thường thuộc chương trình tiên quyết (Cần kiểm tra theo bài giảng). Mức giảm mối nguy sau từng cổng là cách vẽ."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay13",
+   "canh": "3.1"
+  },
+  "moi": "gioi-han-toi-han-3d",
+  "nhin": "kéo ô giá trị đo: kim đồng hồ chạy qua vạch giới hạn đỏ; khi giá trị ở phía không chấp nhận, sản phẩm trên băng chuyền chuyển đỏ",
+  "boPhan": [
+   "- bộ phận: Đồng hồ đo | mã: dongho | chức năng: Giới hạn tới hạn phải đo được hoặc quan sát được: nhiệt độ, thời gian, độ ẩm, pH, aw, clo hữu hiệu, thời gian tiếp xúc, tốc độ băng tải, độ nhớt, độ dẫn điện, lưu lượng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vạch giới hạn tới hạn | mã: vach | chức năng: Ranh giới giữa chấp nhận và không chấp nhận, không phải mức cố gắng đạt; phải được xác nhận giá trị cho từng CCP. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sản phẩm trên băng chuyền | mã: sanpham | chức năng: Sai lệch so với giới hạn tới hạn cho thấy có khả năng đã sản xuất ra thực phẩm không an toàn. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Giới hạn tới hạn là tiêu chí đo hoặc quan sát được gắn với biện pháp kiểm soát tại CCP. | vì sao: Bài.",
+   "- bước: 2 | chữ: Vạch giới hạn là ranh giới chấp nhận hay không. | vì sao: Bài.",
+   "- bước: 3 | chữ: Vượt giới hạn nghĩa là có khả năng đã làm ra thực phẩm không an toàn. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Codex mục 6 và 19.8 (Ngày 13) (qua Cảnh 3.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Chiều chấp nhận (bên phải vạch) và mức vạch là cách vẽ; thực tế giới hạn có thể là mức tối thiểu hoặc tối đa tùy thông số. Codex chỉ nói giới hạn tới hạn phải đo hoặc quan sát được và đã xác nhận giá trị cho từng CCP, và sai lệch nghĩa là có khả năng đã làm ra thực phẩm không an toàn. Danh sách thông số lấy từ Codex."
  }
 ]
