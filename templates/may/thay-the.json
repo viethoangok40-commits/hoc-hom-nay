@@ -3257,5 +3257,150 @@
   ],
   "nguon": "- nguồn: Brennan và cs. (1990) trích trong giáo trình tr.267–268 (Ngày 15); phép tính 82 g nước là của album (qua Cảnh 5.3); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Độ ẩm 10%, 2% và 15–20 giây lấy từ slide giáo trình; thanh độ ẩm vẽ theo hai mốc đó. Số 82 g nước mỗi kg bánh là phép tính của album (độ ẩm cơ sở ướt, chất khô không đổi)."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay16",
+   "canh": "3.2"
+  },
+  "moi": "prp-oprp-ccp-3d",
+  "nhin": "kéo ô chọn lớp kiểm soát: PRP là cả nhà xưởng bao quanh dây chuyền, OPRP là một cổng có tiêu chí hành động đo hoặc quan sát, CCP là cổng có giới hạn tới hạn đo được; lớp được chọn sáng lên cùng chữ nêu tiêu chí",
+  "boPhan": [
+   "- bộ phận: PRP (nhà xưởng bao quanh) | mã: prp | chức năng: PRP tạo môi trường cho thực phẩm an toàn, không đặc hiệu cho mối nguy nào, không có tiêu chí; thuộc điều 8.2. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: OPRP | mã: oprp | chức năng: Biện pháp kiểm soát phân tích mối nguy chọn ra cho một mối nguy đáng kể, được theo dõi bằng tiêu chí hành động đo hoặc quan sát. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: CCP | mã: ccp | chức năng: Kiểm soát mối nguy đáng kể với giới hạn tới hạn đo được; khi mất kiểm soát sản phẩm được xử lý theo cách định sẵn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dây chuyền | mã: bangchuyen | chức năng: Đường đi của sản phẩm và mối nguy. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hạt mối nguy | mã: mongu | chức năng: Mối nguy đi theo dây chuyền qua các lớp kiểm soát. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: PRP bao quanh cả dây chuyền, không riêng mối nguy nào và không có tiêu chí. | vì sao: Bài.",
+   "- bước: 2 | chữ: OPRP kiểm soát một mối nguy đáng kể bằng tiêu chí hành động đo hoặc quan sát. | vì sao: Bài.",
+   "- bước: 3 | chữ: CCP có giới hạn tới hạn đo được và cách xử lý sản phẩm định sẵn khi mất kiểm soát. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: bảng so sánh FSA (MyHACCP) và NQA (Ngày 16); ví dụ tiêu chí quan sát là của album (qua Cảnh 3.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Ba lớp và các nhận xét lấy từ bảng so sánh của FSA và cách diễn đạt của NQA; vị trí cổng trên dây chuyền và hạt mối nguy là cách vẽ. OPRP không phải PRP hạng hai: cũng phải xác nhận giá trị, giám sát và thẩm tra như CCP (slide Cảnh 3.4)."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay16",
+   "canh": "4.4"
+  },
+  "moi": "truy-xuat-thu-hoi",
+  "nhin": "kéo ô chọn lô nguyên liệu bị lỗi: lô được chọn và các lô thành phẩm có dùng nó đổi sang đỏ còn các lô khác vẫn xanh, nhờ đường truy xuất nối nguyên liệu với thành phẩm",
+  "boPhan": [
+   "- bộ phận: Các lô nguyên liệu | mã: nguyenlieu | chức năng: Mỗi lô nguyên liệu có một mã để biết đi vào sản phẩm nào. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đường truy xuất | mã: truyxuat | chức năng: Điều 8.3 hệ thống truy xuất nguồn gốc: cho biết lô nào dùng nguyên liệu nào và đi tới đâu (kiến thức thêm). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Các lô thành phẩm | mã: thanhpham | chức năng: Điều 8.9.5 rút lại hoặc thu hồi sản phẩm: thu đúng lô bị ảnh hưởng thay vì thu tất cả (kiến thức thêm). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhà máy | mã: nhamay | chức năng: Điều 8.4 chuẩn bị và ứng phó tình huống khẩn cấp là yêu cầu thêm quanh HACCP. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Mỗi lô nguyên liệu vào nhà máy được truy xuất theo mã. | vì sao: Bài.",
+   "- bước: 2 | chữ: Đường truy xuất nối lô nguyên liệu với các lô thành phẩm đã dùng nó. | vì sao: Bài.",
+   "- bước: 3 | chữ: Lô nguyên liệu lỗi chỉ kéo theo các lô thành phẩm liên quan phải thu hồi. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: mục lục ISO 22000:2018 điều 8.3, 8.4, 8.9.5 (Ngày 16); lý do thu đúng lô là kiến thức thêm (qua Cảnh 4.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Slide chỉ liệt kê điều 8.3 truy xuất, 8.4 ứng phó khẩn cấp và 8.9.5 rút lại hoặc thu hồi; ý truy xuất cho biết lô nào dùng nguyên liệu nào để thu đúng lô là kiến thức thêm, cần đối chiếu bài giảng. Ba lô nguyên liệu và ba lô thành phẩm cùng sơ đồ nối là cách vẽ, không phải số liệu."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay17",
+   "canh": "1.2"
+  },
+  "moi": "ba-nhom-nhiet-do-lam-lanh",
+  "nhin": "kéo ô chọn nhóm nhiệt độ: một dải màu hiện trên nhiệt kế đúng khoảng của nhóm và các sản phẩm giáo trình xếp vào nhóm đó hiện ra trên kệ",
+  "boPhan": [
+   "- bộ phận: Nhiệt kế | mã: nhietke | chức năng: Chia ba nhóm theo nhiệt độ bảo quản yêu cầu. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dải nhiệt độ của nhóm | mã: dai | chức năng: Nhóm 1: −1 đến +1 °C; nhóm 2: 0 đến +5 °C; nhóm 3: 0 đến +8 °C. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Kệ sản phẩm | mã: ke | chức năng: Nhóm 1 cho cá tươi, thịt, thịt xay, thịt xông khói; nhóm 2 cho thịt thanh trùng đã bao gói, sữa, kem, yoghurt, sandwich, pizza, bột nhào bán thành phẩm; nhóm 3 cho margarine, bơ, phô mai cứng, sản phẩm từ gạo đã nấu, thịt cá đã chế biến, nước quả. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Giáo trình chia làm lạnh thành ba nhóm theo nhiệt độ bảo quản yêu cầu. | vì sao: Bài.",
+   "- bước: 2 | chữ: Mỗi nhóm có một dải nhiệt độ riêng trên nhiệt kế. | vì sao: Bài.",
+   "- bước: 3 | chữ: Mỗi nhóm hợp với một loại sản phẩm. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: giáo trình tr.272 (Ngày 17) (qua Cảnh 1.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Ba khoảng nhiệt độ và các sản phẩm lấy từ giáo trình tr.272; chỉ liệt kê vài sản phẩm tiêu biểu mỗi nhóm. Mẹo nhớ của album (càng tươi giàu protein thì càng sát 0 °C) không đưa vào mô hình."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay17",
+   "canh": "1.4"
+  },
+  "moi": "ton-thuong-lanh-3d",
+  "nhin": "kéo ô nhiệt độ làm lạnh so với điểm lạnh đông của quả: khi nằm trong vùng cao hơn 3 đến 10 °C, quả hiện vết thâm tổn thương lạnh; ngoài vùng đó quả giữ màu",
+  "boPhan": [
+   "- bộ phận: Quả (ví dụ) | mã: qua | chức năng: Một số trái cây nhiệt đới, cận nhiệt đới và ôn đới không kéo dài được thời gian bảo quản bằng làm lạnh. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vết thâm tổn thương lạnh | mã: vet | chức năng: Làm lạnh cao hơn điểm lạnh đông của quả từ 3 °C đến 10 °C tạo ra tổn thương lạnh, làm giảm chất lượng cảm quan. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhiệt kế so với điểm lạnh đông | mã: nhiet | chức năng: Dải vàng là vùng cao hơn điểm lạnh đông 3 đến 10 °C, vẫn trên 0 °C chứ không đông đá (cách đọc của album). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Không phải quả nào cũng để lâu hơn khi cho vào tủ lạnh. | vì sao: Bài.",
+   "- bước: 2 | chữ: Vùng cao hơn điểm lạnh đông 3 đến 10 °C gây tổn thương lạnh. | vì sao: Bài.",
+   "- bước: 3 | chữ: Tổn thương lạnh làm giảm chất lượng cảm quan. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: giáo trình tr.274 (Ngày 17); biểu hiện thâm màu là cách vẽ, giáo trình không nêu (qua Cảnh 1.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Giáo trình chỉ nói một số trái cây nhiệt đới, cận nhiệt đới, ôn đới bị tổn thương lạnh khi làm lạnh ở nhiệt độ cao hơn điểm lạnh đông 3–10 °C làm giảm chất lượng cảm quan, không nêu tên quả hay biểu hiện; vết thâm là cách vẽ (Cần kiểm tra). Mô hình không nói mọi trái cây đều bị."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay17",
+   "canh": "3.2"
+  },
+  "moi": "hai-vong-moi-chat-chat-lanh",
+  "nhin": "bấm Chạy: môi chất lạnh chạy vòng kín trong máy và lấy nhiệt ở bộ phận bốc hơi; không khí lạnh (chất làm lạnh) chạy vòng khác qua bộ phận bốc hơi rồi qua thực phẩm lấy nhiệt",
+  "boPhan": [
+   "- bộ phận: Vòng môi chất lạnh | mã: moichat | chức năng: Môi chất lạnh thường dùng trong công nghiệp thực phẩm là các freon, NH₃, CO₂; chuyển động tuần hoàn trong máy. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bộ phận bốc hơi | mã: bochoi | chức năng: Môi chất lạnh làm lạnh chất làm lạnh ở bộ phận bốc hơi. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vòng chất làm lạnh | mã: chatlam | chức năng: Chất làm lạnh có thể là không khí, nước hoặc bề mặt kim loại; nó mới lấy nhiệt của thực phẩm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thực phẩm | mã: thucpham | chức năng: Được làm lạnh bởi chất làm lạnh, không tiếp xúc trực tiếp với môi chất lạnh. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Môi chất lạnh tuần hoàn kín trong máy (freon, NH₃, CO₂). | vì sao: Bài.",
+   "- bước: 2 | chữ: Ở bộ phận bốc hơi môi chất lạnh làm lạnh chất làm lạnh. | vì sao: Bài.",
+   "- bước: 3 | chữ: Chất làm lạnh (không khí, nước, kim loại) mới lấy nhiệt của thực phẩm. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: giáo trình tr.276–277 (Ngày 17) (qua Cảnh 3.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Giáo trình tách hai khái niệm: môi chất lạnh (freon, NH₃, CO₂) làm lạnh chất làm lạnh ở bộ phận bốc hơi, chất làm lạnh (không khí, nước, bề mặt kim loại) lấy nhiệt thực phẩm. Mô hình chọn không khí làm ví dụ chất làm lạnh; thiết bị cho dung dịch dùng nước lạnh, nước muối hoặc glycol không vẽ. Hình dạng hai vòng là cách vẽ."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay17",
+   "canh": "3.3"
+  },
+  "moi": "thung-quay-cryogenic",
+  "nhin": "kéo ô tốc độ quay: thùng hình trụ nằm nghiêng quay quanh trục, tay gạt đưa miếng thực phẩm lên cao rồi thả rơi trong luồng khí nitơ lạnh",
+  "boPhan": [
+   "- bộ phận: Thùng quay | mã: thung | chức năng: Thùng hình trụ nằm ngang đặt nghiêng một góc, đường kính 80–120 cm, dài 4–10 m, có lớp bảo ôn cách nhiệt bên ngoài. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tay gạt | mã: tay | chức năng: Tay gạt bên trong đảo trộn: đưa nguyên liệu lên cao rồi để rơi xuống, lặp lại. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Miếng thực phẩm | mã: mieng | chức năng: Dùng làm lạnh thịt đã cắt miếng và một số loại rau, năng suất tới 3 t/h. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Khí nitơ lạnh | mã: khi | chức năng: Khí nitơ lạnh và nguyên liệu nạp vào trong thùng; môi chất cryogenic hấp thu nhiệt và chuyển pha để làm lạnh thực phẩm. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Thùng quay nằm nghiêng có lớp bảo ôn bên ngoài. | vì sao: Bài.",
+   "- bước: 2 | chữ: Khí nitơ lạnh và nguyên liệu nạp vào trong thùng. | vì sao: Bài.",
+   "- bước: 3 | chữ: Tay gạt đưa nguyên liệu lên cao rồi để rơi xuống, lặp lại. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: giáo trình tr.277 (Ngày 17) (qua Cảnh 3.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Đường kính 80–120 cm, dài 4–10 m, năng suất tới 3 t/h lấy từ giáo trình; góc nghiêng, số tay gạt và số miếng thực phẩm là cách vẽ. So sánh với tủ lạnh cơ (môi chất tiếp xúc trực tiếp và hấp thu nhiệt khi chuyển pha) là cách so sánh của album."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay17",
+   "canh": "4.4"
+  },
+  "moi": "tinh-the-da-nhanh-cham",
+  "nhin": "kéo ô tốc độ lạnh đông từ chậm đến rất nhanh: tế bào chứa ít tinh thể đá to đẩy phồng thành tế bào khi chậm, và rất nhiều tinh thể nhỏ khi nhanh",
+  "boPhan": [
+   "- bộ phận: Tế bào thực phẩm | mã: tebao | chức năng: Lạnh đông chậm tạo tinh thể đá lớn phá vỡ cấu trúc tế bào (lời cô buổi 03/11). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tinh thể đá | mã: da | chức năng: Tốc độ lạnh đông càng nhanh thì số tinh thể càng nhiều và kích thước càng nhỏ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mầm tinh thể | mã: mam | chức năng: Tinh thể đá cần mầm; trong thực phẩm đa số là mầm dị thể, hình thành chủ yếu trong giai đoạn quá lạnh; lạnh đông càng nhanh thì lượng mầm càng nhiều. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Tinh thể đá cần mầm, hình thành chủ yếu lúc quá lạnh. | vì sao: Bài.",
+   "- bước: 2 | chữ: Lạnh đông càng nhanh thì mầm càng nhiều nên tinh thể càng nhiều. | vì sao: Bài.",
+   "- bước: 3 | chữ: Tinh thể càng nhiều thì càng nhỏ, ít phá cấu trúc tế bào. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: giáo trình tr.279–280 (Ngày 17); ý phá vỡ cấu trúc tế bào lấy từ lời cô buổi 03/11 (CNTP-Ngay03) (qua Cảnh 4.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Giáo trình chỉ nói lạnh đông càng nhanh thì mầm tạo thành càng nhiều, số tinh thể càng nhiều và kích thước càng nhỏ; số tinh thể và kích thước vẽ theo chiều hướng đó, không có số đo. Thành tế bào phồng khi tinh thể lớn là ý từ lời cô buổi 03/11 (Cần kiểm tra)."
  }
 ]
