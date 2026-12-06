@@ -3464,5 +3464,86 @@
   ],
   "nguon": "- nguồn: giáo trình tr.284 (Ngày 18); lớp không khí đứng yên là giải thích của album (qua Cảnh 4.2); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Giáo trình chỉ nêu truyền nhiệt đối lưu giữa bề mặt và môi trường càng cao thì lạnh đông càng nhanh, đặc trưng bằng hệ số h (W/m²·K) phụ thuộc loại môi trường và điều kiện thực hiện. Mô hình không có giá trị h; độ dày lớp khí và tốc độ giảm nhiệt chỉ vẽ chiều hướng; hình lớp khí đứng yên là cách giải thích của album (Cần kiểm tra)."
+ },
+ {
+  "them": {
+   "bai": "D009",
+   "canh": "3.3"
+  },
+  "moi": "m0-mot-lop-nuoc",
+  "nhin": "kéo ô lượng nước trên bề mặt chất khô: vài phân tử nước lẻ tẻ, rồi vừa phủ kín một lớp (M0), rồi nhiều lớp chồng lên; vạch vàng đánh dấu mức M0",
+  "boPhan": [
+   "- bộ phận: Bề mặt chất khô và nhóm hấp phụ | mã: be | chức năng: M0 là lượng nước vừa phủ kín một lớp trên các nhóm hấp phụ (chấm nâu). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phân tử nước | mã: nuoc | chức năng: Độ ẩm toàn phần gồm cả nước ở các lớp trên, không chỉ lớp sát bề mặt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vạch M0 | mã: vach | chức năng: M0 được coi là độ ẩm lý tưởng để tránh thay đổi chất lượng sản phẩm (Dai và cs. 2025); lấy từ tham số a của GAB và MGAB. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Nước bám sát bề mặt trên các nhóm hấp phụ. | vì sao: Bài.",
+   "- bước: 2 | chữ: Vừa phủ kín một lớp là M0, mục tiêu độ ẩm cho sản phẩm khô. | vì sao: Bài.",
+   "- bước: 3 | chữ: Thêm nước thì thành nhiều lớp: độ ẩm toàn phần lớn hơn M0. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Dai và cs. (2025); Pantuso và cs. (2019) (D009) (qua Cảnh 3.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Chỉ có định nghĩa M0 là lượng nước vừa phủ kín một lớp trên các nhóm hấp phụ và M0 không phải độ ẩm toàn phần (gồm cả nước ở các lớp trên). Số phân tử, số lớp và các mức kéo là cách vẽ, không có số đo; mô hình không dùng giá trị aw nào."
+ },
+ {
+  "them": {
+   "bai": "D010",
+   "canh": "1.1"
+  },
+  "moi": "nuoc-san-sang-aw",
+  "nhin": "kéo ô aw từ thấp đến cao: ở aw thấp phần lớn nước bám chặt vào hạt và các chất chất đứng yên; aw cao thì nhiều nước tự do hơn, các chất chạy khắp và gặp nhau để phản ứng",
+  "boPhan": [
+   "- bộ phận: Hạt chất khô | mã: hat | chức năng: Nền chất khô giữ một phần nước bám chặt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước bám chặt | mã: buoc | chức năng: Phần nước này không sẵn sàng để tham gia phản ứng (chiều hướng vẽ). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước sẵn sàng | mã: tudo | chức năng: aw cho biết nước sẵn có để tham gia phản ứng và để vi sinh vật dùng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chất tham gia phản ứng | mã: chat | chức năng: Phản ứng hóa học cần nước làm môi trường để các chất di chuyển. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: aw thấp: ít nước sẵn sàng, các chất đứng yên. | vì sao: Bài.",
+   "- bước: 2 | chữ: aw tăng: nhiều nước tự do hơn. | vì sao: Bài.",
+   "- bước: 3 | chữ: Có nước làm môi trường thì các chất di chuyển và gặp nhau để phản ứng. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: D010 Cảnh 1.1 (định nghĩa từ D008) (qua Cảnh 1.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Chỉ vẽ chiều hướng theo định nghĩa của bài (aw cho biết nước sẵn có để tham gia phản ứng và để vi sinh vật dùng; phản ứng cần nước làm môi trường để các chất di chuyển). Không có giá trị aw hay ngưỡng nào; số chấm chỉ là cách vẽ. Nước cũng là sản phẩm của một số phản ứng nên nhiều nước đôi khi làm phản ứng chậm (Chương 2)."
+ },
+ {
+  "them": {
+   "bai": "D014",
+   "canh": "1.3"
+  },
+  "moi": "mat-luong-chiet-3d",
+  "nhin": "kéo ô mức hồ hóa từ hạt nguyên đến hạt đã hồ hóa: hạt trương dần và chữ thập sáng (lưỡng chiết) dưới kính hiển vi mờ đi rồi biến mất",
+  "boPhan": [
+   "- bộ phận: Hạt tinh bột | mã: hat | chức năng: Hạt không tan trong nước lạnh; khi nung nóng trong nước, hạt hấp thụ nước và trương lên. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chữ thập sáng (lưỡng chiết) | mã: cheo | chức năng: Tính lưỡng chiết biến mất khi trật tự tinh thể bị phá, một chỉ báo rõ ràng của hồ hóa. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Trường nhìn kính hiển vi | mã: kinh | chức năng: Quan sát dưới kính hiển vi; nhiệt độ mất lưỡng chiết được gọi là nhiệt độ hồ hóa. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Hạt tinh bột nguyên còn lưỡng chiết. | vì sao: Bài.",
+   "- bước: 2 | chữ: Nung nóng trong nước thì hạt trương lên. | vì sao: Bài.",
+   "- bước: 3 | chữ: Trật tự tinh thể bị phá nên lưỡng chiết biến mất. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Ratnayake và Jackson; Teng và cộng sự (D014) (qua Cảnh 1.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Bài chỉ nói tính lưỡng chiết biến mất khi trật tự tinh thể bị phá và đó là một chỉ báo của hồ hóa; bài chưa giải thích vì sao tinh thể cho lưỡng chiết (Cần kiểm tra). Hình chữ thập sáng là cách vẽ phổ biến của hạt dưới kính phân cực, không có trong bài; độ trương vẽ theo chiều hướng."
+ },
+ {
+  "them": {
+   "bai": "D014",
+   "canh": "4.3"
+  },
+  "moi": "ho-hoa-de-tieu-hoa",
+  "nhin": "kéo ô nhiệt độ gia nhiệt từ thấp đến cao: phần tinh thể trong hạt thu nhỏ, enzyme amylase bám nhiều hơn, thanh tiêu hóa nhanh (RDS) cao lên còn thanh tiêu hóa chậm (SDS) và kháng (RS) thấp xuống",
+  "boPhan": [
+   "- bộ phận: Hạt tinh bột và phần tinh thể | mã: hat | chức năng: Hồ hóa phá tinh thể nên hạt dễ bị amylase tấn công hơn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Enzyme amylase | mã: enzyme | chức năng: Tinh bột sau hồ hóa trở nên dễ bị amylase tấn công. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Ba thanh RDS, SDS, RS | mã: thanh | chức năng: Khi nhiệt độ tăng, phần tinh bột tiêu hóa nhanh (RDS) tăng, phần tiêu hóa chậm (SDS) và kháng (RS) giảm; RDS tương quan nghịch với độ tinh thể tương đối và ΔH. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Gia nhiệt tăng thì phần tinh thể trong hạt thu nhỏ. | vì sao: Bài.",
+   "- bước: 2 | chữ: Hạt đã hồ hóa dễ bị amylase tấn công hơn. | vì sao: Bài.",
+   "- bước: 3 | chữ: RDS tăng, SDS và RS giảm (tương quan trên sáu điểm, chưa phải nhân quả). | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Teng và cộng sự (D014), tinh bột gạo gia nhiệt 60–76 °C (qua Cảnh 4.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Chỉ vẽ chiều hướng: hồ hóa càng nhiều, tinh thể càng ít, RDS càng cao, SDS và RS giảm; các tương quan (r = −0,954 với độ tinh thể, −0,992 với ΔH, 0,936 với To) chỉ là tương quan trên sáu điểm, chưa phải chứng minh nhân quả. Không có giá trị phần trăm từng thanh."
  }
 ]
