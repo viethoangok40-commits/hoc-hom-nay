@@ -2385,5 +2385,208 @@
   ],
   "nguon": "- nguồn: Lin và cs. (2017) (qua Cảnh 4.4); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Mô hình minh họa theo số của giống Changjiang II (7,3 và 15,7%), vẽ bằng số khối trên 100; thử trong ống nghiệm, chưa cho biết tác dụng trên người. Thứ tự khối bị cắt là cách vẽ."
+ },
+ {
+  "them": {
+   "bai": "D016",
+   "canh": "1.1"
+  },
+  "moi": "chat-xo-qua-ruot-non",
+  "nhin": "bấm Chạy: chuỗi dài từ 10 đơn vị đi qua ruột non, enzyme quanh nó không cắt được; chuỗi ngắn bị cắt vụn",
+  "boPhan": [
+   "- bộ phận: Chuỗi từ 10 đơn vị | mã: chuoidai | chức năng: Không bị enzyme của cơ thể thủy phân ở ruột non người. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chuỗi ngắn bị cắt | mã: chuoingan | chức năng: Tinh bột và đường được tiêu hóa ở ruột non (cần kiểm tra mô tả này). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Ruột non | mã: ruot | chức năng: Nơi định nghĩa Codex đặt điều kiện không bị thủy phân. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Chuỗi carbohydrate có từ 10 đơn vị trở lên. | vì sao: Bài.",
+   "- bước: 2 | chữ: Enzyme của ruột non không cắt được. | vì sao: Bài.",
+   "- bước: 3 | chữ: Chuỗi đi qua nguyên vẹn nên là chất xơ. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Codex theo Jones (2014) (qua Cảnh 1.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Ống ruột là hình ống trong suốt, không vẽ nếp ruột; mốc 10 đơn vị vẽ bằng vạch."
+ },
+ {
+  "them": {
+   "bai": "D016",
+   "canh": "1.2"
+  },
+  "moi": "beta-khong-khop-enzyme",
+  "nhin": "bấm Chạy: amylase khớp liên kết an-pha của tinh bột và cắt; với cellulose kiểu bê-ta nó trượt ra; các chuỗi cellulose thẳng nằm song song nối bằng chấm hydro",
+  "boPhan": [
+   "- bộ phận: Chuỗi tinh bột (kiểu an-pha) | mã: tinhbot | chức năng: Amylase là enzyme cắt kiểu an-pha của tinh bột. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chuỗi cellulose (kiểu bê-ta) | mã: cellulose | chức năng: Chuỗi thẳng của glucose nối bằng liên kết β-1,4; dịch tiêu hóa của người không có enzyme cắt kiểu bê-ta. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Amylase | mã: enzyme | chức năng: Chỉ cắt được khi hình dạng liên kết khớp chỗ bám (kiến thức thêm). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Liên kết hydro | mã: hydro | chức năng: Các chuỗi song song giữ nhau bằng nhiều liên kết hydro, tạo sợi chặt mà nước khó chen vào. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Tinh bột nối bằng liên kết kiểu an-pha. | vì sao: Bài.",
+   "- bước: 2 | chữ: Amylase khớp và cắt. | vì sao: Bài.",
+   "- bước: 3 | chữ: Cellulose nối kiểu bê-ta, enzyme người không cắt được. | vì sao: Bài.",
+   "- bước: 4 | chữ: Chuỗi thẳng song song giữ nhau bằng liên kết hydro. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Ball và cs. (qua Cảnh 1.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Hình khớp chìa–ổ là ẩn dụ của bài; liên kết vẽ là gập (an-pha) và thẳng (bê-ta) theo cách vẽ của album."
+ },
+ {
+  "them": {
+   "bai": "D016",
+   "canh": "2.1"
+  },
+  "moi": "xo-tan-khong-tan",
+  "nhin": "bấm Chạy: bỏ hai loại sợi vào cốc nước; chuỗi tan rời nhau và phân tán trong nước, chuỗi không tan vẫn bó lại và lắng",
+  "boPhan": [
+   "- bộ phận: Chuỗi tan | mã: tan | chức năng: Nước tách được các chuỗi ra khỏi nhau; thường gặp ở pectin, beta-glucan và một số hemicellulose. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chuỗi không tan | mã: khongtan | chức năng: Nước không tách được; thường gặp ở cellulose, lignin và tinh bột kháng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cốc nước | mã: coc | chức năng: Chia theo việc có phân tán hết trong nước hay không. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Bỏ chất xơ vào nước. | vì sao: Bài.",
+   "- bước: 2 | chữ: Chuỗi tan bị nước tách ra và phân tán. | vì sao: Bài.",
+   "- bước: 3 | chữ: Chuỗi không tan vẫn bó lại. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Williams và cs. (2019) (qua Cảnh 2.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Một số nguồn cây vẫn xếp vào loại ngược lại; loại nào tan hay không là tính chất thường gặp, không tuyệt đối."
+ },
+ {
+  "them": {
+   "bai": "D016",
+   "canh": "2.2"
+  },
+  "moi": "do-nhot-va-gel",
+  "nhin": "kéo ô chọn loại: nước thường, chuỗi tan làm nước đặc, rồi chuỗi đan thành gel; viên bi rơi càng lúc càng chậm",
+  "boPhan": [
+   "- bộ phận: Chuỗi chất xơ tan | mã: chuoi | chức năng: Chuỗi dài đã tan trải ra trong nước làm dung dịch đặc lên; một số đan thành gel. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước | mã: nuoc | chức năng: Trong gel, mạng chuỗi giữ nước bên trong nên khối không chảy tự do. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Viên bi thử | mã: bi | chức năng: Chỉ để thấy chất lỏng cưỡng lại việc chảy ra sao (ẩn dụ của album). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cốc | mã: coc | chức năng: Chứa dung dịch. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Chuỗi tan và dài làm nước đặc lên. | vì sao: Bài.",
+   "- bước: 2 | chữ: Một số chuỗi còn đan thành mạng gel. | vì sao: Bài.",
+   "- bước: 3 | chữ: Gel giữ nước nên không chảy tự do. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Williams và cs. (2019) (qua Cảnh 2.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Tốc độ rơi của bi chỉ cho chiều chậm dần, không phải phép đo độ nhớt; mật độ chuỗi là cách vẽ."
+ },
+ {
+  "them": {
+   "bai": "D016",
+   "canh": "2.3"
+  },
+  "moi": "len-men-nhanh-cham",
+  "nhin": "bấm Chạy: vi khuẩn gặm bốn khối chất xơ; inulin và bột ngũ cốc tinh chế hết rất nhanh, cám lúa mì hết chậm, psyllium gần như nguyên",
+  "boPhan": [
+   "- bộ phận: Inulin | mã: inulin | chức năng: Chuỗi fructose từ rễ rau diếp xoăn, lên men dễ dàng; phần không tan của bột ngũ cốc tinh chế cũng lên men nhanh, cám lúa mì chậm, psyllium hầu như không. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vi khuẩn lên men | mã: vk | chức năng: Enzyme của vi khuẩn phải chạm tới liên kết mới cắt được. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Khí sinh ra | mã: khi | chức năng: Sản phẩm của lên men đại tràng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Vi khuẩn gặp bốn nguồn chất xơ. | vì sao: Bài.",
+   "- bước: 2 | chữ: Inulin và phần không tan của bột tinh chế lên men nhanh. | vì sao: Bài.",
+   "- bước: 3 | chữ: Cám lúa mì lên men chậm, psyllium hầu như không. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Williams và cs. (2019); Lambeau và McRorie (2017) (qua Cảnh 2.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Tốc độ chỉ xếp theo nhanh, chậm, không có số; mỗi khối đại diện cho một nguồn nêu trong bài."
+ },
+ {
+  "them": {
+   "bai": "D016",
+   "canh": "3.1"
+  },
+  "moi": "gel-lam-cham-glucose",
+  "nhin": "kéo lượng chất xơ tạo gel: dưỡng trấp đặc dần, glucose tới thành ruột chậm hơn nên đỉnh đường huyết bên phải thấp hơn",
+  "boPhan": [
+   "- bộ phận: Dưỡng trấp | mã: chytrap | chức năng: Gel làm khối thức ăn lỏng đặc hơn, khó khuấy trộn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Glucose | mã: glucose | chức năng: Cắt ra chậm hơn và mất nhiều thời gian hơn mới tới thành ruột (kiến thức thêm). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thành ruột | mã: ruot | chức năng: Nơi glucose vào máu. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đỉnh đường huyết | mã: dinh | chức năng: Đỉnh thấp xuống nhưng tổng lượng chất dinh dưỡng hấp thụ không giảm. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Chất xơ tạo gel làm dưỡng trấp đặc hơn. | vì sao: Bài.",
+   "- bước: 2 | chữ: Glucose tới thành ruột chậm hơn. | vì sao: Bài.",
+   "- bước: 3 | chữ: Đỉnh đường huyết sau ăn thấp hơn. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Lambeau và McRorie (2017) (qua Cảnh 3.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Hình đỉnh vẽ định tính; đỉnh thấp hơn nhưng tổng lượng hấp thụ không giảm (diện tích tương đương) là ý của bài."
+ },
+ {
+  "cu": "gel-giu-acid-mat",
+  "moi": "gel-giu-acid-mat-3d",
+  "nhin": "bấm Chạy: không gel thì acid mật vàng về gan; có gel thì bị giữ lại rồi ra phân, gan phải lấy thêm LDL xanh từ máu",
+  "boPhan": [
+   "- bộ phận: Ruột non và hồi tràng | mã: ruot | chức năng: Phần lớn acid mật được thu hồi ở hồi tràng, đoạn cuối ruột non. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Acid mật | mã: acidmat | chức năng: Chất gan làm từ cholesterol, đổ vào ruột để giúp tiêu hóa chất béo. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Gel chất xơ | mã: gel | chức năng: Giữ lại nhiều acid mật, theo phân ra ngoài. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Gan | mã: gan | chức năng: Làm acid mật mới từ cholesterol. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cholesterol LDL trong máu | mã: ldl | chức năng: Gan lấy thêm LDL từ máu nên LDL máu giảm. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Số chấm acid mật và hạt LDL chỉ để so nhiều ít; không vẽ đường tĩnh mạch đưa acid mật về gan, cholesterol gan tự tạo và thời gian cần để LDL máu thay đổi."
+ },
+ {
+  "them": {
+   "bai": "D016",
+   "canh": "3.3"
+  },
+  "moi": "len-men-ruot-gia",
+  "nhin": "bấm Chạy: vi khuẩn bám vào sợi chất xơ, chuỗi bị cắt và bốn phía thải ra acid acetic hai carbon, propionic ba carbon, butyric bốn carbon; butyric vào tế bào ruột, acetic vào máu",
+  "boPhan": [
+   "- bộ phận: Sợi chất xơ | mã: chatxo | chức năng: Vi khuẩn phân giải để lấy năng lượng khi thiếu oxy; vi khuẩn có enzyme mà người không có. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vi khuẩn ruột già | mã: vikhuan | chức năng: Thực hiện lên men đại tràng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Acid béo chuỗi ngắn | mã: acid | chức năng: Acid acetic, propionic và butyric lần lượt có 2, 3 và 4 carbon. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tế bào lót ruột già | mã: tebao | chức năng: Lấy khoảng 60–70% năng lượng từ acid butyric. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Máu tĩnh mạch | mã: mau | chức năng: Loại chính trong máu là acid acetic. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Vi khuẩn phân giải chất xơ khi thiếu oxy. | vì sao: Bài.",
+   "- bước: 2 | chữ: Tạo acid acetic, propionic, butyric. | vì sao: Bài.",
+   "- bước: 3 | chữ: Tế bào ruột lấy năng lượng từ acid butyric. | vì sao: Bài.",
+   "- bước: 4 | chữ: Acid acetic là loại chính trong máu tĩnh mạch. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Williams và cs. (2019) (qua Cảnh 3.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Số carbon mỗi acid là theo bài (2, 3, 4); vị trí và cách vi khuẩn bám là cách vẽ; không vẽ phần khí."
+ },
+ {
+  "them": {
+   "bai": "D016",
+   "canh": "3.4"
+  },
+  "moi": "nhuan-trang-giu-nuoc",
+  "nhin": "kéo ô chọn loại: cám thô và psyllium còn lại trong ruột nên phân giữ nước mềm; cám nghiền mịn hoặc inulin biến mất nên phân khô",
+  "boPhan": [
+   "- bộ phận: Chất xơ còn lại trong ruột | mã: xo | chức năng: Phải chống được lên men thì mới còn đó để giữ nước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước trong phân | mã: nuoc | chức năng: Phân cứng chứa từ 72% nước trở xuống, bình thường khoảng 75%, mềm 76%. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phân | mã: phan | chức năng: Chênh vài phần trăm nước đã đổi độ cứng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Ruột già | mã: ruot | chức năng: Hạt cám thô cọ thành ruột, kích thích tiết nước và nhầy. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Chất xơ vào ruột già. | vì sao: Bài.",
+   "- bước: 2 | chữ: Chất không bị lên men hết còn lại và giữ nước. | vì sao: Bài.",
+   "- bước: 3 | chữ: Phân giữ nước nên mềm, dễ đi. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Lambeau và McRorie (2017) (qua Cảnh 3.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Lượng nước trong phân chỉ cho chiều hơn kém; mốc 72%, 75%, 76% là ngưỡng của bài chứ mô hình không đo thật. Tăng chất xơ đột ngột dễ đầy hơi; người có bệnh đường ruột cần hỏi bác sĩ."
+ },
+ {
+  "them": {
+   "bai": "D016",
+   "canh": "4.1"
+  },
+  "moi": "enzyme-trong-luong",
+  "nhin": "bấm Chạy: mẫu ủ với enzyme tinh bột 4 giờ ở 37 °C, thêm protease, lọc rửa sấy cân phần cặn rồi trừ protein và tro",
+  "boPhan": [
+   "- bộ phận: Mẫu thực phẩm | mã: mau | chức năng: Ủ 4 giờ ở 37 °C với hai enzyme cắt tinh bột thành đường nhỏ, rồi xử lý bằng protease. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Enzyme | mã: enzyme | chức năng: Bắt chước enzyme tiêu hóa của ruột non. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lọc, rửa, sấy | mã: loc | chức năng: Phần không tan được lọc, rửa, sấy. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cân cặn | mã: can | chức năng: Cân phần còn lại rồi trừ protein và tro có trong cặn. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Ủ mẫu 4 giờ ở 37 °C với enzyme cắt tinh bột. | vì sao: Bài.",
+   "- bước: 2 | chữ: Xử lý bằng protease. | vì sao: Bài.",
+   "- bước: 3 | chữ: Lọc, rửa, sấy phần không tan. | vì sao: Bài.",
+   "- bước: 4 | chữ: Cân cặn rồi trừ protein và tro. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: McCleary và cs. (qua Cảnh 4.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Thứ tự và thông số lấy từ bản tích hợp của AOAC nêu trong bài; không vẽ bước ethanol và sắc ký (Cảnh 4.2)."
  }
 ]
