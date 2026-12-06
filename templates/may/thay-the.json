@@ -2588,5 +2588,226 @@
   ],
   "nguon": "- nguồn: McCleary và cs. (qua Cảnh 4.1); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Thứ tự và thông số lấy từ bản tích hợp của AOAC nêu trong bài; không vẽ bước ethanol và sắc ký (Cảnh 4.2)."
+ },
+ {
+  "them": {
+   "bai": "D017",
+   "canh": "1.1"
+  },
+  "moi": "noi-peptide-mat-nuoc",
+  "nhin": "bấm Chạy: từng amino acid áp sát nhau, một phân tử nước bật ra ở mỗi chỗ nối và chuỗi dài thêm",
+  "boPhan": [
+   "- bộ phận: Amino acid | mã: aa | chức năng: Mỗi mắt của chuỗi protein; có 20 loại thường gặp. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phân tử nước tách ra | mã: nuoc | chức năng: Hai amino acid nối lại bằng cách tách ra một phân tử nước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chuỗi protein | mã: chuoi | chức năng: Lặp phản ứng nhiều lần thì được chuỗi dài, khung của protein. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Có nhiều amino acid riêng lẻ. | vì sao: Bài.",
+   "- bước: 2 | chữ: Hai amino acid nối nhau, tách ra một phân tử nước. | vì sao: Bài.",
+   "- bước: 3 | chữ: Lặp lại thành chuỗi dài, khung của protein. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: McMurry (2023); Clark và cs. (2018) (qua Cảnh 1.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số hạt, vị trí và thời gian không theo thật. Mỗi amino acid vẽ bằng ba hạt (nhóm amino, carbon giữa với mạch bên, nhóm carboxyl); màu mạch bên chỉ để phân biệt loại."
+ },
+ {
+  "them": {
+   "bai": "D017",
+   "canh": "1.2"
+  },
+  "moi": "carbon-alpha-bon-phan",
+  "nhin": "kéo ô chọn amino acid: carbon alpha giữ nhóm amino xanh, carboxyl đỏ và hydro trắng không đổi, chỉ mạch bên R xanh lá thay đổi",
+  "boPhan": [
+   "- bộ phận: Nhóm amino (–NH₂) | mã: camino | chức năng: Phần chung của mọi amino acid. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhóm carboxyl (–COOH) | mã: ccarboxyl | chức năng: Phần chung của mọi amino acid. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nguyên tử hydro | mã: hydro | chức năng: Phần chung thứ ba. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mạch bên R | mã: r | chức năng: Phần riêng; chỉ mạch bên R làm các amino acid khác nhau. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Carbon alpha (Cα) | mã: calpha | chức năng: Ở giữa mỗi amino acid, giữ bốn phần. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Carbon alpha nằm ở giữa. | vì sao: Bài.",
+   "- bước: 2 | chữ: Giữ nhóm amino, nhóm carboxyl và một hydro. | vì sao: Bài.",
+   "- bước: 3 | chữ: Phần thứ tư là mạch bên R, khác nhau theo từng amino acid. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: McMurry (2023) (qua Cảnh 1.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số hạt, vị trí và thời gian không theo thật. Chỉ vẽ bốn amino acid nêu trong bài; mạch bên vẽ rút gọn theo công thức chữ, không đúng góc liên kết."
+ },
+ {
+  "them": {
+   "bai": "D017",
+   "canh": "1.3"
+  },
+  "moi": "dong-phan-guong-aa",
+  "nhin": "bấm Chạy: bản D là ảnh qua gương của bản L; xoay cách nào cũng không chồng khít, còn glycine có hai hydro nên ảnh gương trùng chính nó",
+  "boPhan": [
+   "- bộ phận: Dạng L | mã: dangl | chức năng: Protein của động vật, thực vật gần như hoàn toàn dùng dạng này. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dạng D | mã: dangd | chức năng: Ảnh soi gương của dạng L, không đặt chồng khít lên được. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Gương | mã: guong | chức năng: Carbon gắn bốn thứ khác nhau (tâm bất đối) cho hai bản gương. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Glycine | mã: glycine | chức năng: Mạch bên chỉ là hydro nên ảnh gương trùng chính nó, chỉ còn một dạng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Carbon alpha gắn bốn thứ khác nhau là tâm bất đối. | vì sao: Bài.",
+   "- bước: 2 | chữ: Ảnh gương không chồng khít bản gốc: dạng L và dạng D. | vì sao: Bài.",
+   "- bước: 3 | chữ: Glycine có hai hydro nên chỉ một dạng. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: McMurry (2023); Ball và cs. (qua Cảnh 1.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số hạt, vị trí và thời gian không theo thật. Tên L và D chỉ là quy ước, không có nghĩa phân tử quay trái hay phải; bài chưa có lý do vì sao sinh vật dùng dạng L."
+ },
+ {
+  "them": {
+   "bai": "D017",
+   "canh": "2.2"
+  },
+  "moi": "vo-hydrat-mach-ben",
+  "nhin": "bấm Chạy: nước xoay đầu O đỏ về phía điện dương của lysine và đầu H trắng về nhóm –OH của serine, rồi bao thành lớp quanh mỗi chỗ",
+  "boPhan": [
+   "- bộ phận: Serine (nhóm –OH) | mã: serine | chức năng: Mạch bên có nhóm –OH, ưa nước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lysine (đầu mang điện dương) | mã: lysine | chức năng: Đầu mạch bên mang điện dương, cũng ưa nước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phân tử nước | mã: nuoc | chức năng: Cũng phân cực: phía oxy hơi âm, phía hydro hơi dương. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vỏ hydrat hóa | mã: vo | chức năng: Nhiều phân tử nước bám thành lớp bao quanh chỗ mang điện. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Mạch bên phân cực hoặc tích điện. | vì sao: Bài.",
+   "- bước: 2 | chữ: Nước cũng phân cực: oxy hơi âm, hydro hơi dương. | vì sao: Bài.",
+   "- bước: 3 | chữ: Điện trái dấu hút nhau nên nước xoay quanh mạch bên. | vì sao: Bài.",
+   "- bước: 4 | chữ: Nước bám thành vỏ hydrat hóa. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Clark và cs. (2018) (qua Cảnh 2.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số hạt, vị trí và thời gian không theo thật. Số phân tử nước quanh mỗi chỗ và khoảng cách là cách vẽ; không vẽ hết liên kết hydro của nước với nhau."
+ },
+ {
+  "them": {
+   "bai": "D017",
+   "canh": "2.3"
+  },
+  "moi": "ky-nuoc-gom-lai",
+  "nhin": "bấm Chạy: bốn mạch không phân cực mỗi cái bị một lớp nước xếp trật tự bao quanh (chấm cam); khi chúng gom lại, lớp nước ít đi và các phân tử nước được thả tự do",
+  "boPhan": [
+   "- bộ phận: Mạch bên không phân cực | mã: mach | chức năng: Như của valine hay leucine; gom lại một chỗ trong nước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước xếp trật tự | mã: nuoctt | chức năng: Phân tử nước sát mạch nối liên kết hydro với nhau thành lớp khá trật tự. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước được thả | mã: nuoctd | chức năng: Khi các mạch áp vào nhau, một số phân tử nước được thả khỏi lớp trật tự. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Entropy của nước | mã: entropy | chức năng: Trật tự tăng thì entropy giảm; gom lại làm entropy tăng lại. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Mạch không phân cực không hút nước bằng điện. | vì sao: Bài.",
+   "- bước: 2 | chữ: Nước sát chúng xếp thành lớp trật tự, entropy giảm. | vì sao: Bài.",
+   "- bước: 3 | chữ: Khi gom lại, nước được thả và entropy tăng. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: LibreTexts (mục 13.6) (qua Cảnh 2.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số hạt, vị trí và thời gian không theo thật. Lớp nước trật tự vẽ bằng vòng chấm; số chấm cho thấy ít hay nhiều chứ không phải số phân tử thật. Lồng nước chỉ là mô hình đơn giản."
+ },
+ {
+  "them": {
+   "bai": "D017",
+   "canh": "2.4"
+  },
+  "moi": "cuon-gap-loi-ky-nuoc",
+  "nhin": "bấm Chạy: chuỗi duỗi dần cuộn lại, hạt xanh lá kỵ nước chui vào lõi còn hạt xanh dương ưa nước quay ra ngoài",
+  "boPhan": [
+   "- bộ phận: Chuỗi protein | mã: chuoi | chức năng: Trong nước luôn chuyển động nên có thể ở nhiều dáng gấp khác nhau. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mạch bên kỵ nước | mã: kynuoc | chức năng: Trong protein đã cuộn gấp, thường nằm ở lõi. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mạch bên ưa nước | mã: uanuoc | chức năng: Thường quay ra ngoài. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Chuỗi duỗi trong nước, có thể gấp nhiều dáng. | vì sao: Bài.",
+   "- bước: 2 | chữ: Dáng giấu nhiều mạch không phân cực vào trong thì bền hơn. | vì sao: Bài.",
+   "- bước: 3 | chữ: Lõi kỵ nước, mạch ưa nước quay ra ngoài. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Clark và cs. (2018) (qua Cảnh 2.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số hạt, vị trí và thời gian không theo thật. Dáng cuộn là dáng vẽ cho dễ thấy, không phải cấu trúc của một protein thật; chuỗi chỉ có 20 hạt."
+ },
+ {
+  "them": {
+   "bai": "D017",
+   "canh": "3.1"
+  },
+  "moi": "ph-va-hat-h",
+  "nhin": "kéo pH: pH càng thấp thì chấm đỏ H⁺ càng nhiều; thêm acid làm H⁺ tăng, thêm base thì H⁺ bớt",
+  "boPhan": [
+   "- bộ phận: Hạt H⁺ (proton) | mã: h | chức năng: Hydro đã mất electron nên mang điện dương; pH thấp thì càng nhiều. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dung dịch | mã: nuoc | chức năng: Acid làm H⁺ tăng nên pH hạ, base lấy bớt H⁺ nên pH tăng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thang pH | mã: thang | chức năng: Số pH càng thấp thì nước có càng nhiều H⁺. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: H⁺ là hydro mất electron, mang điện dương. | vì sao: Bài.",
+   "- bước: 2 | chữ: pH cho biết nước có nhiều H⁺ đến đâu: càng thấp càng nhiều. | vì sao: Bài.",
+   "- bước: 3 | chữ: Acid thêm H⁺ nên pH hạ; base lấy bớt nên pH tăng. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Clark và cs. (2018) (qua Cảnh 3.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: số chấm là thang rút gọn để thấy chiều thay đổi, không đúng tỉ lệ mũ mười của nồng độ."
+ },
+ {
+  "cu": "zwitterion-chuyen-proton",
+  "moi": "zwitterion-3d",
+  "nhin": "bấm Chạy: pH tăng dần, nhóm carboxyl nhả H⁺ trước thành đầu âm, rồi nhóm ammonium nhả H⁺ sau; số điện tổng đi +1, 0, −1",
+  "boPhan": [
+   "- bộ phận: Nhóm amino / ammonium | mã: amino | chức năng: Giữ H⁺ chặt hơn: ở pH giữa nó ở dạng –NH₃⁺ (ammonium), pH cao thì nhả. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Carbon alpha và mạch bên R | mã: calpha | chức năng: Mạch bên không nhận hay nhả H⁺ trong mô hình này. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: H⁺ được nhả | mã: hplus | chức năng: Carboxyl dễ cho H⁺ đi ngay từ pH thấp. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thang pH | mã: thang | chức năng: pH tăng từ rất thấp qua giữa tới cao. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mô hình minh họa: mỗi giai đoạn chỉ vẽ dạng chiếm đa số, thực tế ở mỗi pH có hỗn hợp các dạng; chỉ đúng cho amino acid mà mạch bên không nhận hay nhả H⁺; không vẽ phân tử nước và hình dạng thật của phân tử."
+ },
+ {
+  "them": {
+   "bai": "D017",
+   "canh": "4.1"
+  },
+  "moi": "diem-dang-dien-pi",
+  "nhin": "kéo pH từ 0 đến 12 với alanine: dạng +1, 0, −1 đổi chỗ nhau ở hai mốc pKa 2,34 và 9,69; pI đứng chính giữa hai mốc",
+  "boPhan": [
+   "- bộ phận: Ba dạng điện tích | mã: dang | chức năng: Dạng +1, 0 và −1; pI là pH tại đó điện tích tổng trung bình bằng không. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hai pKa và pI | mã: thang | chức năng: Nếu mạch bên không nhận hay nhả H⁺, pI bằng trung bình cộng pKa của carboxyl và ammonium. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Con trỏ pH | mã: kim | chức năng: pH đang xét. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Điện tích tổng | mã: dien | chức năng: Kết quả cộng mọi chỗ dương và chỗ âm trên phân tử. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Dạng +1 chiếm đa số ở pH thấp. | vì sao: Bài.",
+   "- bước: 2 | chữ: Giữa hai pKa dạng trung hòa chiếm đa số. | vì sao: Bài.",
+   "- bước: 3 | chữ: pI nằm giữa hai pKa hai bên dạng trung hòa. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: McMurry (2023) (qua Cảnh 4.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số hạt, vị trí và thời gian không theo thật. Số dạng chiếm đa số tính bằng phương trình Henderson–Hasselbalch của bài; pI vẽ ở trung bình cộng hai pKa, khoảng 6,0."
+ },
+ {
+  "them": {
+   "bai": "D017",
+   "canh": "4.3"
+  },
+  "moi": "protein-gan-pi-tu-lai",
+  "nhin": "kéo pH quanh pI minh họa: xa pI các phân tử mang cùng dấu điện và đẩy nhau nên ở thưa; tại pI điện tổng bằng không nên chúng dính thành khối",
+  "boPhan": [
+   "- bộ phận: Phân tử protein | mã: pt | chức năng: Có pI chung vì nhiều mạch bên cho hoặc nhận H⁺; chỗ dương đỏ, chỗ âm xanh. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước | mã: nuoc | chức năng: Xa pI các phân tử giữ khoảng cách và ở rời trong nước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thang pH quanh pI | mã: thang | chức năng: Độ tan thường thấp nhất ở pI; quanh pI dễ tụ protein. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Xa pI: các phân tử cùng dấu điện nên đẩy nhau, ở rời. | vì sao: Bài.",
+   "- bước: 2 | chữ: Gần pI: điện tổng giảm dần, lực đẩy yếu đi. | vì sao: Bài.",
+   "- bước: 3 | chữ: Tại pI: điện tổng bằng không, dễ tụ và kém tan. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: McMurry (2023); Jakubowski và Flatt (qua Cảnh 4.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số hạt, vị trí và thời gian không theo thật. Giá trị pI vẽ là minh họa; mỗi phân tử vẫn đầy chỗ dương và chỗ âm, chỉ tổng bằng không; mức kém tan tùy từng protein."
+ },
+ {
+  "them": {
+   "bai": "D017",
+   "canh": "4.4"
+  },
+  "moi": "sua-chua-casein",
+  "nhin": "kéo pH từ 6,7 xuống 4,4: hạt casein mang điện âm nằm rời, acid lactic làm bớt điện, quanh pH 4,8 các hạt nối thành lưới giữ nước",
+  "boPhan": [
+   "- bộ phận: Hạt micelle casein | mã: micelle | chức năng: Casein chiếm khoảng 80% protein sữa; sữa tươi pH 6,6–6,8, cao hơn pI nên hạt mang điện tổng âm và nằm rời. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mạng nối các hạt | mã: luoi | chức năng: Casein đông tụ thành mạng ba chiều giữ nước; nước nằm lại trong các lỗ của lưới. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vi khuẩn lactic | mã: vk | chức năng: Dùng đường sữa và thải acid lactic, làm pH hạ dần. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước trong sữa | mã: nuoc | chức năng: Bị giữ lại trong mạng nên sữa chua mềm chứ không khô. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Sữa tươi: pH cao hơn pI, hạt casein âm nên rời nhau. | vì sao: Bài.",
+   "- bước: 2 | chữ: Vi khuẩn lactic hạ pH, điện âm của hạt giảm. | vì sao: Bài.",
+   "- bước: 3 | chữ: Gel hình thành quanh pH 4,8, gần pI của casein. | vì sao: Bài.",
+   "- bước: 4 | chữ: Mạng giữ nước nên sữa đặc lại thành khối. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Asaduzzaman và cs. (2021) (qua Cảnh 4.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số hạt, vị trí và thời gian không theo thật. Mạng thưa vẽ bằng các thanh nối, không phải cấu trúc micelle thật; không vẽ lớp che ở mặt hạt."
  }
 ]
