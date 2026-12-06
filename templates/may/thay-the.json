@@ -3091,5 +3091,86 @@
   ],
   "nguon": "- nguồn: Codex mục 6 và 19.8 (Ngày 13) (qua Cảnh 3.1); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Chiều chấp nhận (bên phải vạch) và mức vạch là cách vẽ; thực tế giới hạn có thể là mức tối thiểu hoặc tối đa tùy thông số. Codex chỉ nói giới hạn tới hạn phải đo hoặc quan sát được và đã xác nhận giá trị cho từng CCP, và sai lệch nghĩa là có khả năng đã làm ra thực phẩm không an toàn. Danh sách thông số lấy từ Codex."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay14",
+   "canh": "1.1"
+  },
+  "moi": "nhiet-tro-thanh-bao-bi",
+  "nhin": "kéo ô chọn sắt tây hay thủy tinh: thành bao bì dày mỏng theo đúng tỉ lệ bảng, các hạt nhiệt đi qua nhanh hay chậm và chữ hiện độ dày, độ dẫn nhiệt",
+  "boPhan": [
+   "- bộ phận: Thành bao bì | mã: thanh | chức năng: Nhiệt phải vượt qua nhiệt trở của thành bao bì, bằng độ dày chia hệ số dẫn nhiệt của vật liệu. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dòng nhiệt | mã: nhiet | chức năng: Nhiệt truyền dần từ môi trường qua bao bì vào lớp sản phẩm ngoài rồi mới vào tâm hộp. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thực phẩm trong hộp | mã: thucpham | chức năng: Khu vực trung tâm hộp không nóng ngay tới nhiệt độ thanh trùng; khoảng thời gian này là thời gian truyền nhiệt t₁. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Nhiệt từ môi trường phải qua thành bao bì. | vì sao: Bài.",
+   "- bước: 2 | chữ: Sắt tây mỏng và dẫn nhiệt tốt nên nhiệt trở nhỏ. | vì sao: Bài.",
+   "- bước: 3 | chữ: Thủy tinh dày hơn và dẫn nhiệt kém hơn nên nhiệt trở lớn, thời gian truyền nhiệt dài. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Lê Mỹ Hồng (2005) chương 4; bảng 4.9 (trích Nguyễn Văn Tiếp 2000) (Ngày 14) (qua Cảnh 1.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Độ dày và độ dẫn nhiệt lấy từ bảng 4.9 của giáo trình (sắt tây 0,24–0,26 mm, 46–52 W/m·°C; thủy tinh 2–6 mm, 0,6–0,9 W/m·°C); độ dày vẽ theo tỉ lệ rút gọn để nhìn thấy và tốc độ hạt nhiệt chỉ biểu thị nhiệt trở lớn hay nhỏ, không phải số đo."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay14",
+   "canh": "1.4"
+  },
+  "moi": "hop-chuyen-dong-doi-luu",
+  "nhin": "kéo ô tốc độ quay hộp từ đứng yên đến quay nhanh: hạt sản phẩm trong hộp xáo trộn mạnh hơn và nhiệt độ ở tâm hộp lên nhanh hơn",
+  "boPhan": [
+   "- bộ phận: Hộp đồ hộp | mã: hop | chức năng: Phần lớn thiết bị thanh trùng không làm hộp chuyển động nên thời gian truyền nhiệt khá dài. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sản phẩm trong hộp | mã: hat | chức năng: Làm hộp chuyển động tạo đối lưu nhân tạo, rút ngắn thời gian truyền nhiệt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhiệt độ tâm hộp | mã: nhiet | chức năng: Tâm hộp là nơi nóng chậm nhất; hộp chuyển động giúp tâm lên nhiệt nhanh hơn (chiều hướng vẽ). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Hộp đứng yên thì nhiệt đi vào tâm chủ yếu bằng dẫn nhiệt, chậm. | vì sao: Bài.",
+   "- bước: 2 | chữ: Làm hộp chuyển động tạo đối lưu nhân tạo, sản phẩm xáo trộn. | vì sao: Bài.",
+   "- bước: 3 | chữ: Tâm hộp lên nhiệt nhanh hơn nên thời gian truyền nhiệt ngắn lại. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Lê Mỹ Hồng (2005) chương 4 (Ngày 14) (qua Cảnh 1.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Giáo trình chỉ nói làm hộp chuyển động tạo đối lưu nhân tạo thì rút ngắn thời gian truyền nhiệt; mức xáo trộn và tốc độ lên nhiệt vẽ theo chiều hướng, không có số đo. Ba mức quay là cách vẽ."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay14",
+   "canh": "3.1"
+  },
+  "moi": "bao-on-15-ngay",
+  "nhin": "kéo ô số ngày bảo ôn từ 0 đến 20: hộp hỏng trên kệ dần lộ ra (phồng); đến đủ 15 ngày biển báo chuyển sang cho phép xuất xưởng",
+  "boPhan": [
+   "- bộ phận: Kệ kho thành phẩm | mã: ke | chức năng: Đồ hộp sau thanh trùng và làm nguội được chuyển tới kho thành phẩm để bảo ôn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đồ hộp đang bảo ôn | mã: hop | chức năng: Các thành phần ổn định về phẩm chất và có thể phát hiện được hộp hỏng (hộp phồng vẽ bằng hộp to ra). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Biển xuất xưởng | mã: bien | chức năng: Thời gian ổn định tối thiểu 15 ngày; đồ hộp không được xuất xưởng trước thời gian này. Sau bảo ôn mới dán nhãn và đóng thùng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Hộp sau thanh trùng và làm nguội vào kho để bảo ôn. | vì sao: Bài.",
+   "- bước: 2 | chữ: Trong lúc bảo ôn có thể phát hiện được hộp hỏng. | vì sao: Bài.",
+   "- bước: 3 | chữ: Đủ tối thiểu 15 ngày mới được xuất xưởng, dán nhãn và đóng thùng. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Lê Mỹ Hồng (2005) chương 5 (Ngày 14) (qua Cảnh 3.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Giáo trình chỉ nêu thời gian ổn định tối thiểu 15 ngày, trong thời gian này các thành phần ổn định và có thể phát hiện được hộp hỏng, và đồ hộp không được xuất xưởng trước thời gian này. Số hộp hỏng và ngày hộp phồng là cách vẽ, không có số liệu."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay14",
+   "canh": "3.2"
+  },
+  "moi": "bon-nguyen-nhan-hu-hong",
+  "nhin": "kéo ô chọn nguyên nhân: thanh trùng không đủ chế độ, làm nguội chậm, mối ghép hở hay nhiễm trước khi thanh trùng; hộp cắt ngang cho thấy vi sinh vật sống sót, phát triển hoặc lọt vào theo cách đó",
+  "boPhan": [
+   "- bộ phận: Hộp cắt ngang | mã: hop | chức năng: Hư hỏng do vi sinh vật phổ biến nhất; hộp hỏng có thể phồng hoặc không phồng, khó phát hiện. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Vi sinh vật | mã: vs | chức năng: Phân hủy chất hữu cơ tạo CO₂, H₂S, NH₃ hay tiết độc tố; có loài không sinh khí. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mối ghép | mã: moi | chức năng: Mối ghép bị hở khi áp suất trong hộp tăng lúc thanh trùng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước làm nguội | mã: nuoc | chức năng: Nguồn nhiễm chủ yếu khi mối ghép hở là nước làm nguội. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Thanh trùng không đủ chế độ: vi sinh vật còn sống. | vì sao: Bài.",
+   "- bước: 2 | chữ: Làm nguội chậm: vi sinh vật ưa nhiệt lớn ở 49–71 °C. | vì sao: Bài.",
+   "- bước: 3 | chữ: Mối ghép hở: nước làm nguội đưa vi sinh vật vào; hoặc hộp nhiễm sẵn từ trước thanh trùng. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Lê Mỹ Hồng (2005) chương 5 (Ngày 14) (qua Cảnh 3.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Bốn nguyên nhân và vùng 49–71 °C lấy từ giáo trình; cách vẽ vi sinh vật chui vào hay còn sống chỉ minh họa ý, không có số đo. Chi tiết nhiệt kế và áp kế sai do còn không khí trong thiết bị chỉ vẽ biểu tượng."
  }
 ]
