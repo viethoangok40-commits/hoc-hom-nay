@@ -2164,5 +2164,226 @@
   ],
   "nguon": "- nguồn: Chiodetti và cs. (2024); bách khoa thực phẩm (qua Cảnh 4.1); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Cột nhiệt độ chỉ đúng chiều tăng giảm, không có số; việc đường giữ nước là một giả thuyết."
+ },
+ {
+  "them": {
+   "bai": "D015",
+   "canh": "1.1"
+  },
+  "moi": "thoai-hoa-xep-lai",
+  "nhin": "bấm Chạy: đun thì các chuỗi rời nhau lộn xộn, nguội thì chúng ghép lại thành cặp xoắn có trật tự",
+  "boPhan": [
+   "- bộ phận: Chuỗi tinh bột đã hồ hóa | mã: chuoi | chức năng: Đã tách rời trong lúc nấu rồi ghép trở lại. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chỗ liên kết lại | mã: lienket | chức năng: Các phân tử liên kết lại thành cấu trúc có trật tự. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhiệt độ | mã: nhiet | chức năng: Đun thì hồ hóa; nguội và để lâu thì thoái hóa. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Vừa hồ hóa: các chuỗi tách rời, lộn xộn. | vì sao: Bài.",
+   "- bước: 2 | chữ: Hồ nguội dần. | vì sao: Bài.",
+   "- bước: 3 | chữ: Chuỗi liên kết lại thành cấu trúc có trật tự. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Charoenrein và Udomrati (2013); Wang và cs. (2016) (qua Cảnh 1.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật."
+ },
+ {
+  "them": {
+   "bai": "D015",
+   "canh": "1.2"
+  },
+  "moi": "thoai-hoa-khong-ve-hat",
+  "nhin": "ba trạng thái cạnh nhau: hạt gốc trật tự dày, hồ chín lộn xộn, và hồ để lâu chỉ có vài cụm trật tự nhỏ",
+  "boPhan": [
+   "- bộ phận: Hạt tinh bột gốc | mã: hatgoc | chức năng: Có trật tự và bền hơn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hồ chín | mã: hochin | chức năng: Đã mất trật tự khi hồ hóa; hồ hóa không thuận nghịch. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hồ để lâu | mã: chuoilau | chức năng: Chỉ một phần trật tự tinh thể của amylopectin được khôi phục. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tinh thể mới kiểu B | mã: cumb | chức năng: Kém trật tự và kém bền hơn tinh thể trong hạt gốc. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Hạt gốc có cấu trúc trật tự. | vì sao: Bài.",
+   "- bước: 2 | chữ: Hồ hóa phá trật tự và không thuận nghịch. | vì sao: Bài.",
+   "- bước: 3 | chữ: Để lâu chỉ khôi phục một phần, dạng kiểu B. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Wang và cs.; Li và cs. (2022) (qua Cảnh 1.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Số cụm trật tự chỉ cho ý một phần, không phải tỉ lệ đo được."
+ },
+ {
+  "them": {
+   "bai": "D015",
+   "canh": "1.3"
+  },
+  "moi": "dau-hieu-thoai-hoa",
+  "nhin": "kéo thời gian cất: gel đục dần, co lại, nước tiết ra nổi trên mặt và đầu ép lún ít hơn",
+  "boPhan": [
+   "- bộ phận: Gel tinh bột | mã: gel | chức năng: Độ nhớt, độ đục tăng và gel hình thành. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước tiết ra (tách nước) | mã: nuoc | chức năng: Gel đẩy chất lỏng ra ngoài (syneresis). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đầu ép thử độ cứng | mã: dauep | chức năng: Độ cứng tăng nên ép khó lún hơn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cốc | mã: coc | chức năng: Chứa mẫu. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Hồ đặc và đục hơn, tạo gel. | vì sao: Bài.",
+   "- bước: 2 | chữ: Gel đẩy nước ra ngoài. | vì sao: Bài.",
+   "- bước: 3 | chữ: Độ cứng tăng. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Wang và cs.; Li và cs. (qua Cảnh 1.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Độ co, lượng nước và độ lún chỉ cho chiều thay đổi, không có đơn vị."
+ },
+ {
+  "them": {
+   "bai": "D015",
+   "canh": "2.1"
+  },
+  "moi": "amylose-dung-khung",
+  "nhin": "bấm Chạy: các chuỗi amylose xanh dương chạy nhanh tới nhau, quấn thành xoắn dài và nối thành khung; cây amylopectin xanh lá gần như chưa đổi",
+  "boPhan": [
+   "- bộ phận: Amylose | mã: amylose | chức năng: Linh động cao nên thoái hóa nhanh, tạo xoắn kép dài. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chỗ nối của mạng gel | mã: khung | chức năng: Mạng do amylose tụ lại. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Amylopectin | mã: amylopectin | chức năng: Thoái hóa chậm hơn, ở giai đoạn sau. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước | mã: nuoc | chức năng: Mạng gel chứa nước. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Mới nguội: amylose còn linh động. | vì sao: Bài.",
+   "- bước: 2 | chữ: Amylose tạo xoắn kép dài. | vì sao: Bài.",
+   "- bước: 3 | chữ: Dựng khung mạng gel chứa nước. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Gong và cs.; Li và cs. (qua Cảnh 2.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Khung vuông đều là cách vẽ."
+ },
+ {
+  "cu": "thoai-hoa-hai-toc-do",
+  "moi": "thoai-hoa-amylopectin-cham",
+  "nhin": "bấm Chạy: amylose xanh dương bắt cặp trước thành khung, rất lâu sau các nhánh amylopectin xanh lá mới bắt cặp ngắn, rồi nước bị đẩy ra",
+  "boPhan": [
+   "- bộ phận: Amylose | mã: amylose | chức năng: Nhanh, tạo xoắn kép dài và dựng khung trước. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Amylopectin | mã: amylopectin | chức năng: Chậm hơn nhiều, thường tạo xoắn kép ngắn do cản trở không gian ở điểm nhánh. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước | mã: nuoc | chức năng: Bị đẩy ra khi trật tự tăng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dòng thời gian | mã: thoigian | chức năng: Ngắn hạn trong giai đoạn nguội đầu; dài hạn vài ngày đến vài tuần. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Không vẽ liên kết giữa amylose với amylopectin; bốn mốc chỉ cho thứ tự nhanh chậm."
+ },
+ {
+  "them": {
+   "bai": "D015",
+   "canh": "2.3"
+  },
+  "moi": "ba-buoc-ket-tinh-lai",
+  "nhin": "bấm Chạy: chờ rất lâu mới có một mầm, sau đó các đoạn chuỗi bám thêm nhanh, cuối cùng khối xếp lại thẳng hàng",
+  "boPhan": [
+   "- bộ phận: Mầm tinh thể | mã: mam | chức năng: Các phân tử bắt đầu tương tác hoặc quấn vào nhau; bước chậm, giới hạn tốc độ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Phần lớn thêm | mã: lon | chức năng: Tinh thể lớn lên từ mầm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Liên kết hydro | mã: hydro | chức năng: Lan rộng ra từ các mầm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Ba đoạn thời gian | mã: thoigian | chức năng: Tạo mầm là bước giới hạn tốc độ chung. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Tạo mầm: bước chậm nhất. | vì sao: Bài.",
+   "- bước: 2 | chữ: Lớn lên: liên kết hydro lan từ mầm. | vì sao: Bài.",
+   "- bước: 3 | chữ: Hoàn thiện: sắp xếp lại cho hoàn chỉnh. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Li và cs. (qua Cảnh 2.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Độ dài ba đoạn trên thanh thời gian chỉ cho ý tạo mầm chậm nhất."
+ },
+ {
+  "them": {
+   "bai": "D015",
+   "canh": "3.1"
+  },
+  "moi": "mam-4-va-25-do",
+  "nhin": "bấm Chạy: ngăn 4 °C mọc nhiều mầm nhưng lớn chậm, ngăn 25 °C ít mầm nhưng tinh thể lớn dễ hơn",
+  "boPhan": [
+   "- bộ phận: Mầm ở 4 °C | mã: lanh | chức năng: Tạo mầm tăng nhưng tinh thể lớn chậm hơn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tinh thể ở 25 °C | mã: am | chức năng: Tạo mầm bị cản trong khi tinh thể lớn dễ hơn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Gel đang cất | mã: khoang | chức năng: Gel thoái hóa nhanh hơn khi cất ở 4–6 °C. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: 4 °C thuận cho tạo mầm. | vì sao: Bài.",
+   "- bước: 2 | chữ: 25 °C thuận cho tinh thể lớn lên. | vì sao: Bài.",
+   "- bước: 3 | chữ: Gel cất 4–6 °C thoái hóa nhanh hơn. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Charoenrein và Udomrati; Gong và cs. (dẫn Chang và cs. 2021) (qua Cảnh 3.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Số mầm và cỡ tinh thể chỉ cho chiều hơn kém; việc nối với tốc độ chung là suy luận của album."
+ },
+ {
+  "them": {
+   "bai": "D015",
+   "canh": "3.2"
+  },
+  "moi": "duoi-tg-chuoi-bi-giu",
+  "nhin": "kéo nhiệt độ cất qua năm mức: càng lạnh chuỗi càng đứng im, cụm thoái hóa và đỉnh thu nhiệt nhỏ dần rồi mất ở −8 °C",
+  "boPhan": [
+   "- bộ phận: Chuỗi trong gel gạo sáp | mã: chuoi | chức năng: Phải còn di chuyển được mới ghép vùng liên kết. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhiệt độ cất | mã: nhiet | chức năng: Gel được cất 5 ngày ở 4, 0, −3, −5 và −8 °C. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mốc Tg′ | mã: tg | chức năng: Dưới Tg′ gel ở trạng thái thủy tinh, độ linh động phân tử giảm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đỉnh thu nhiệt phần thoái hóa | mã: dinh | chức năng: Lớn ở 4 và 0 °C, không còn ở −8 °C. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: 4 và 0 °C: thoái hóa rõ, đỉnh lớn. | vì sao: Bài.",
+   "- bước: 2 | chữ: Xuống −3 và −5 °C: đỉnh nhỏ dần. | vì sao: Bài.",
+   "- bước: 3 | chữ: Dưới Tg′ chuỗi bị cản; −8 °C không còn đỉnh. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Charoenrein và Udomrati (2013) (qua Cảnh 3.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Chiều cao đỉnh chỉ theo mức lớn, nhỏ, rất nhỏ, không còn mà bài mô tả."
+ },
+ {
+  "them": {
+   "bai": "D015",
+   "canh": "4.1"
+  },
+  "moi": "tinh-the-moi-chay-thap",
+  "nhin": "kéo nhiệt độ nung từ 35 đến 80: cụm tinh thể thoái hóa rã ra trước, cụm tinh thể hạt gốc rã sau",
+  "boPhan": [
+   "- bộ phận: Tinh thể trong hạt gốc | mã: goc | chức năng: Chảy ở 61,2 đến 71,3 °C (gạo 50% nước). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tinh thể do thoái hóa | mã: moi | chức năng: Chảy thấp hơn, từ 42,9 đến 65,9 °C; hâm nóng làm chảy lại được. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhiệt độ nung lại | mã: nhiet | chức năng: Nung lại trong DSC cho một đỉnh thu nhiệt mới. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Nung lại gel đã cất. | vì sao: Bài.",
+   "- bước: 2 | chữ: Tinh thể thoái hóa chảy trước. | vì sao: Bài.",
+   "- bước: 3 | chữ: Tinh thể hạt gốc chảy ở nhiệt độ cao hơn. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Wang và cs. (2016); Charoenrein và Udomrati (qua Cảnh 4.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Mức rã giữa To và Tc vẽ tăng đều là cách vẽ; số To, Tc là của gạo 50% nước."
+ },
+ {
+  "them": {
+   "bai": "D015",
+   "canh": "4.3"
+  },
+  "moi": "banh-mi-lao-hoa",
+  "nhin": "bấm Chạy: nước rời mạng gluten đi vào tinh bột, tinh thể hiện ra và ruột bánh cứng; nướng lại thì tinh thể tan",
+  "boPhan": [
+   "- bộ phận: Ruột bánh | mã: ruotbanh | chức năng: Cứng lên khi cất; nhiều cơ chế cùng hoạt động. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mạng gluten | mã: gluten | chức năng: Mất nước sang tinh bột và bị thay đổi. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tinh bột | mã: tinhbot | chức năng: Nhận nước khi amylopectin thoái hóa. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nước | mã: nuoc | chức năng: Phân bố lại từ gluten sang tinh bột. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tinh thể amylopectin thoái hóa | mã: tinhthe | chức năng: Lần nướng cuối chỉ đảo ngược được phần này. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Bánh tươi: ruột mềm. | vì sao: Bài.",
+   "- bước: 2 | chữ: Amylopectin thoái hóa, nước đi vào tinh thể. | vì sao: Bài.",
+   "- bước: 3 | chữ: Nước chuyển từ gluten sang tinh bột, ruột cứng. | vì sao: Bài.",
+   "- bước: 4 | chữ: Nướng lại đảo ngược phần thoái hóa amylopectin. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Gray và BeMiller (2003); Nivelle và cs. (2017) (qua Cảnh 4.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số chuỗi, số hạt và thời gian không theo thật. Đây là giả thuyết được xem là hợp lý nhất, chưa phải kết luận chắc."
+ },
+ {
+  "them": {
+   "bai": "D015",
+   "canh": "4.4"
+  },
+  "moi": "gel-lanh-khang-enzyme",
+  "nhin": "bấm Chạy: enzyme ăn dần hai khối gel; sau 120 phút khối đã cất lạnh còn lại nhiều hơn",
+  "boPhan": [
+   "- bộ phận: Gel mới hồ hóa | mã: gelmoi | chức năng: Changjiang II còn 7,3% sau 120 phút. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Gel cất lạnh | mã: gellanh | chức năng: Changjiang II còn 15,7% sau 120 phút. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Enzyme tiêu hóa | mã: enzyme | chức năng: Cắt tinh bột trong ống nghiệm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thời gian tiêu hóa | mã: thoigian | chức năng: Nhanh đến 20 phút, chậm 20–120 phút, kháng là phần còn lại. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Cho enzyme tiêu hóa hai gel. | vì sao: Bài.",
+   "- bước: 2 | chữ: Phần cắt được giảm dần tới 120 phút. | vì sao: Bài.",
+   "- bước: 3 | chữ: Gel cất lạnh còn lại nhiều hơn. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Lin và cs. (2017) (qua Cảnh 4.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa theo số của giống Changjiang II (7,3 và 15,7%), vẽ bằng số khối trên 100; thử trong ống nghiệm, chưa cho biết tác dụng trên người. Thứ tự khối bị cắt là cách vẽ."
  }
 ]
