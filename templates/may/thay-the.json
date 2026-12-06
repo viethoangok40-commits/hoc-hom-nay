@@ -3172,5 +3172,90 @@
   ],
   "nguon": "- nguồn: Lê Mỹ Hồng (2005) chương 5 (Ngày 14) (qua Cảnh 3.2); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Bốn nguyên nhân và vùng 49–71 °C lấy từ giáo trình; cách vẽ vi sinh vật chui vào hay còn sống chỉ minh họa ý, không có số đo. Chi tiết nhiệt kế và áp kế sai do còn không khí trong thiết bị chỉ vẽ biểu tượng."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay15",
+   "canh": "3.1"
+  },
+  "moi": "chien-be-mat-be-sau",
+  "nhin": "kéo ô chọn chiên bề mặt hay bề sâu: lớp dầu chỉ phủ đáy chảo hoặc ngập hoàn toàn miếng thực phẩm; số hạt dầu thấm vào thực phẩm và hệ số truyền nhiệt hiện bên cạnh",
+  "boPhan": [
+   "- bộ phận: Chảo chiên | mã: chao | chức năng: Chiên bề mặt: bề mặt phẳng nằm ngang gia nhiệt từ bên dưới; chiên bề sâu: toàn bộ sản phẩm ngâm trong shortening nóng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lớp dầu | mã: dau | chức năng: Chiên bề mặt phủ lớp dầu mỏng thấp hơn chiều cao mẫu nên phải lật đảo; chiên bề sâu ngập hoàn toàn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thực phẩm | mã: thucpham | chức năng: Tiêu hao dầu và hàm lượng dầu trong sản phẩm của chiên bề sâu luôn cao hơn chiên bề mặt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dòng nhiệt từ đáy | mã: nhiet | chức năng: Hệ số truyền nhiệt bề mặt khoảng 200–450 W/m²·K, bề sâu có thể lên 800–1.000 W/m²·K. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Chiên bề mặt: lớp dầu mỏng, thực phẩm không ngập, ít dầu, 200–450 W/m²·K. | vì sao: Bài.",
+   "- bước: 2 | chữ: Chiên bề sâu: ngập hoàn toàn, truyền nhiệt cao hơn (800–1.000 W/m²·K). | vì sao: Bài.",
+   "- bước: 3 | chữ: Chiên bề sâu thấm nhiều dầu hơn nhưng dùng phổ biến trong công nghiệp. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: giáo trình, tr.258–259 (Ngày 15) (qua Cảnh 3.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Hai khoảng hệ số truyền nhiệt (200–450 và 800–1.000 W/m²·K) lấy từ giáo trình; mức dầu và số hạt dầu thấm vào thực phẩm chỉ biểu thị chiều hướng ít hơn hay nhiều hơn, không phải số đo."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay15",
+   "canh": "3.3"
+  },
+  "moi": "chien-phun-va-chan-khong",
+  "nhin": "kéo ô chọn kiểu chiên: chiên phun có vòi xối dầu nóng lên băng chuyền lưới, dầu chảy xuống khay thu hồi rồi bơm lại; chiên chân không có buồng kín nối bơm chân không, ít oxy hơn",
+  "boPhan": [
+   "- bộ phận: Thiết bị chiên phun | mã: phun | chức năng: Băng chuyền lưới tuần hoàn mang nguyên liệu, dưới nắp có nhiều vòi phun; dầu chảy qua lưới được thu hồi bên dưới, lọc, hiệu chỉnh nhiệt độ rồi bơm lại vòi phun. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dầu phun xối | mã: dauphun | chức năng: Shortening gia nhiệt ở thiết bị trao đổi nhiệt rồi phun xối lên nguyên liệu; dùng phổ biến cho snack rau trái. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Buồng chiên chân không | mã: chankhong | chức năng: Cấu tạo giống chiên bề sâu gián đoạn nhưng phần trên buồng chiên nối với hệ thống tạo chân không; thường dùng chiên rau trái. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Oxy còn lại | mã: oxy | chức năng: Trong chân không oxy ít tiếp xúc với chất béo nên hạn chế hư hỏng do oxy hóa. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Chiên phun: vòi xối dầu nóng lên băng chuyền lưới, dầu được thu hồi, lọc và bơm lại. | vì sao: Bài.",
+   "- bước: 2 | chữ: Chiên chân không: buồng chiên nối bơm chân không. | vì sao: Bài.",
+   "- bước: 3 | chữ: Chân không ít oxy và nhiệt độ chiên giảm nên hợp với rau trái. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: giáo trình, tr.261 (Ngày 15); liên hệ chân không hạ nhiệt độ sôi là liên hệ của album (qua Cảnh 3.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Giáo trình chỉ nói chiên chân không hạn chế oxy hóa và nhiệt độ chiên giảm; số hạt oxy ít hơn là cách vẽ. Chiên chân không thường gián đoạn, chiên phun liên tục."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay15",
+   "canh": "4.2"
+  },
+  "moi": "ba-co-che-nhan-nhiet-nuong",
+  "nhin": "kéo ô thời gian nướng: bề mặt miếng bánh nhận nhiệt từ thành lò (bức xạ), luồng khí nóng (đối lưu) và khay (dẫn nhiệt), nhiệt kế bề mặt lên nhanh còn nhiệt kế tâm lên chậm và không vượt vạch 100 °C",
+  "boPhan": [
+   "- bộ phận: Thành lò nóng (bức xạ) | mã: thanh | chức năng: Bức xạ nhiệt từ thành thiết bị; nguyên liệu hấp thu rồi chuyển thành nhiệt. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Không khí nóng (đối lưu) | mã: doiluu | chức năng: Đối lưu do dòng không khí nóng chuyển động, thường dùng quạt thổi. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Khay (dẫn nhiệt) | mã: khay | chức năng: Dẫn nhiệt do bề mặt nguyên liệu tiếp xúc với bề mặt khay. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Miếng bánh | mã: banh | chức năng: Vào bên trong nhiệt đi chủ yếu bằng dẫn nhiệt, độ dẫn nhiệt của thực phẩm rất thấp nên nhiệt vào tâm chậm; tâm không thể vượt 100 °C. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hai nhiệt kế | mã: nhiet | chức năng: Bề mặt đạt xấp xỉ nhiệt độ không khí nóng trong lò (110–240 °C); tâm không vượt 100 °C ở áp suất khí quyển. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Bề mặt nhận nhiệt từ thành lò (bức xạ), không khí nóng (đối lưu) và khay (dẫn nhiệt). | vì sao: Bài.",
+   "- bước: 2 | chữ: Vào trong chủ yếu dẫn nhiệt và rất chậm. | vì sao: Bài.",
+   "- bước: 3 | chữ: Bề mặt lên 110–240 °C còn tâm không vượt 100 °C. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: giáo trình, tr.262–263 (Ngày 15) (qua Cảnh 4.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Chỉ bề mặt 110–240 °C và tâm không vượt 100 °C lấy từ giáo trình; tốc độ tăng theo thời gian là cách vẽ, đơn vị thời gian tương đối."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay15",
+   "canh": "5.3"
+  },
+  "moi": "nuong-biscuit-vi-song",
+  "nhin": "kéo ô giai đoạn: nướng truyền thống tới độ ẩm 10%, rồi vi sóng 15–20 giây xuống khoảng 2%; thanh độ ẩm tụt xuống và màu bánh giữ nguyên",
+  "boPhan": [
+   "- bộ phận: Lò nướng truyền thống | mã: lo | chức năng: Giai đoạn đầu nướng truyền thống tới độ ẩm 10%. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Buồng vi sóng | mã: visong | chức năng: Giai đoạn sau nướng vi sóng rất nhanh, chỉ khoảng 15–20 giây, để giảm độ ẩm mà không làm thay đổi màu sản phẩm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bánh biscuit | mã: banh | chức năng: Độ ẩm biscuit sau nướng phải xấp xỉ 2%; vừa tiết kiệm năng lượng vừa cải thiện chất lượng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thanh độ ẩm | mã: am | chức năng: Độ ẩm tụt từ 10% xuống khoảng 2%. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Nướng truyền thống tới độ ẩm 10%. | vì sao: Bài.",
+   "- bước: 2 | chữ: Chuyển sang vi sóng 15–20 giây. | vì sao: Bài.",
+   "- bước: 3 | chữ: Độ ẩm xuống khoảng 2% mà màu không đổi, tiết kiệm năng lượng. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: Brennan và cs. (1990) trích trong giáo trình tr.267–268 (Ngày 15); phép tính 82 g nước là của album (qua Cảnh 5.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Độ ẩm 10%, 2% và 15–20 giây lấy từ slide giáo trình; thanh độ ẩm vẽ theo hai mốc đó. Số 82 g nước mỗi kg bánh là phép tính của album (độ ẩm cơ sở ướt, chất khô không đổi)."
  }
 ]
