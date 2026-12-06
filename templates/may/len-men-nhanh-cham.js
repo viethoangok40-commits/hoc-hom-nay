@@ -1,0 +1,54 @@
+/* Mô hình: KHÔNG TAN KHÔNG CÓ NGHĨA LÀ KHÔNG LÊN MEN – bài D016, Cảnh 2.3. */
+(window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['len-men-nhanh-cham'] = function (T, ctx) {
+  'use strict';
+  var M = ctx.mat, U = ctx.u;
+  function can(x, o) { return M.son(x, Object.assign({ metalness: 0.05, roughness: 0.4 }, o || {})); }
+  function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
+  var mL = can(0x42A5F5, { emissive: 0x1565C0, emissiveIntensity: 0.25 }), mP = can(0x66BB6A, { emissive: 0x2E7D32, emissiveIntensity: 0.25 }), mNh = can(0xFFA726, { emissive: 0xE65100, emissiveIntensity: 0.35 }), mLK = can(0xB0BEC5), mSang = can(0xFFEB3B, { emissive: 0xFBC02D, emissiveIntensity: 0.65 });
+  var i, k;
+  function sm(x) { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); }
+  function nhan(t, w, mau) { var cv = document.createElement('canvas'); cv.width = 768; cv.height = 128; var c = cv.getContext('2d'), tex = new T.CanvasTexture(cv), cu = null; var s = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, depthTest: false })); s.scale.set(w, w / 6, 1); s.userData.viet = function (v, m2) { if (v + m2 === cu) return; cu = v + m2; c.clearRect(0, 0, 768, 128); c.fillStyle = m2 || mau || '#ECEFF1'; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(v, 384, 66); tex.needsUpdate = true; }; s.userData.viet(t); return s; }
+  /* một gốc glucose vẽ thành đĩa sáu cạnh */
+  function goc(g, p, mat, r) { var t = new T.Mesh(new T.CylinderGeometry(r || 0.27, r || 0.27, 0.16, 6), mat); t.rotation.x = Math.PI / 2; t.position.set(p[0], p[1], p[2]); g.add(t); return t; }
+  function lk(g, a, b, mat, r) { var t = U.tube(a, b, r || 0.07, mat || mLK); g.add(t); return t; }
+  function chuoi(g, ds, mat, r) { var ra = []; for (var q = 0; q < ds.length; q++) { ra.push(goc(g, ds[q], mat, r)); if (q) lk(g, ds[q - 1], ds[q]); } return ra; }
+  /* điểm trên xoắn: 6 gốc mỗi vòng, trục ngang x */
+  function xoan(q, x0, y, R, buoc) { var a = q * Math.PI / 3; return [x0 + q * buoc / 6, y + Math.sin(a) * R, Math.cos(a) * R]; }
+  var mW = can(0x4FC3F7, { emissive: 0x0277BD, emissiveIntensity: 0.5 }), mDo = can(0xE53935, { emissive: 0xB71C1C, emissiveIntensity: 0.5 }), mTim = can(0xAB47BC, { emissive: 0x6A1B9A, emissiveIntensity: 0.35 }), mNau = can(0xC68E52), mKem = can(0xFFE0B2), mXam = can(0x607D8B);
+  var UP = new T.Vector3(0, 1, 0), _v = new T.Vector3();
+  function rnd(n) { var x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
+  /* chuỗi hạt động: set(fn(q) -> [x,y,z]) đặt lại hạt và các đoạn nối */
+  function day(g, n, mat, r) { var d = [], l = [], q; for (q = 0; q < n; q++) { var s = U.sphere(r || 0.13, mat, [0, 0, 0]); g.add(s); d.push(s); } for (q = 1; q < n; q++) { var t = new T.Mesh(new T.CylinderGeometry((r || 0.13) * 0.45, (r || 0.13) * 0.45, 1, 8), mat); g.add(t); l.push(t); } return { d: d, set: function (fn) { var q; for (q = 0; q < n; q++) { var p = fn(q); d[q].position.set(p[0], p[1], p[2]); } for (q = 0; q < l.length; q++) { var a = d[q].position, b = d[q + 1].position; _v.subVectors(b, a); var L = _v.length() || 0.001; l[q].position.copy(a).addScaledVector(_v, 0.5); l[q].scale.set(1, L, 1); l[q].quaternion.setFromUnitVectors(UP, _v.normalize()); } } }; }
+  function tron(a, b, f) { return [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2] + (b[2] - a[2]) * f]; }
+  function nhietKe(g, x, y) { var o = new T.Mesh(new T.CylinderGeometry(0.22, 0.22, 3.4, 20, 1, true), mo(0xFFFFFF, 0.22)); o.position.set(x, y + 1.9, 0); g.add(o); var c = new T.Mesh(new T.CylinderGeometry(0.14, 0.14, 1, 14), mDo); c.geometry.translate(0, 0.5, 0); c.position.set(x, y + 0.3, 0); g.add(c); g.add(U.sphere(0.32, mDo, [x, y + 0.2, 0])); return function (f) { c.scale.y = 0.2 + 3.0 * f; }; }
+  function chu(g, t, w, mau, p) { var s = nhan(t, w, mau); s.position.set(p[0], p[1], p[2]); g.add(s); return s; }
+  function nhom() { return new T.Group(); }
+  var gB = nhom(), gV = nhom(), gG = nhom(), tt = nhom();
+  var X = [[-5.1, 'inulin', 0x66BB6A, 1], [-1.7, 'bột tinh chế (phần không tan)', 0xFFB74D, 0.8], [1.7, 'cám lúa mì', 0xA1887F, 0.22], [5.1, 'psyllium', 0x4FC3F7, 0.02]], K = [], V = [], G = [];
+  X.forEach(function (x, n) { var b = new T.Mesh(new T.BoxGeometry(2.2, 2.2, 1.4), can(x[2], { transparent: true, opacity: 0.95 })); b.geometry.translate(0, 1.1, 0); b.position.set(x[0], 0.45, 0); gB.add(b); K.push(b); chu(tt, x[1], 3.4, '#ECEFF1', [x[0], 3.4, 0.2]); for (var q = 0; q < 5; q++) { var v = new T.Mesh(new T.CapsuleGeometry(0.1, 0.22, 4, 8), mTim); gV.add(v); V.push({ m: v, n: n, q: q }); } for (q = 0; q < 6; q++) { var g = U.sphere(0.1, mSang, [0, 0, 0]); gG.add(g); G.push({ m: g, n: n, q: q }); } });
+  chu(tt, 'nhanh', 2.0, '#A5D6A7', [-5.1, 4.1, 0]); chu(tt, 'nhanh', 2.0, '#A5D6A7', [-1.7, 4.1, 0]); chu(tt, 'chậm', 2.0, '#FFCC80', [1.7, 4.1, 0]); chu(tt, 'gần như không', 3.2, '#EF9A9A', [5.1, 4.1, 0]);
+  tt.add(U.box(14, 0.08, 4.6, can(0x1E262E), [0, 0.3, 0]));
+  function capNhat(tg) {
+    var u = (tg % 12) / 12, h = 1 - sm((u - 0.94) / 0.06);
+    X.forEach(function (x, n) { var con = Math.max(0.04, 1 - x[3] * 1.05 * u / 0.9) * h + (1 - h); if (x[3] < 0.1) con = 1 - x[3] * u; K[n].scale.y = con; });
+    V.forEach(function (o) { var x = X[o.n], a = tg * (1.4 + o.q * 0.3) + o.q * 1.9; o.m.position.set(x[0] + Math.cos(a) * 1.35, 0.5 + K[o.n].scale.y * 1.1 * (0.2 + 0.2 * o.q), Math.sin(a) * 0.9); o.m.rotation.z = a; });
+    G.forEach(function (o) { var x = X[o.n], f = (tg * 0.4 * (0.1 + x[3]) + o.q / 6) % 1; o.m.visible = x[3] > 0.1; o.m.position.set(x[0] + Math.sin(o.q * 2.4) * 0.8, 2.6 + f * 2.2, Math.cos(o.q * 1.7) * 0.5); });
+  }
+  capNhat(0);
+  return {
+    ten: 'Lên men nhanh và chậm', camera: { pos: [0.6, 5.0, 15.0], target: [0, 2.2, 0] }, khoangCachMax: 26,
+    boPhan: [
+      { so: 1, id: 'inulin', ten: 'Inulin', obj: gB, neo: [-5.1, 3.0, 0.8], tach: [-1.6, 0.4, 0], chucNang: 'Chuỗi fructose từ rễ rau diếp xoăn, lên men dễ dàng; phần không tan của bột ngũ cốc tinh chế cũng lên men nhanh, cám lúa mì chậm, psyllium hầu như không.' },
+      { so: 2, id: 'vk', ten: 'Vi khuẩn lên men', obj: gV, neo: [-1.7, 2.3, 1.0], tach: [0, 0, 2.4], chucNang: 'Enzyme của vi khuẩn phải chạm tới liên kết mới cắt được.' },
+      { so: 3, id: 'khi', ten: 'Khí sinh ra', obj: gG, neo: [1.7, 4.6, 0.6], tach: [0, 1.6, 0], chucNang: 'Sản phẩm của lên men đại tràng.' },
+    ],
+    trangTri: [tt], capNhat: capNhat, omega: 0,
+    hat: { sinh: function (S, i) { S.song[i] = 0; S.s[i] = 0; }, buoc: function (S, i) { S.song[i] = 0; S.s[i] = 0; } },
+    chuThichMau: [['#AB47BC', 'Vi khuẩn'], ['#FFEB3B', 'Khí']],
+    buoc: [
+      { ten: 'Vi khuẩn gặp bốn nguồn chất xơ', pha: [], bp: 'vk' },
+      { ten: 'Inulin và phần không tan của bột tinh chế lên men nhanh', pha: [], bp: 'inulin' },
+      { ten: 'Cám lúa mì lên men chậm, psyllium hầu như không', pha: [], bp: 'khi' },
+    ],
+  };
+};
