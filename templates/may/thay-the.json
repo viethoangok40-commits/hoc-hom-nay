@@ -2862,5 +2862,172 @@
   ],
   "nguon": "- nguồn: slide Mối nguy vật lý (Ngày 11) (qua Cảnh 4.2); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Slide không chấm điểm các dị vật; nhận xét \"thủy tinh nguy hiểm nhất vì khó phát hiện\" là ghi chú của lớp. Gán dị vật cho nguồn là cách vẽ của album; biện pháp lấy nguyên từ slide."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay12",
+   "canh": "1.2"
+  },
+  "moi": "bon-loai-bao-bi",
+  "nhin": "kéo ô chọn loại bao bì (kim loại, thủy tinh, chất trùng hợp, giấy nhiều lớp): loại được chọn phóng to, dòng nhiệt chạy qua nhanh hay chậm và các dòng ưu nhược điểm hiện ra",
+  "boPhan": [
+   "- bộ phận: Bao bì kim loại | mã: kimloai | chức năng: Nhẹ, truyền nhiệt tốt, bền cơ học nhưng bị ăn mòn, han gỉ. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bao bì thủy tinh | mã: thuytinh | chức năng: Bền vững hóa học, cảm quan tốt nhưng dễ vỡ, truyền nhiệt kém, nặng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bao bì chất trùng hợp | mã: chattrunghop | chức năng: Nhẹ, giá rẻ nhưng kém bền nhiệt, truyền nhiệt kém. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bao bì giấy nhiều lớp | mã: giay | chức năng: Nhẹ, bền nhưng cần thiết bị vào hộp riêng và dễ móp méo. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dòng nhiệt | mã: nhiet | chức năng: Chạy nhanh qua kim loại, chậm qua thủy tinh và chất trùng hợp theo ý truyền nhiệt tốt hay kém. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Bốn loại bao bì: kim loại, thủy tinh, chất trùng hợp, giấy nhiều lớp. | vì sao: Bài.",
+   "- bước: 2 | chữ: Kim loại truyền nhiệt tốt nhưng bị ăn mòn, han gỉ. | vì sao: Bài.",
+   "- bước: 3 | chữ: Thủy tinh bền hóa học nhưng dễ vỡ, nặng và truyền nhiệt kém; không loại nào đạt hết yêu cầu. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: bảng slide về bao bì đồ hộp (Ngày 12); CNTP-Ngay05 về nhiệt trở thủy tinh (qua Cảnh 1.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Tốc độ dòng nhiệt chỉ vẽ ý \"truyền nhiệt tốt\" hay \"truyền nhiệt kém\" của slide, không có số đo. Slide không nêu truyền nhiệt của giấy nhiều lớp nên không vẽ dòng nhiệt cho loại này. Bảng slide ghép từ chữ OCR (Cần kiểm tra)."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay12",
+   "canh": "2.1"
+  },
+  "moi": "bai-khi-ap-suat",
+  "nhin": "kéo ô lượng khí còn lại trong hộp: hộp nóng lên, các hạt khí nở và quay nhanh, cột áp suất lên cao và nắp phồng; càng ít khí thì áp suất nhỏ, nắp ít phồng",
+  "boPhan": [
+   "- bộ phận: Hộp đồ hộp | mã: hop | chức năng: Hộp chứa thực phẩm; bài khí là loại bớt không khí có oxy còn trong hộp trước khi ghép kín. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Không khí còn trong hộp | mã: khi | chức năng: Khí chứa oxy; bớt khí thì áp suất trong hộp khi thanh trùng nhỏ hơn và hạn chế oxy hóa. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nắp hộp | mã: nap | chức năng: Để hộp tránh biến dạng, bật nắp và nứt các mối hàn khi áp suất trong hộp tăng. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cột áp suất trong hộp | mã: apsuat | chức năng: Càng nhiều khí thì cột áp suất càng cao khi hộp nóng (chiều hướng vẽ, không có số đo). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Còn nhiều khí trong hộp. | vì sao: Bài.",
+   "- bước: 2 | chữ: Hộp nóng lên khi thanh trùng thì khí nở ra, áp suất tăng, nắp phồng. | vì sao: Bài.",
+   "- bước: 3 | chữ: Bài khí trước khi ghép kín thì áp suất nhỏ, hộp ít bị biến dạng. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: slide Bài khí (Ngày 12); liên hệ áp suất đối kháng theo bài CNTP-Ngay05 (cần đối chiếu) (qua Cảnh 2.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Chỉ vẽ chiều hướng: nhiều khí thì áp suất cao và nắp phồng nhiều. Không có số đo áp suất. Slide nêu năm mục đích bài khí; mô hình chỉ vẽ mục đích thứ nhất (giảm áp suất để hộp không biến dạng, bật nắp, nứt mối hàn). Liên hệ với áp suất đối kháng là kiến thức thêm (Cần kiểm tra)."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay12",
+   "canh": "3.1"
+  },
+  "moi": "mieng-lo-bon-kieu",
+  "nhin": "kéo ô chọn kiểu miệng lọ: ren gián đoạn (Twist-off), ren liên tục (nắp vặn), ren gián đoạn (PT) hoặc không ren (nắp cặp); nắp tương ứng hạ xuống miệng lọ",
+  "boPhan": [
+   "- bộ phận: Lọ thủy tinh | mã: lo | chức năng: Bao bì thủy tinh; miệng chai lọ có bốn kiểu theo slide. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Ren hoặc gờ ở miệng lọ | mã: ren | chức năng: Ren gián đoạn cho nắp Twist-off và nắp PT, ren liên tục cho nắp vặn, miệng lọ không ren cho nắp cặp. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nắp | mã: nap | chức năng: Nắp ghép kín miệng lọ để thực phẩm cách li hoàn toàn với không khí và vi sinh vật bên ngoài. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Ghép kín là cách li hoàn toàn thực phẩm với không khí và vi sinh vật bên ngoài. | vì sao: Bài.",
+   "- bước: 2 | chữ: Miệng lọ có bốn kiểu: ren gián đoạn Twist-off, ren liên tục nắp vặn, ren gián đoạn PT, không ren nắp cặp. | vì sao: Bài.",
+   "- bước: 3 | chữ: Mỗi kiểu miệng đi với một kiểu nắp. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: slide Ghép kín (Ngày 12) (qua Cảnh 3.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Slide chỉ ghi tên bốn kiểu miệng và kiểu nắp, không có hình vẽ chi tiết; số vấu ren, vòng gờ ở nắp PT và vòng cặp ở nắp cặp là cách vẽ của album (Cần kiểm tra)."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay12",
+   "canh": "3.3"
+  },
+  "moi": "loi-moi-ghep-3d",
+  "nhin": "kéo ô chọn lỗi: xước (con lăn rỗ cào lên mối ghép), le mí (ép quá mạnh làm mép nhô ra) hay không móc (vành nắp quá ngắn nên không móc vào vành thân); chữ hiện nguyên nhân và cách sửa",
+  "boPhan": [
+   "- bộ phận: Thân hộp và vành thân | mã: than | chức năng: Vành thân hộp nằm dưới mép nắp; vành thân hộp quá rộng làm mối ghép không móc. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nắp và vành nắp | mã: nap | chức năng: Vành nắp cuộn móc vào vành thân; vành nắp quá ngắn làm mối ghép không móc, sửa bằng giảm chiều sâu của vành nắp. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Con lăn | mã: conlan | chức năng: Rãnh con lăn bị rỗ gây xước; sức ép quá lớn gây le mí. Ép càng mạnh không có nghĩa là càng kín. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Chỗ lỗi (màu đỏ) | mã: loi | chức năng: Xước, le mí hoặc không móc; mỗi lỗi có một cách sửa ở máy. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Mối ghép do vành nắp cuộn móc vào vành thân hộp. | vì sao: Bài.",
+   "- bước: 2 | chữ: Xước do rãnh con lăn rỗ, le mí do ép quá lớn, không móc do vành quá ngắn hoặc quá rộng. | vì sao: Bài.",
+   "- bước: 3 | chữ: Mỗi lỗi sửa ở máy: mài hoặc thay con lăn, giảm mức ép, giảm vành nắp hoặc vành thân. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: slide Ghép mí (Ngày 12), bảng ba lỗi (qua Cảnh 3.3); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Hình cắt mối ghép vẽ đơn giản, không đúng kích thước: slide có hình cơ cấu mối ghép nhưng các con số trên hình mờ nên bài không dùng. Bảng lỗi trên slide chỉ có ba dòng, có thể chưa phải trang đầu (Cần kiểm tra). Nguyên nhân và cách sửa chép theo slide."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay12",
+   "canh": "3.4"
+  },
+  "moi": "kiem-tra-do-kin-3d",
+  "nhin": "kéo ô chọn kết quả: hộp kín (không có bọt), hộp hở (bọt phun đều ở cùng một chỗ) hay chỉ có bọt lẻ tẻ (không phải dấu hiệu hở)",
+  "boPhan": [
+   "- bộ phận: Bình chân không và nước | mã: binh | chức năng: Cho 1–3 hộp vào bình thủy tinh của máy, rót nước vừa sôi 15 phút đã làm nguội đến 40–45 °C cho ngập hộp, đậy kín. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hộp cần kiểm tra | mã: hop | chức năng: Chùi kỹ hộp bằng khăn tẩm xăng, nhất là mối ghép. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bọt khí | mã: bot | chức năng: Bọt phun ra hàng loạt hoặc đều đặn ở cùng một chỗ là hở; bọt lẻ tẻ không phải dấu hiệu hở. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bơm chân không | mã: bom | chức năng: Hút tới độ chân không 500 torr (phương pháp trọng tài, dùng cho bao bì sắt và thủy tinh). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Chùi hộp, đặt vào bình và rót nước 40–45 °C cho ngập hộp. | vì sao: Bài.",
+   "- bước: 2 | chữ: Hút chân không tới 500 torr. | vì sao: Bài.",
+   "- bước: 3 | chữ: Bọt phun đều ở cùng một chỗ là hở; bọt lẻ tẻ không phải dấu hiệu hở. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: slide Kiểm tra độ kín (Ngày 12) (qua Cảnh 3.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Chỉ vẽ phương pháp hút chân không; phương pháp ngâm nước nóng không dưới 85 °C có ở phần Cảnh 3.4 nhưng chưa vẽ. Vị trí lỗ hở và số bọt là cách vẽ."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay12",
+   "canh": "4.4"
+  },
+  "moi": "doc-to-va-bao-tu",
+  "nhin": "kéo ô nhiệt độ từ 20 đến 130 °C: từ 80 °C các hạt độc tố đỏ biến mất nhưng bào tử tím vẫn sống; chỉ từ 115 °C trở lên bào tử mới bị diệt",
+  "boPhan": [
+   "- bộ phận: Nồi đun | mã: noi | chức năng: Nơi đun nóng đồ hộp để xem độc tố và bào tử phản ứng thế nào. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Độc tố (hạt đỏ) | mã: doctodo | chức năng: Độc tố bị phá hủy hoàn toàn khi đun 80 °C trong 30 phút. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bào tử (hạt tím) | mã: baotu | chức năng: Khả năng đề kháng của vi khuẩn là 115 °C trong 10 phút hay 120 °C trong 4 phút; đun 80 °C không có nghĩa là diệt được bào tử. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhiệt kế | mã: nhiet | chức năng: Hai vạch 80 °C và 115 °C đánh dấu hai con số khác nhau của slide. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Dưới 80 °C độc tố và bào tử đều còn. | vì sao: Bài.",
+   "- bước: 2 | chữ: Từ 80 °C độc tố bị phá hủy nhưng bào tử vẫn sống. | vì sao: Bài.",
+   "- bước: 3 | chữ: Phải tới 115 °C (10 phút) hoặc 120 °C (4 phút) mới diệt bào tử. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: slide Hệ vi sinh vật đồ hộp (Ngày 12) (qua Cảnh 4.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Ô nhiệt độ không có trục thời gian: mô hình giả định giữ đủ thời gian theo slide (độc tố: 80 °C trong 30 phút; bào tử: 115 °C trong 10 phút hoặc 120 °C trong 4 phút). Ý vi khuẩn sống sót vẫn có thể sinh độc tố lại là cách nối hai ý của slide, cần đối chiếu bài giảng."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay12",
+   "canh": "5.1"
+  },
+  "moi": "ba-giai-doan-thanh-trung",
+  "nhin": "bấm Chạy: nhiệt độ trong thiết bị tăng nhanh rồi nằm ngang rồi hạ, còn nhiệt độ ở tâm hộp tăng chậm hơn và hạ trễ hơn; ba thẻ A, B, C báo giai đoạn",
+  "boPhan": [
+   "- bộ phận: Thiết bị thanh trùng (retort) | mã: retort | chức năng: Gia nhiệt đồ hộp đã ghép mí; nhiệt độ trong thiết bị tăng nhanh rồi nằm ngang trên đồ thị slide 50. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đồ hộp và tâm hộp | mã: hop | chức năng: Nhiệt độ ở tâm hộp tăng chậm hơn nhiệt độ trong thiết bị. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hai nhiệt kế | mã: nhiet | chức năng: Cột trái: nhiệt độ trong thiết bị; cột phải: nhiệt độ tâm hộp. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cột áp suất | mã: apsuat | chức năng: Giai đoạn 3 giảm nhiệt độ và áp suất trong thiết bị hay làm nguội ở bể làm nguội bên ngoài. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Giai đoạn 1: nâng nhiệt độ của đồ hộp lên đến nhiệt độ thanh trùng. | vì sao: Bài.",
+   "- bước: 2 | chữ: Giai đoạn 2: giữ ở nhiệt độ thanh trùng trong một thời gian nhất định. | vì sao: Bài.",
+   "- bước: 3 | chữ: Giai đoạn 3: giảm nhiệt độ và áp suất trong thiết bị hay làm nguội ở bể ngoài. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: slide Chế độ thanh trùng, đồ thị slide 50 (Ngày 12) (qua Cảnh 5.1); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Hình dạng hai đường nhiệt theo mô tả đồ thị slide 50 (thiết bị tăng nhanh rồi nằm ngang, tâm hộp tăng chậm hơn); thời gian từng giai đoạn là cách vẽ. Thanh áp suất vẽ tăng giảm theo nhiệt độ thiết bị cho đơn giản: slide chỉ nói giảm nhiệt độ và áp suất ở giai đoạn 3 (Cần kiểm tra phần còn lại)."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay12",
+   "canh": "5.4"
+  },
+  "moi": "ph-4-2-hai-nhom",
+  "nhin": "kéo ô chọn sản phẩm: thước pH có vạch đỏ ở 4,2, thanh màu cho thấy khoảng pH của sản phẩm và nhiệt kế vọt lên đúng nhiệt độ thanh trùng slide ghi, so với vạch 100 °C",
+  "boPhan": [
+   "- bộ phận: Thước pH và mốc 4,2 | mã: thuoc | chức năng: Mốc pH 4,2 chia hai nhóm: pH trên 4,2 phải thanh trùng trên 100 °C (tiệt trùng), pH dưới 4,2 thanh trùng ở 75 đến 100 °C. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Khoảng pH của sản phẩm | mã: sanpham | chức năng: Nước cà chua 4,0–4,5 thanh trùng 120 °C; mơ 3,8–3,9 ở 110 °C; salad trộn dầu giấm 3,7–4,2 ở 112–120 °C; cà chua cô đặc trên 4,2 chỉ 100 °C. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhiệt kế thanh trùng | mã: nhiet | chức năng: Vạch 100 °C là mốc phân hai nhóm; salad có thêm vạch 112 °C là đầu khoảng nhiệt độ. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Mốc pH 4,2 chia hai nhóm: dưới 4,2 thanh trùng 75–100 °C, trên 4,2 phải trên 100 °C. | vì sao: Bài.",
+   "- bước: 2 | chữ: Mơ, salad và nước cà chua lệch khỏi quy tắc: pH thấp mà vẫn cần 110–120 °C. | vì sao: Bài.",
+   "- bước: 3 | chữ: Cà chua cô đặc pH trên 4,2 lại chỉ cần 100 °C: phân nhóm chỉ là gần đúng. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: slide Chọn nhiệt độ thanh trùng theo độ acid (Ngày 12) (qua Cảnh 5.4); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Các số pH, nhiệt độ lấy từ slide; thanh cà chua cô đặc vẽ kéo dài sang phải vì slide chỉ ghi \"pH trên 4,2\". Slide không nêu lý do từng trường hợp nên mô hình không giải thích, chỉ đặt sản phẩm lên thước. Mốc 4,2 chỉ là gần đúng theo slide."
  }
 ]
