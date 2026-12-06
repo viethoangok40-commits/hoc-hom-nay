@@ -2809,5 +2809,58 @@
   ],
   "nguon": "- nguồn: Asaduzzaman và cs. (2021) (qua Cảnh 4.4); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số hạt, vị trí và thời gian không theo thật. Mạng thưa vẽ bằng các thanh nối, không phải cấu trúc micelle thật; không vẽ lớp che ở mặt hạt."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay11",
+   "canh": "3.2"
+  },
+  "moi": "sau-yeu-to-vi-sinh-vat",
+  "nhin": "kéo ô số điều kiện thuận lợi từ 0 đến 6: sáu núm (nhiệt độ, oxy, dinh dưỡng, độ ẩm, axit, chất bảo quản) bật sáng dần và đàn vi khuẩn đông lên",
+  "boPhan": [
+   "- bộ phận: Đàn vi sinh vật | mã: nho | chức năng: Sự sống sót và tồn tại của vi sinh vật phụ thuộc vào các yếu tố ở sáu núm bên dưới. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sáu núm điều kiện | mã: nui | chức năng: Nhiệt độ, oxy, dinh dưỡng, độ ẩm, nồng độ axit, chất bảo quản (ghép chữ cái thành FATTOM là kiến thức thêm). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mặt cấy | mã: dia | chức năng: Chất bảo quản có trong danh sách nhưng không có chữ cái riêng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Vi sinh vật ở trên một mặt có sáu điều kiện. | vì sao: Bài.",
+   "- bước: 2 | chữ: Mỗi điều kiện thuận lợi bật thêm một núm. | vì sao: Bài.",
+   "- bước: 3 | chữ: Càng nhiều điều kiện thuận lợi thì vi sinh vật càng dễ tồn tại. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: slide Quản lý chất lượng (Ngày 11); FATTOM là kiến thức thêm, cần đối chiếu bài giảng (qua Cảnh 3.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Slide chỉ nêu vi sinh vật sống sót và tồn tại phụ thuộc các yếu tố này; mức tăng số vi khuẩn theo số núm là cách vẽ, không có số liệu. Slide không ghi chữ FATTOM và chất bảo quản không có chữ cái riêng (Cần kiểm tra)."
+ },
+ {
+  "cu": "q11-ba-bien-phap-vsv",
+  "moi": "ba-nhom-bien-phap-3d",
+  "nhin": "bấm Chạy: người làm việc bị chặn không cho vi sinh vật vào thực phẩm, rồi mặt xưởng sạch không cho chúng sinh sôi, cuối cùng nhiệt nóng, nhiệt lạnh, chân không và hóa chất diệt chúng",
+  "boPhan": [
+   "- bộ phận: Người làm việc | mã: nguoi | chức năng: Bảo hộ lao động đúng quy định, cắt ngắn móng tay, vệ sinh tay; không để vết thương hở trên tay; không làm việc khi bị bệnh truyền nhiễm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Nhà xưởng, thiết bị, dụng cụ | mã: xuong | chức năng: Vệ sinh sạch sẽ để không cho vi sinh vật sinh sôi (chữ này đọc chưa chắc). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cách diệt vi sinh vật | mã: diet | chức năng: Nhiệt nóng, nhiệt lạnh, bao gói chân không, sử dụng hóa chất. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thực phẩm | mã: thucpham | chức năng: Đối tượng cần bảo vệ. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: đường đi của vi sinh vật vẽ theo cách đọc của album vì nửa đầu slide nhiễu nặng, không đọc chắc danh sách nguồn; chữ tiêu đề nhóm thứ hai đọc chưa chắc. Không có số liệu nhiệt độ hay thời gian."
+ },
+ {
+  "them": {
+   "bai": "CNTP-Ngay11",
+   "canh": "4.2"
+  },
+  "moi": "di-vat-theo-nguon",
+  "nhin": "kéo ô chọn nguồn: nguyên liệu, con người, côn trùng, thiết bị, dụng cụ vệ sinh hay nhà xưởng; dị vật thuộc nguồn đó rơi về sản phẩm trên băng chuyền và biện pháp chặn tương ứng sáng lên",
+  "boPhan": [
+   "- bộ phận: Sản phẩm trên băng chuyền | mã: sanpham | chức năng: Đối tượng cần bảo vệ khỏi mối nguy vật lý. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Dị vật | mã: divat | chức năng: Thủy tinh, kim loại, cát sạn, tóc, chỉ may, côn trùng, trang sức; có thể nhìn hoặc sờ thấy. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Biện pháp chặn theo nguồn | mã: rao | chức năng: Nguyên liệu: kiểm soát trước sản xuất; con người: bảo hộ, vệ sinh cá nhân, airshower; côn trùng: đèn, cửa, rèm, lưới, bẫy; thiết bị: bảo trì, che chắn; dụng cụ: dùng đồ phù hợp; nhà xưởng: kiểm tra trần, sàn, tường. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Băng chuyền | mã: bangchuyen | chức năng: Đường sản phẩm đi qua. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Dị vật có nhiều loại và nhiều nguồn. | vì sao: Bài.",
+   "- bước: 2 | chữ: Phòng ngừa chia theo nguồn: nguyên liệu, con người, côn trùng, thiết bị, dụng cụ vệ sinh, nhà xưởng. | vì sao: Bài.",
+   "- bước: 3 | chữ: Mỗi nguồn có biện pháp riêng để dị vật không rơi vào sản phẩm. | vì sao: Bài."
+  ],
+  "nguon": "- nguồn: slide Mối nguy vật lý (Ngày 11) (qua Cảnh 4.2); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Slide không chấm điểm các dị vật; nhận xét \"thủy tinh nguy hiểm nhất vì khó phát hiện\" là ghi chú của lớp. Gán dị vật cho nguồn là cách vẽ của album; biện pháp lấy nguyên từ slide."
  }
 ]
