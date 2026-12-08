@@ -35,35 +35,36 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - D017: 1.1, 1.2, 1.3, 2.2, 2.3, 2.4, 3.2 (2D), 4.1, 4.3, 4.4
 
 ### Bảng số mô hình so với mốc 10 (cập nhật sau mỗi đợt)
+Đếm tự động ngày 08/12/2026 từ trang dựng (_preview/tudong): số tệp templates/may/<id>.js được trang bài nạp; có thể lệch 1–2 nếu một mô hình dùng chung giữa hai bài. Xếp theo ngày bài, cũ trước.
 | Bài | Đang có | Còn thiếu |
 |---|---|---|
-| CNTP-Ngay18 | 4 | 6 |
-| CNTP-Ngay16 | 0 | 10 |
-| CNTP-Ngay14 | 0 | 10 |
-| CNTP-Ngay17 | 1 | 9 |
-| CNTP-Ngay15 | 1 | 9 |
-| CNTP-Ngay13 | 0 | 10 |
-| CNTP-Ngay12 | 1 | 9 |
-| CNTP-Ngay11 | 1 | 9 |
-| CNTP-Ngay10 | 10 | 0 |
-| CNTP-Ngay09 | 10 | 0 |
-| CNTP-Ngay05 | 9 | 1 |
-| CNTP-Ngay04 | 5 | 5 (bài quản lý) |
-| CNTP-Ngay03 | 10 | 0 |
-| CNTP-Ngay02 | 5 | 5 (bài quản lý: ít cảnh có vật thể thật, không dựng hình cho đủ số) |
 | CNTP-Ngay01 | 10 | 0 |
-| D012 | 8 | 2 |
-| D013 | 8 | 2 |
-| D015 | 0 | 10 |
-| D016 | 0 | 10 |
-| D017 | 0 | 10 |
-| D014 | 6 | 4 |
-| D011 | 9 | 1 |
-| D010 | 5 | 5 |
-| D009 | 6 | 4 |
-| D008 | 10 | 0 |
-| D007 | 10 | 0 |
 | D006 | 10 | 0 |
+| CNTP-Ngay02 | 5 | 5 (bài quản lý: ít cảnh có vật thể thật, không dựng hình cho đủ số) |
+| D007 | 10 | 0 |
+| CNTP-Ngay03 | 10 | 0 |
+| D008 | 10 | 0 |
+| CNTP-Ngay04 | 5 | 5 (bài quản lý) |
+| CNTP-Ngay05 | 10 | 0 |
+| D009 | 10 | 0 (08/12: thêm cung-aw-khac-emc 1.3, gab-them-k 3.2, gab-du-doan-kho 4.2; 6.2 [-] vì phải bịa dáng đường cong (bài không chép số)) |
+| D010 | 7 | 3 |
+| CNTP-Ngay09 | 10 | 0 |
+| CNTP-Ngay10 | 9 | 1 |
+| CNTP-Ngay11 | 4 | 6 (bài quản lý (HACCP)) |
+| CNTP-Ngay12 | 10 | 0 |
+| D011 | 9 | 1 |
+| CNTP-Ngay13 | 3 | 7 (bài quản lý (HACCP)) |
+| D012 | 9 | 1 |
+| CNTP-Ngay14 | 4 | 6 |
+| CNTP-Ngay15 | 7 | 3 |
+| D013 | 8 | 2 |
+| CNTP-Ngay16 | 2 | 8 (bài quản lý (ISO 22000)) |
+| D014 | 8 | 2 |
+| CNTP-Ngay17 | 7 | 3 |
+| D015 | 11 | 0 |
+| D016 | 10 | 0 |
+| CNTP-Ngay18 | 7 | 3 |
+| D017 | 11 | 0 |
 
 ## A. Hoạt hình 2D còn lại (37) — thay bằng templates/may/thay-the.json
 - [ ] CNTP-Ngay02 1.2 `q2-qua-trinh-quy-trinh` — Nguyên tắc tiếp cận theo quá trình nói về quá trình trả lời WHAT chứ không phải quy trình trả lời HOW
@@ -153,9 +154,9 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [x] D008 4.2 — Vạch 0,85 là ngưỡng an toàn mầm bệnh, nhưng ngưỡng thực là một dải → thuoc-do-nguong-aw
 - [ ] D008 7.3 — Đường đẳng nhiệt phản ánh tính chất bề mặt khi RH thấp và tính chất khối khi RH cao
 - [ ] D008 8.1 — Mọi khái niệm của bài nối với nhau qua một câu hỏi: nước sẵn sàng đến đâu
-- [ ] D009 3.3 — M0 là lượng nước phủ kín một lớp, nên là mục tiêu độ ẩm cho sản phẩm khô
-- [ ] D009 5.1 — Nước đi qua màng theo chênh lệch aw, nên aw trong gói tăng dần
-- [ ] D009 6.2 — Họ thấy hai nhánh đều dạng S và vòng trễ lớn ở aw thấp
+- [x] D009 3.3 — M0 là lượng nước phủ kín một lớp, nên là mục tiêu độ ẩm cho sản phẩm khô → m0-mot-lop-nuoc
+- [x] D009 5.1 — Nước đi qua màng theo chênh lệch aw, nên aw trong gói tăng dần → mang-bao-bi-am-vao
+- [-] D009 6.2 — Họ thấy hai nhánh đều dạng S và vòng trễ lớn ở aw thấp (không dựng: bài không chép số, vẽ ba và năm điểm uốn là bịa dáng đường)
 - [ ] D010 1.2 — Báo cáo NASA của Labuza nhìn đúng vào câu hỏi này
 - [x] D010 2.2 — Maillard có đỉnh vì hai lực ngược nhau → maillard-hai-luc
 - [ ] D011 3.2 — Glucose và galactose là epimer: chỉ khác ở một tâm bất đối là C4
