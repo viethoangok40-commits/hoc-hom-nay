@@ -4,13 +4,14 @@
    Cách vẽ của album: một thước aw từ 0,80 đến 1,00 dựng ngang, vị trí vạch đúng tỷ lệ; thanh trượt đặt aw của mẫu. Vùng nấm men, nấm mốc không vẽ mốc vì bài không cho số. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['thuoc-do-nguong-aw'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.1, roughness: 0.5 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
   var i, k, X0 = -6, X1 = 6, Y = 1.0;
   function X(a) { return X0 + (X1 - X0) * (a - 0.8) / 0.2; }
   var gThuoc = new T.Group(), gVach = new T.Group(), gDai = new T.Group(), gMau = new T.Group(), gKQ = new T.Group(), tt = new T.Group();
-  function nhan(w, h, mau, co) { var cv = document.createElement('canvas'); cv.width = 1024; cv.height = 128; var c = cv.getContext('2d'), tex = new T.CanvasTexture(cv); var s = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, depthTest: false })); s.scale.set(w, w / 8, 1); var cu = ''; s.userData.viet = function (t, m) { if (t + m === cu) return; cu = t + m; c.clearRect(0, 0, 1024, 128); c.fillStyle = m || mau; c.font = 'bold ' + (co || 70) + 'px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(t, 512, 66); tex.needsUpdate = true; }; if (h) s.userData.viet(h, mau); return s; }
+  function nhan(w, h, mau, co) { var cv = document.createElement('canvas'); cv.width = 1024; cv.height = 128; var c = cv.getContext('2d'), tex = new T.CanvasTexture(cv); var s = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, depthTest: false })); s.scale.set(w, w / 8, 1); var cu = ''; s.userData.viet = function (t, m) { if (t + m === cu) return; cu = t + m; c.clearRect(0, 0, 1024, 128); c.fillStyle = m || mau; c.font = 'bold ' + (co || 70) + 'px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, t, 512, 66); tex.needsUpdate = true; }; if (h) s.userData.viet(h, mau); return s; }
   gThuoc.add(U.box(X1 - X0 + 0.5, 0.5, 1.4, can(0x455A64), [0, Y, 0]));
   for (i = 0; i <= 20; i++) { var a = 0.8 + i * 0.01; gThuoc.add(U.box(0.045, 0.04, i % 5 ? 0.35 : 0.8, can(0xECEFF1), [X(a), Y + 0.27, 0.3])); if (i % 5 === 0) { var s = nhan(2.6, a.toFixed(2).replace('.', ','), '#ECEFF1', 84); s.position.set(X(a), Y - 0.62, 0.85); gThuoc.add(s); } }
   gVach.add(U.box(0.12, 3.0, 1.5, can(0xEF5350, { emissive: 0xB71C1C, emissiveIntensity: 0.55, transparent: true, opacity: 0.85 }), [X(0.85), Y + 1.75, 0]));

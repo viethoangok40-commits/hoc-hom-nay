@@ -4,6 +4,7 @@
    Cách vẽ của album (không phải số đo): bên trái là nồi thanh trùng và nhật ký; bên phải là hai đĩa cấy trước và sau chế độ. Thanh trượt cho chế độ "đủ mạnh" hay "không đủ": nhật ký vẫn đẹp như nhau. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['xac-nhan-hai-kieu'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.1, roughness: 0.45 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
@@ -19,9 +20,9 @@
   /* nhật ký vẽ bằng canvas: đường nhiệt độ đều đặn trên mức đặt */
   var cv = document.createElement('canvas'); cv.width = 512; cv.height = 640; var c2 = cv.getContext('2d'), tex = new T.CanvasTexture(cv);
   function veSo(n) {
-    c2.fillStyle = '#FAFAF5'; c2.fillRect(0, 0, 512, 640); c2.fillStyle = '#263238'; c2.font = 'bold 44px Segoe UI, Arial'; c2.fillText('Nhật ký nhiệt độ', 70, 62);
+    c2.fillStyle = '#FAFAF5'; c2.fillRect(0, 0, 512, 640); c2.fillStyle = '#263238'; c2.font = 'bold 44px Segoe UI, Arial'; vuaChu(c2, 'Nhật ký nhiệt độ', 70, 62);
     c2.strokeStyle = '#CFD8DC'; c2.lineWidth = 2; for (i = 0; i < 9; i++) { c2.beginPath(); c2.moveTo(34, 100 + i * 62); c2.lineTo(478, 100 + i * 62); c2.stroke(); }
-    c2.font = 'bold 36px Segoe UI, Arial'; for (i = 0; i < n; i++) { c2.fillStyle = '#37474F'; c2.fillText('Mẻ ' + (i + 1), 60, 142 + i * 62); c2.fillText('đạt mức đặt', 190, 142 + i * 62); c2.fillStyle = '#2E7D32'; c2.fillText('✓', 420, 142 + i * 62); }
+    c2.font = 'bold 36px Segoe UI, Arial'; for (i = 0; i < n; i++) { c2.fillStyle = '#37474F'; vuaChu(c2, 'Mẻ ' + (i + 1), 60, 142 + i * 62); vuaChu(c2, 'đạt mức đặt', 190, 142 + i * 62); c2.fillStyle = '#2E7D32'; vuaChu(c2, '✓', 420, 142 + i * 62); }
     tex.needsUpdate = true;
   }
   var trang = new T.Mesh(new T.PlaneGeometry(2.0, 2.5), new T.MeshBasicMaterial({ map: tex })); trang.position.set(-1.5, 2.3, 0.35); trang.rotation.x = -0.18; gSo.add(trang); gSo.add(U.box(2.16, 2.66, 0.08, can(0x6D4C41), [-1.5, 2.3, 0.27])); gSo.children[1].rotation.x = -0.18;

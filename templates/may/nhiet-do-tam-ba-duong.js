@@ -4,6 +4,7 @@
    Cách vẽ của album (không phải số đo): hộp cắt một góc trong buồng hơi, ba đầu đo, ba đường cong định tính không có trục chia độ; hình dạng đường, vị trí đỉnh đường tâm (vẽ trễ hơn lúc bắt đầu làm nguội) là cách vẽ. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['nhiet-do-tam-ba-duong'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u, PI = U.PI, i, k;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.1, roughness: 0.5 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
@@ -47,7 +48,7 @@
     var m = new T.Mesh(geo, can(MAU[c], { emissive: MAU[c], emissiveIntensity: 0.5 })); doThi.add(m); ong.push({ m: m, n: geo.index.count });
     var d = U.sphere(0.15, can(MAU[c], { emissive: MAU[c], emissiveIntensity: 0.9 }), [0, 0, 0]); doThi.add(d); dauChay.push(d);
   }
-  function chu(t, x, y, z, w) { var cv = document.createElement('canvas'); cv.width = 512; cv.height = 96; var g = cv.getContext('2d'); g.font = '700 46px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 8; g.strokeStyle = 'rgba(5,8,20,.85)'; g.strokeText(t, 256, 50); g.fillStyle = '#fff'; g.fillText(t, 256, 50); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w * 96 / 512, 1); s.position.set(x, y, z); return s; }
+  function chu(t, x, y, z, w) { var cv = document.createElement('canvas'); cv.width = 512; cv.height = 96; var g = cv.getContext('2d'); g.font = '700 46px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 8; g.strokeStyle = 'rgba(5,8,20,.85)'; g.strokeText(t, 256, 50); g.fillStyle = '#fff'; vuaChu(g, t, 256, 50); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w * 96 / 512, 1); s.position.set(x, y, z); return s; }
   doThi.add(chu('Gia nhiệt', GX + GW * 0.08, GY - 0.42, 0.2, 1.7)); doThi.add(chu('Giữ nhiệt', GX + GW * 0.4, GY - 0.42, 0.2, 1.7)); doThi.add(chu('Làm nguội', GX + GW * 0.83, GY - 0.42, 0.2, 1.7));
   var vach = U.box(0.04, GH + 0.4, 0.04, can(0xFFFFFF, { emissive: 0x888888 }), [GX, GY + GH / 2, -0.25]); doThi.add(vach);
   tt.add(U.box(13.2, 0.08, 4.4, can(0x1E262E), [-0.4, 0.04, 0]));

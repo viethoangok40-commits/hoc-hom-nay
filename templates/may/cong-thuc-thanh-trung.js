@@ -4,13 +4,14 @@
    Cách vẽ của album: nồi cắt mở chứa hộp; đồ thị phía trên chia trục thời gian đúng tỷ lệ 5 : 13 : 15; đoạn nâng và hạ vẽ thẳng (đường thật cong, bài không nêu); nhiệt độ thấp ban đầu không ghi số. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['cong-thuc-thanh-trung'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.1, roughness: 0.45 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
   var mKim = can(0x90A4AE, { metalness: 0.75, roughness: 0.3 });
   var i, k, XN = -3.9;
   var gNoi = new T.Group(), gHop = new T.Group(), gNuoc = new T.Group(), gA = new T.Group(), gB = new T.Group(), gC = new T.Group(), gDH = new T.Group(), tt = new T.Group();
-  function nhan(t, w, mau) { var cv = document.createElement('canvas'); cv.width = 768; cv.height = 128; var c = cv.getContext('2d'), tex = new T.CanvasTexture(cv), cu = null; var s = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, depthTest: false })); s.scale.set(w, w / 6, 1); s.userData.viet = function (v) { if (v === cu) return; cu = v; c.clearRect(0, 0, 768, 128); c.fillStyle = mau || '#ECEFF1'; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(v, 384, 66); tex.needsUpdate = true; }; s.userData.viet(t); return s; }
+  function nhan(t, w, mau) { var cv = document.createElement('canvas'); cv.width = 768; cv.height = 128; var c = cv.getContext('2d'), tex = new T.CanvasTexture(cv), cu = null; var s = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, depthTest: false })); s.scale.set(w, w / 6, 1); s.userData.viet = function (v) { if (v === cu) return; cu = v; c.clearRect(0, 0, 768, 128); c.fillStyle = mau || '#ECEFF1'; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, v, 384, 66); tex.needsUpdate = true; }; s.userData.viet(t); return s; }
   var than = new T.Mesh(new T.CylinderGeometry(2.3, 2.3, 3.4, 48, 1, true, Math.PI * 0.32, Math.PI * 1.36), can(0x78909C, { metalness: 0.6, side: T.DoubleSide })); than.position.set(XN, 2.3, 0); gNoi.add(than);
   var day = new T.Mesh(new T.CylinderGeometry(2.35, 2.35, 0.18, 48), mKim); day.position.set(XN, 0.55, 0); gNoi.add(day);
   var vanh = new T.Mesh(new T.TorusGeometry(2.3, 0.1, 8, 64), mKim); vanh.rotation.x = Math.PI / 2; vanh.position.set(XN, 4.0, 0); gNoi.add(vanh);

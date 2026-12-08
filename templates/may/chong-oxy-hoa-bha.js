@@ -5,12 +5,13 @@
    Cách vẽ của album: ba thanh thời gian 0–12 tháng đúng theo hai mốc của bài; phần trên là một chuỗi gốc tự do bị BHA chặn. Mốc "giải hấp có chất chống oxy hóa" vẽ ở 3 tháng với chữ "dưới 3". */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['chong-oxy-hoa-bha'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.05, roughness: 0.45 }, o || {})); }
   var mGoc = can(0xEF5350, { emissive: 0xB71C1C, emissiveIntensity: 0.55 }), mLip = can(0xFFE082), mHong = can(0x8D6E63), mBHA = can(0x26C6DA, { emissive: 0x00838F, emissiveIntensity: 0.45 }), mX = can(0xFFEB3B, { emissive: 0xFBC02D, emissiveIntensity: 0.9 });
   var i, k, Y = 4.6;
   var gChuoi = new T.Group(), gGoc = new T.Group(), gBHA = new T.Group(), gGH = new T.Group(), gHP = new T.Group(), gTruc = new T.Group(), tt = new T.Group();
-  function nhan(t, w, mau) { var cv = document.createElement('canvas'); cv.width = 1024; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = mau || '#ECEFF1'; c.font = 'bold 66px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(t, 512, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 8, 1); return s; }
+  function nhan(t, w, mau) { var cv = document.createElement('canvas'); cv.width = 1024; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = mau || '#ECEFF1'; c.font = 'bold 66px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, t, 512, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 8, 1); return s; }
   var lip = [];
   for (i = 0; i < 11; i++) { var g = new T.Group(); var m = can(0xFFE082); g.add(U.sphere(0.26, m, [0, 0, 0])); g.add(U.tube([0, 0, 0], [0.12, -0.5, 0], 0.07, m)); g.add(U.tube([0.12, -0.5, 0], [-0.08, -0.95, 0], 0.07, m)); g.position.set(-4.8 + i * 0.96, Y, 0); gChuoi.add(g); lip.push(m); }
   var goc = U.sphere(0.2, mGoc, [0, 0, 0]); gGoc.add(goc); var tia = []; for (k = 0; k < 5; k++) { var t = new T.Mesh(new T.OctahedronGeometry(0.09), mX); gGoc.add(t); tia.push(t); }

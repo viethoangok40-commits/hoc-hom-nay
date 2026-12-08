@@ -4,6 +4,7 @@
    Cách vẽ của album (không phải số đo): khối chất nền; thanh trượt chuyển giữa trạng thái cao su (mạng lỏng, nước di chuyển khắp khối) và thủy tinh (mạng cứng, chỉ lớp bề mặt trao đổi với không khí). */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['thuy-tinh-nuoc-ket'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.05, roughness: 0.5 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
@@ -19,7 +20,7 @@
   gMay.add(U.box(1.8, 0.8, 1.3, can(0x263238), [0, 5.55, 0])); gMay.add(U.tube([0, 5.15, 0], [0, 4.75, 0], 0.18, can(0x90A4AE, { metalness: 0.7 })));
   var cv = document.createElement('canvas'); cv.width = 1024; cv.height = 128; var c = cv.getContext('2d'), tex = new T.CanvasTexture(cv), cu = '';
   var nh = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, depthTest: false })); nh.scale.set(6.4, 0.8, 1); nh.position.set(0, 6.45, 0.4); gMay.add(nh);
-  function viet(s, m) { if (s === cu) return; cu = s; c.clearRect(0, 0, 1024, 128); c.fillStyle = m; c.font = 'bold 66px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(s, 512, 66); tex.needsUpdate = true; }
+  function viet(s, m) { if (s === cu) return; cu = s; c.clearRect(0, 0, 1024, 128); c.fillStyle = m; c.font = 'bold 66px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, s, 512, 66); tex.needsUpdate = true; }
   tt.add(U.box(11, 0.08, 4.6, can(0x1E262E), [0, 0.2, 0]));
   var UP = new T.Vector3(0, 1, 0), v = new T.Vector3(), st = { t: null, s: 0 };
   function capNhat(tg, e, val) {

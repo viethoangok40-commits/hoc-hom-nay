@@ -4,12 +4,13 @@
    nhánh tại cùng aw đó. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['vong-tre-hai-nhanh'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.1, roughness: 0.45 }, o || {})); }
   var mHP = can(0x42A5F5, { emissive: 0x1565C0, emissiveIntensity: 0.55 }), mGH = can(0xFF8A65, { emissive: 0xBF360C, emissiveIntensity: 0.55 }), mTr = can(0xECEFF1), mH = can(0x4FC3F7, { emissive: 0x0277BD, emissiveIntensity: 0.6 });
   var i, k, X0 = -6.2, X1 = 1.6, Y0 = 0.9, Y1 = 5.6;
   var gHP = new T.Group(), gGH = new T.Group(), gTruc = new T.Group(), gCung = new T.Group(), gM1 = new T.Group(), gM2 = new T.Group(), tt = new T.Group();
-  function nhan(t, w, mau) { var cv = document.createElement('canvas'); cv.width = 768; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = mau; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(t, 384, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 6, 1); return s; }
+  function nhan(t, w, mau) { var cv = document.createElement('canvas'); cv.width = 768; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = mau; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, t, 384, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 6, 1); return s; }
   function hp(a) { return 0.06 * Math.sqrt(a / 0.2) * (a < 0.2 ? 1 : 1) * Math.min(1, a / 0.02) + 0.18 * a + 0.62 * Math.pow(a, 4); }
   function gh(a) { return hp(a) + 0.2 * Math.sin(Math.PI * Math.pow(a, 0.75)); }
   var TOI = gh(1) ; function P(a, v) { return [X0 + (X1 - X0) * a, Y0 + (Y1 - Y0) * v / 0.95, 0]; }

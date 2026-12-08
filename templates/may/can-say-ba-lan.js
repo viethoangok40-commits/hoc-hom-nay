@@ -4,6 +4,7 @@
    Cách vẽ của album: cân phân tích có lồng kính; bên phải là hai khối so phần nước và phần chất khô theo đúng tỷ lệ 2,3640 : 0,6360. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['can-say-ba-lan'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.1, roughness: 0.45 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
@@ -29,7 +30,7 @@
   /* mặt số vẽ bằng canvas */
   var cv = document.createElement('canvas'); cv.width = 512; cv.height = 128; var c2 = cv.getContext('2d'), tex = new T.CanvasTexture(cv), chuCu = '';
   var manHinh = new T.Mesh(new T.PlaneGeometry(2.7, 0.68), new T.MeshBasicMaterial({ map: tex })); manHinh.position.set(XC, 0.72, 1.52); gSo.add(manHinh);
-  function viet(s) { if (s === chuCu) return; chuCu = s; c2.fillStyle = '#04221c'; c2.fillRect(0, 0, 512, 128); c2.fillStyle = '#5CF0B0'; c2.font = 'bold 78px Consolas, monospace'; c2.textAlign = 'center'; c2.textBaseline = 'middle'; c2.fillText(s, 256, 68); tex.needsUpdate = true; }
+  function viet(s) { if (s === chuCu) return; chuCu = s; c2.fillStyle = '#04221c'; c2.fillRect(0, 0, 512, 128); c2.fillStyle = '#5CF0B0'; c2.font = 'bold 78px Consolas, monospace'; c2.textAlign = 'center'; c2.textBaseline = 'middle'; vuaChu(c2, s, 256, 68); tex.needsUpdate = true; }
   var HT = 3.4, hKho = HT * 0.636 / 3.0, hN = HT - hKho;
   gCot.add(U.box(1.1, hKho, 1.1, can(0xE0C48A), [3.4, 0.2 + hKho / 2, 0]));
   var nuocCot = U.box(1.1, hN, 1.1, can(0x29B6F6, { transparent: true, opacity: 0.85, emissive: 0x0277BD, emissiveIntensity: 0.35 }), [3.4, 0.2 + hKho + hN / 2 + 0.05, 0]); gCot.add(nuocCot);

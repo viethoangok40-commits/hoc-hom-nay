@@ -3,6 +3,7 @@
    Cách vẽ của album (không phải số đo): hai thiết bị cạnh nhau; một phần tử dịch được đánh dấu để thấy thời gian nó nằm trong máy; màu sậm dần theo thời gian chịu nhiệt. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['gian-doan-va-lien-tuc'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.15, roughness: 0.45 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
@@ -16,7 +17,7 @@
   var lt = []; for (k = 0; k < 34; k++) { var s = U.sphere(0.14, can(0xFFCC80), [0, 0, 0]); gLT.add(s); lt.push(s); }
   var me = []; for (k = 0; k < 34; k++) { var s2 = U.sphere(0.13, can(0xFF8F00, { emissive: 0xE65100, emissiveIntensity: 0.3 }), [0, 0, 0]); gMe.add(s2); me.push(s2); }
   var dauA = U.sphere(0.27, mDau, [0, 0, 0]), dauB = U.sphere(0.27, mDau.clone(), [0, 0, 0]); gDauA.add(dauA); gDauB.add(dauB);
-  function nhan(w) { var cv = document.createElement('canvas'); cv.width = 768; cv.height = 128; var c = cv.getContext('2d'), tex = new T.CanvasTexture(cv), cu = null; var s = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, depthTest: false })); s.scale.set(w, w / 6, 1); s.userData.viet = function (v) { if (v === cu) return; cu = v; c.clearRect(0, 0, 768, 128); c.fillStyle = '#FFE082'; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(v, 384, 66); tex.needsUpdate = true; }; return s; }
+  function nhan(w) { var cv = document.createElement('canvas'); cv.width = 768; cv.height = 128; var c = cv.getContext('2d'), tex = new T.CanvasTexture(cv), cu = null; var s = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, depthTest: false })); s.scale.set(w, w / 6, 1); s.userData.viet = function (v) { if (v === cu) return; cu = v; c.clearRect(0, 0, 768, 128); c.fillStyle = '#FFE082'; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, v, 384, 66); tex.needsUpdate = true; }; return s; }
   var nA = nhan(3.8), nB = nhan(3.8); nA.position.set(XA, 5.3, 0); nB.position.set(XB - 0.4, 5.7, 0); gDH.add(nA); gDH.add(nB);
   tt.add(U.box(13.5, 0.1, 5, can(0x1E262E), [-0.2, 0.35, 0]));
   var nhat = new T.Color(0xFFE0B2), sam = new T.Color(0x6D3A12);

@@ -4,6 +4,7 @@
    thẳng); tốc độ thời gian nén lại, không có đơn vị. Vạch giới hạn 0,6 là mức bài nêu cho ổn định vi sinh của thực phẩm khô. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['mang-bao-bi-am-vao'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.05, roughness: 0.5 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
@@ -24,7 +25,7 @@
   vach(0.6, 0xFFEB3B); var vNgoai = vach(0.75, 0x4FC3F7);
   var cv = document.createElement('canvas'); cv.width = 768; cv.height = 128; var c = cv.getContext('2d'), tex = new T.CanvasTexture(cv), cu = '';
   var nh = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, depthTest: false })); nh.scale.set(4.4, 0.73, 1); nh.position.set(XC - 0.4, Y + 4.7, 0.3); gAw.add(nh);
-  function viet(s, m) { if (s === cu) return; cu = s; c.clearRect(0, 0, 768, 128); c.fillStyle = m; c.font = 'bold 60px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(s, 384, 66); tex.needsUpdate = true; }
+  function viet(s, m) { if (s === cu) return; cu = s; c.clearRect(0, 0, 768, 128); c.fillStyle = m; c.font = 'bold 60px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, s, 384, 66); tex.needsUpdate = true; }
   tt.add(U.box(13, 0.1, 5.4, can(0x1E262E), [0.2, Y - 0.35, 0]));
   var st = { t: null, a: 0.2, cho: 0, q: 0 };
   function capNhat(tg, e, val) {

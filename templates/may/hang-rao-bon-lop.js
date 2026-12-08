@@ -4,13 +4,14 @@
    Giới hạn như bài: ẩn dụ, không có số; độ cao rào không theo đơn vị. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['hang-rao-bon-lop'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.1, roughness: 0.5 }, o || {})); }
   function sm(x) { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); }
   var mVK = can(0x66BB6A, { emissive: 0x2E7D32, emissiveIntensity: 0.4 });
   var i, k, ZA = -2.2, ZB = 2.0;
   var gLon = new T.Group(), g1 = new T.Group(), g2 = new T.Group(), g3 = new T.Group(), g4 = new T.Group(), gVS = new T.Group(), tt = new T.Group();
-  function nhan(t, w) { var cv = document.createElement('canvas'); cv.width = 512; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = '#FFFFFF'; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(t, 256, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 4, 1); return s; }
+  function nhan(t, w) { var cv = document.createElement('canvas'); cv.width = 512; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = '#FFFFFF'; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, t, 256, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 4, 1); return s; }
   tt.add(U.box(14, 0.2, 3.0, can(0x37474F), [0, 0.4, ZA])); tt.add(U.box(14, 0.2, 3.0, can(0x455A64), [0, 0.4, ZB]));
   gLon.add(U.box(0.5, 3.6, 3.0, can(0x8D6E63), [1.0, 2.3, ZA])); var sl = nhan('một rào cao', 3.2); sl.position.set(1.0, 4.6, ZA); gLon.add(sl);
   var RAO = [[g1, -2.2, 0x29B6F6, 'aw'], [g2, -0.1, 0xFFCA28, 'pH'], [g3, 2.0, 0xEF5350, 'nhiệt độ'], [g4, 4.1, 0xAB47BC, 'chất bảo quản']];

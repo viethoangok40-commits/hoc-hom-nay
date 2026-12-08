@@ -4,11 +4,12 @@
    Cách vẽ của album: mỗi bậc đặt một cảnh nhỏ gợi đúng ý chính của bậc (rổ loại bỏ; bốn khối 4M; tấm khiên cho khách hàng; nhóm người; vòng các bên liên quan). Chiều cao bậc không phải số đo. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['bac-thang-qlcl'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.1, roughness: 0.5 }, o || {})); }
   var mKim = can(0xB0BEC5, { metalness: 0.75, roughness: 0.3 }), mNguoi = can(0xFFCC80), mDo = can(0xEF5350, { emissive: 0xB71C1C, emissiveIntensity: 0.35 }), mXanh = can(0x66BB6A, { emissive: 0x2E7D32, emissiveIntensity: 0.35 });
   var i, k, W = 2.7, tt = new T.Group(), g = [0, 1, 2, 3, 4].map(function () { return new T.Group(); }), vatDong = [];
-  function nhan(chu, w) { var cv = document.createElement('canvas'); cv.width = 512; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = '#FFFFFF'; c.font = 'bold 68px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(chu, 256, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 4, 1); return s; }
+  function nhan(chu, w) { var cv = document.createElement('canvas'); cv.width = 512; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = '#FFFFFF'; c.font = 'bold 68px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, chu, 256, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 4, 1); return s; }
   var MAU = [0x455A64, 0x00695C, 0x2E7D32, 0x558B2F, 0x9E7D0A], TEN = ['Kiểm tra', 'Kiểm soát', 'Đảm bảo', 'TQC', 'TQM'];
   function X(n) { return -5.6 + n * 2.8; }
   function H(n) { return 0.8 + n * 0.72; }

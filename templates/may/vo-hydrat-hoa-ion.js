@@ -3,6 +3,7 @@
    Cách vẽ của album (không phải số đo): sáu phân tử quanh mỗi ion xếp theo sáu hướng đều nhau; mẩu tinh thể 2×2×2 tượng trưng; bán kính cầu, khoảng cách, đường đi, thời gian không đúng tỉ lệ. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['vo-hydrat-hoa-ion'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u, PI = U.PI;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.08, roughness: 0.3 }, o || {})); }
   var mNa = can(0x9B6BF2, { emissive: 0x4A22A8, emissiveIntensity: 0.3 }), mCl = can(0x45C96A, { emissive: 0x146B2C, emissiveIntensity: 0.3 }), mO = can(0xE5484D), mH = can(0xF4F6FA), mStick = can(0xB9C2CC);
@@ -30,7 +31,7 @@
   });
   var na = new T.Group(), cl = new T.Group();
   var ionNa = U.sphere(0.46, mNa, [0, 0, 0]), ionCl = U.sphere(0.66, mCl, [0, 0, 0]); na.add(ionNa); cl.add(ionCl);
-  function dau(t, x) { var cv = document.createElement('canvas'); cv.width = 192; cv.height = 96; var g = cv.getContext('2d'); g.font = '700 60px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; g.fillText(t, 96, 50); var sp = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); sp.scale.set(0.8, 0.4, 1); return sp; }
+  function dau(t, x) { var cv = document.createElement('canvas'); cv.width = 192; cv.height = 96; var g = cv.getContext('2d'); g.font = '700 60px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; vuaChu(g, t, 96, 50); var sp = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); sp.scale.set(0.8, 0.4, 1); return sp; }
   var tNa = dau('Na⁺'), tCl = dau('Cl⁻'); na.add(tNa); cl.add(tCl);
   // mẩu tinh thể 2×2×2: hai ion chính là hai nút lưới, sáu ion còn lại mờ dần khi tan
   var tinh = new T.Group(), phu = [];

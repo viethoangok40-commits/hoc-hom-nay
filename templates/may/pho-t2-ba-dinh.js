@@ -4,13 +4,14 @@
    Cảnh 2.3 của bài: không coi ba nhãn là ba loại nước cố định. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['pho-t2-ba-dinh'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.1, roughness: 0.45 }, o || {})); }
   var X0 = -5, X1 = 5, Y = 0.9, i, k;
   var g1 = new T.Group(), g2 = new T.Group(), g3 = new T.Group(), gTruc = new T.Group(), tt = new T.Group();
   function xTT(t) { return X0 + (X1 - X0) * t / 100; }
   function xLog(t) { return X0 + (X1 - X0) * (Math.log(t) / Math.LN10 + 1) / 3; }
-  function nhan(chu, w, mau) { var cv = document.createElement('canvas'); cv.width = 512; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = mau || '#ECEFF1'; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(chu, 256, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 4, 1); return s; }
+  function nhan(chu, w, mau) { var cv = document.createElement('canvas'); cv.width = 512; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = mau || '#ECEFF1'; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, chu, 256, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 4, 1); return s; }
   function dinh(g, mau, h) {
     var lop = [], n = 17;
     for (i = 0; i < n; i++) { var u = (i - (n - 1) / 2) / ((n - 1) / 2), v = Math.exp(-u * u * 3.6); var b = U.box(0.075, h * v, 0.9, can(mau, { emissive: mau, emissiveIntensity: 0.3 }), [u * 0.55, Y + h * v / 2, 0]); g.add(b); lop.push(b); }

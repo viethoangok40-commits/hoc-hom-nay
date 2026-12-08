@@ -4,6 +4,7 @@
    Cách vẽ của album (không phải số đo): hộp phản ứng chứa hai loại phân tử; thanh aw đổi lượng nước, độ linh động và thể tích pha loãng; hai cột lực và cột tổng (tích hai lực, chỉ để ra dạng có đỉnh). */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['maillard-hai-luc'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.05, roughness: 0.45 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
@@ -15,7 +16,7 @@
   for (k = 0; k < 11; k++) { var s = new T.Mesh(new T.CylinderGeometry(0.24, 0.24, 0.2, 6), mD); gDuong.add(s); duong.push(s); var a = new T.Mesh(new T.OctahedronGeometry(0.26), mA); gAmin.add(a); amin.push(a); }
   for (k = 0; k < 90; k++) { var h = U.sphere(0.085, mH, [0, 0, 0]); gNuoc.add(h); nuoc.push(h); }
   for (k = 0; k < 12; k++) { var g = new T.Group(); g.add(U.sphere(0.24, mNau, [0, 0, 0])); g.add(U.sphere(0.18, mNau, [0.3, 0.12, 0])); gNau.add(g); nau.push(g); }
-  function cot(g, x, mau, ten) { var o = new T.Mesh(new T.CylinderGeometry(0.34, 0.34, 3.6, 24, 1, true), mo(0xFFFFFF, 0.13)); o.position.set(x, 2.5, 0); g.add(o); var m = new T.Mesh(new T.CylinderGeometry(0.23, 0.23, 3.6, 24), can(mau, { emissive: mau, emissiveIntensity: 0.5 })); m.geometry.translate(0, 1.8, 0); m.position.set(x, 0.7, 0); g.add(m); var cv = document.createElement('canvas'); cv.width = 512; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = '#ECEFF1'; c.font = 'bold 64px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(ten, 256, 66); var sp = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); sp.scale.set(1.9, 0.48, 1); sp.position.set(x, 0.2, 0.9); g.add(sp); return m; }
+  function cot(g, x, mau, ten) { var o = new T.Mesh(new T.CylinderGeometry(0.34, 0.34, 3.6, 24, 1, true), mo(0xFFFFFF, 0.13)); o.position.set(x, 2.5, 0); g.add(o); var m = new T.Mesh(new T.CylinderGeometry(0.23, 0.23, 3.6, 24), can(mau, { emissive: mau, emissiveIntensity: 0.5 })); m.geometry.translate(0, 1.8, 0); m.position.set(x, 0.7, 0); g.add(m); var cv = document.createElement('canvas'); cv.width = 512; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = '#ECEFF1'; c.font = 'bold 64px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, ten, 256, 66); var sp = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); sp.scale.set(1.9, 0.48, 1); sp.position.set(x, 0.2, 0.9); g.add(sp); return m; }
   var c1 = cot(gL1, 2.2, 0x29B6F6, 'gặp nhau'), c2 = cot(gL2, 3.8, 0xEF5350, 'bị cản'), c3 = cot(gTong, 5.6, 0xFFA726, 'tốc độ');
   tt.add(U.box(13.5, 0.08, 5, can(0x1E262E), [0.2, 0.4, 0]));
   var st = { t: null, s: 0, n: 0 };

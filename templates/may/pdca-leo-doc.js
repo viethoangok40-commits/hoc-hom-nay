@@ -4,11 +4,12 @@
    Giới hạn như bài: định tính, không trục thời gian hay đơn vị chất lượng; ba mức là của slide cô. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['pdca-leo-doc'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.1, roughness: 0.5 }, o || {})); }
   function sm(x) { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); }
   var gB1 = new T.Group(), gXe = new T.Group(), gB2 = new T.Group(), gB3 = new T.Group(), gChem = new T.Group(), tt = new T.Group(), i, k;
-  function nhan(chu, w, mau) { var cv = document.createElement('canvas'); cv.width = 1024; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = mau || '#ECEFF1'; c.font = 'bold 66px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(chu, 512, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 8, 1); return s; }
+  function nhan(chu, w, mau) { var cv = document.createElement('canvas'); cv.width = 1024; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = mau || '#ECEFF1'; c.font = 'bold 66px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, chu, 512, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 8, 1); return s; }
   var BAC = [{ x0: -6.2, x1: -2.6, y: 0.8, g: gB1, mau: 0x546E7A, chu: 'Hiện trạng' }, { x0: -1.2, x1: 2.0, y: 2.1, g: gB2, mau: 0x00897B, chu: 'Chuẩn quốc gia' }, { x0: 3.4, x1: 6.4, y: 3.4, g: gB3, mau: 0x43A047, chu: 'Chuẩn quốc tế' }];
   BAC.forEach(function (b) { var w = b.x1 - b.x0; b.g.add(U.box(w, b.y - 0.1, 2.4, can(b.mau), [(b.x0 + b.x1) / 2, (b.y - 0.1) / 2 + 0.1, 0])); var s = nhan(b.chu, 3.6); s.position.set((b.x0 + b.x1) / 2, 0.55, 1.35); b.g.add(s); });
   /* hai đoạn dốc */

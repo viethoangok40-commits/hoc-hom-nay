@@ -4,13 +4,14 @@
    Giới hạn như bài: định tính, không có số trên trục đứng, hình và vị trí đỉnh chỉ minh họa xu hướng, không so vị trí đỉnh giữa các đường. Bốn đường đặt ở bốn lớp trước sau để không đè nhau. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['ban-do-on-dinh-3d'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.1, roughness: 0.45 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
   var X0 = -5.5, X1 = 5.5, Y = 0.8, i, k;
   var gTruc = new T.Group(), gVS = new T.Group(), gEnz = new T.Group(), gMai = new T.Group(), gLip = new T.Group(), gChon = new T.Group(), tt = new T.Group();
   function X(a) { return X0 + (X1 - X0) * a; }
-  function nhan(t, w, mau) { var cv = document.createElement('canvas'); cv.width = 768; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = mau || '#ECEFF1'; c.font = 'bold 66px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(t, 384, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 6, 1); return s; }
+  function nhan(t, w, mau) { var cv = document.createElement('canvas'); cv.width = 768; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = mau || '#ECEFF1'; c.font = 'bold 66px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, t, 384, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 6, 1); return s; }
   gTruc.add(U.tube([X0, Y, 2.0], [X1 + 0.4, Y, 2.0], 0.05, can(0xECEFF1))); [0, 0.2, 0.4, 0.6, 0.8, 1].forEach(function (a) { gTruc.add(U.box(0.05, 0.22, 0.05, can(0xECEFF1), [X(a), Y, 2.0])); var s = nhan(String(a).replace('.', ','), 2.0); s.position.set(X(a), Y - 0.42, 2.2); gTruc.add(s); });
   var s1 = nhan('aw', 1.8, '#FFE082'); s1.position.set(X1 + 0.9, Y, 2.0); gTruc.add(s1);
   gTruc.add(U.box(0.05, 4.2, 4.0, mo(0xFFD54F, 0.16), [X(0.25), Y + 2.1, 0])); var s2 = nhan('M0', 1.8, '#FFE082'); s2.position.set(X(0.25), Y + 4.5, 0); gTruc.add(s2);

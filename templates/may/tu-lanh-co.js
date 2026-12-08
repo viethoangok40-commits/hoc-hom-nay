@@ -5,6 +5,7 @@
    Hạt là môi chất lạnh, màu và độ phát sáng chỉ để phân biệt lỏng, hơi và hai mức áp suất. Ống nối, đường chia, đế là vật trang trí. Không vẽ bên trong máy nén và van, không vẽ chất làm lạnh. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['tu-lanh-co'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   var ink = function (o) { return M.inox(Object.assign({ roughness: 0.25, side: T.DoubleSide }, o || {})); };
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.3, roughness: 0.45 }, o || {})); }
@@ -45,7 +46,7 @@
   for (var y = -1.9; y <= 2.4; y += 0.28) if (!((y > 0.7 && y < 2.0) || (y > -1.55 && y < -0.55))) tt.add(U.box(0.035, 0.16, 0.035, mDut, [0, y, -0.15]));
   function chu(t, x, yy) {
     var cv = document.createElement('canvas'); cv.width = 384; cv.height = 128; var g = cv.getContext('2d');
-    g.font = '600 46px "Be Vietnam Pro", system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#F2F6FA'; t.forEach(function (d, i) { g.fillText(d, 192, 36 + i * 58); });
+    g.font = '600 46px "Be Vietnam Pro", system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#F2F6FA'; t.forEach(function (d, i) { vuaChu(g, d, 192, 36 + i * 58); });
     var tx = new T.CanvasTexture(cv), sp = new T.Sprite(new T.SpriteMaterial({ map: tx, transparent: true, depthWrite: false })); sp.scale.set(1.5, 0.5, 1); sp.position.set(x, yy, 0); return sp;
   }
   tt.add(chu(['Khu vực', 'áp suất thấp'], -0.95, 0.1)); tt.add(chu(['Khu vực', 'áp suất cao'], 0.95, 0.1));
