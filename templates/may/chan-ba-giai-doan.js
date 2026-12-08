@@ -5,6 +5,7 @@
    đường nhiệt độ phía sau là định tính, không có trục số; độ dài các ngăn không phải tỉ lệ thời gian. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['chan-ba-giai-doan'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u, i, k;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.1, roughness: 0.5 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
@@ -47,7 +48,7 @@
   var cham = U.sphere(0.2, can(0xFFF176, { emissive: 0xFFD600, emissiveIntensity: 0.9 }), [0, 0, 0]); duong.add(cham);
   duong.add(U.tube([-5.2, 2.5, -1.35], [5.3, 2.5, -1.35], 0.03, mBang)); duong.add(U.tube([-5.2, 2.5, -1.35], [-5.2, 4.7, -1.35], 0.03, mBang));
   [X[1], X[2]].forEach(function (x) { for (k = 0; k < 9; k++) duong.add(U.box(0.035, 0.12, 0.035, mBang, [x, 2.62 + k * 0.25, -1.35])); });
-  function chu(t, x, y, z, w) { var cv = document.createElement('canvas'); cv.width = 512; cv.height = 96; var g = cv.getContext('2d'); g.font = '700 44px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 8; g.strokeStyle = 'rgba(5,8,20,.85)'; g.strokeText(t, 256, 50); g.fillStyle = '#fff'; g.fillText(t, 256, 50); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w * 96 / 512, 1); s.position.set(x, y, z); return s; }
+  function chu(t, x, y, z, w) { var cv = document.createElement('canvas'); cv.width = 512; cv.height = 96; var g = cv.getContext('2d'); g.font = '700 44px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 8; g.strokeStyle = 'rgba(5,8,20,.85)'; g.strokeText(t, 256, 50); g.fillStyle = '#fff'; vuaChu(g, t, 256, 50); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w * 96 / 512, 1); s.position.set(x, y, z); return s; }
   tt.add(chu('Nhiệt độ (định tính)', -3.9, 4.95, -1.35, 3.0));
   // hơi bốc trên hai ngăn nóng
   var hoi = []; for (i = 0; i < 14; i++) { var h = U.sphere(0.12, mo(0xFFFFFF, 0.16), [0, 0, 0]); h.castShadow = false; tt.add(h); hoi.push(h); }

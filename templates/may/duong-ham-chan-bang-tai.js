@@ -4,6 +4,7 @@
    Cách vẽ của album: vị trí các vùng theo mô tả; KHÔNG đặt tên công dụng cho vùng chưa có chú thích. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['duong-ham-chan-bang-tai'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.2, roughness: 0.4 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
@@ -20,7 +21,7 @@
   gOng.add(U.tube([-4.6, 0.75, 0.6], [4.6, 0.75, 0.6], 0.2, mKim)); [-3.7, -0.7, 2.0].forEach(function (x) { gOng.add(U.tube([x, 0.75, 0.6], [x, Y - 0.35, 0.6], 0.14, mKim)); });
   var khay = U.box(1.6, 0.14, 2.0, can(0x81C784), [6.7, 1.05, 0]); gRa.add(khay); var doc = U.box(1.1, 0.1, 1.8, mKim, [6.15, 1.55, 0]); doc.rotation.z = -0.75; gRa.add(doc);
   var nl = []; for (k = 0; k < 34; k++) { var s = U.sphere(0.19, can(0x7CB342), [0, 0, 0]); gNL.add(s); nl.push(s); }
-  function so(t, x, y, g) { var cv = document.createElement('canvas'); cv.width = 128; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = '#FFE082'; c.font = 'bold 90px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(t, 64, 68); var sp = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); sp.scale.set(0.8, 0.8, 1); sp.position.set(x, y, 1.35); g.add(sp); }
+  function so(t, x, y, g) { var cv = document.createElement('canvas'); cv.width = 128; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = '#FFE082'; c.font = 'bold 90px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, t, 64, 68); var sp = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); sp.scale.set(0.8, 0.8, 1); sp.position.set(x, y, 1.35); g.add(sp); }
   so('9', -5.9, 5.0, gNap); so('10', 6.8, 1.9, gRa); so('5', 4.9, 0.75, gOng);
   tt.add(U.box(15.5, 0.1, 4.6, can(0x1E262E), [0.4, 0.3, 0]));
   function capNhat(tg) {

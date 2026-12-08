@@ -3,6 +3,7 @@
    Cách vẽ của album (không phải số đo): nồi đun; số hạt chất khô giữ nguyên, mực nước hạ; thùng chứa bên phải cho thấy cùng lượng chất khô cần ít thùng hơn. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['co-dac-tang-nong-do'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.15, roughness: 0.45 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
@@ -19,7 +20,7 @@
   var thung = []; for (i = 0; i < 6; i++) { var t = new T.Mesh(new T.CylinderGeometry(0.5, 0.5, 1.15, 28), can(0x1E88E5)); t.position.set(2.4 + (i % 3) * 1.15, 0.9 + Math.floor(i / 3) * 1.22, 0); gThung.add(t); thung.push(t); var nap = new T.Mesh(new T.TorusGeometry(0.5, 0.05, 8, 28), mKim); nap.rotation.x = Math.PI / 2; nap.position.set(0, 0.55, 0); t.add(nap); }
   var cv = document.createElement('canvas'); cv.width = 768; cv.height = 128; var cx = cv.getContext('2d'), tex = new T.CanvasTexture(cv), cu = '';
   var nh = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, depthTest: false })); nh.scale.set(3.9, 0.65, 1); nh.position.set(2.7, 3.9, 0.2); gThung.add(nh);
-  function viet(s) { if (s === cu) return; cu = s; cx.clearRect(0, 0, 768, 128); cx.fillStyle = '#FFE082'; cx.font = 'bold 60px Segoe UI, Arial'; cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.fillText(s, 384, 66); tex.needsUpdate = true; }
+  function viet(s) { if (s === cu) return; cu = s; cx.clearRect(0, 0, 768, 128); cx.fillStyle = '#FFE082'; cx.font = 'bold 60px Segoe UI, Arial'; cx.textAlign = 'center'; cx.textBaseline = 'middle'; vuaChu(cx, s, 384, 66); tex.needsUpdate = true; }
   tt.add(U.box(11.5, 0.1, 5, can(0x1E262E), [0.2, 0.15, 0]));
   function capNhat(tg, e, val) {
     var bay = (val ? val.bay : 0) / 100, muc = H * (1 - 0.65 * bay);

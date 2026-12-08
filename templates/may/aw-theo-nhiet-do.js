@@ -4,6 +4,7 @@
    mức tăng, và aw là TỶ SỐ với áp suất hơi nước tinh khiết cùng nhiệt độ (Cảnh 2.1), nên số hạt hơi chỉ là hình ảnh, không đọc ra aw. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['aw-theo-nhiet-do'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.05, roughness: 0.45 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
@@ -20,7 +21,7 @@
   for (i = 0; i <= 10; i++) gNK.add(U.box(i % 5 ? 0.18 : 0.32, 0.03, 0.03, can(0xECEFF1), [XN + 0.42, 1.55 + i * 0.28, 0]));
   var cv = document.createElement('canvas'); cv.width = 640; cv.height = 128; var c = cv.getContext('2d'), tex = new T.CanvasTexture(cv), cu = '';
   var nh = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, depthTest: false })); nh.scale.set(3.6, 0.72, 1); nh.position.set(2.6, 5.35, 0.4); gNhan.add(nh);
-  function viet(s) { if (s === cu) return; cu = s; c.clearRect(0, 0, 640, 128); c.fillStyle = '#FFE082'; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(s, 320, 66); tex.needsUpdate = true; }
+  function viet(s) { if (s === cu) return; cu = s; c.clearRect(0, 0, 640, 128); c.fillStyle = '#FFE082'; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, s, 320, 66); tex.needsUpdate = true; }
   tt.add(U.box(11, 0.08, 5, can(0x1E262E), [0.3, 0.2, 0]));
   var st = { t: null, s: 0 };
   function capNhat(tg, e, val) {

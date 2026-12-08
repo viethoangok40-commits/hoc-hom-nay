@@ -4,6 +4,7 @@
    Cách vẽ của album: buồng đo kín có cốc mẫu, đầu cảm biến; thanh trượt độ lệch nhiệt; thanh khoảng bất định rộng đúng bằng ±0,05 × độ lệch (°C), quanh 0,91. Không vẽ chiều sai (bài không nêu). */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['may-do-aw-lech-nhiet'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.1, roughness: 0.45 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
@@ -20,7 +21,7 @@
   gCB.add(U.tube([XB, 3.95, 0], [XB, 3.05, 0], 0.22, mKim)); gCB.add(U.box(0.8, 0.32, 0.8, can(0x263238), [XB, 2.95, 0])); gCB.add(U.tube([XB, 3.95, 0], [XB, 4.5, 0], 0.07, mKim));
   /* thước 0,80–1,00 */
   var X0 = 0.1, X1 = 7.1, YT = 2.1; function X(a) { return X0 + (X1 - X0) * (a - 0.8) / 0.2; }
-  function nhan(w, t, mau, co) { var cv = document.createElement('canvas'); cv.width = 1024; cv.height = 128; var c = cv.getContext('2d'), tex = new T.CanvasTexture(cv), cu = ''; var s = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, depthTest: false })); s.scale.set(w, w / 8, 1); s.userData.viet = function (v) { if (v === cu) return; cu = v; c.clearRect(0, 0, 1024, 128); c.fillStyle = mau; c.font = 'bold ' + (co || 70) + 'px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(v, 512, 66); tex.needsUpdate = true; }; if (t) s.userData.viet(t); return s; }
+  function nhan(w, t, mau, co) { var cv = document.createElement('canvas'); cv.width = 1024; cv.height = 128; var c = cv.getContext('2d'), tex = new T.CanvasTexture(cv), cu = ''; var s = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, depthTest: false })); s.scale.set(w, w / 8, 1); s.userData.viet = function (v) { if (v === cu) return; cu = v; c.clearRect(0, 0, 1024, 128); c.fillStyle = mau; c.font = 'bold ' + (co || 70) + 'px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, v, 512, 66); tex.needsUpdate = true; }; if (t) s.userData.viet(t); return s; }
   gKhoang.add(U.box(X1 - X0 + 0.3, 0.2, 0.7, can(0x455A64), [(X0 + X1) / 2, YT, 0]));
   [0.8, 0.85, 0.9, 0.95, 1.0].forEach(function (a) { gKhoang.add(U.box(0.04, 0.45, 0.72, can(0xECEFF1), [X(a), YT + 0.05, 0])); var s = nhan(2.4, a.toFixed(2).replace('.', ','), '#ECEFF1', 84); s.position.set(X(a), YT - 0.65, 0.4); gKhoang.add(s); });
   gKhoang.add(U.box(0.09, 2.3, 0.75, can(0xFFB300, { emissive: 0xFF8F00, emissiveIntensity: 0.7 }), [X(0.93), YT + 1.15, 0])); var n93 = nhan(3.4, '0,93 C. botulinum', '#FFD54F'); n93.position.set(X(0.93) + 0.6, YT + 2.55, 0.3); gKhoang.add(n93);

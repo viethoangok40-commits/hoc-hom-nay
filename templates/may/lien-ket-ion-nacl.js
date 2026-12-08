@@ -3,13 +3,14 @@
    Cách vẽ của album (không phải số đo): chỉ vẽ lớp ngoài cùng, dạng vành electron quay; bán kính, khoảng cách, đường bay của electron và mẩu tinh thể 3×3×3 là minh họa. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['lien-ket-ion-nacl'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u, PI = U.PI;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.15, roughness: 0.28 }, o || {})); }
   var mNa = can(0x9B6BF2, { emissive: 0x3B1A8F, emissiveIntensity: 0.35 }), mCl = can(0x3FC46A, { emissive: 0x0F5A24, emissiveIntensity: 0.35 });
   var mE = can(0xFFD23F, { emissive: 0xFFA000, emissiveIntensity: 1.0 }), mV = can(0x9FB6D6, { transparent: true, opacity: 0.5 });
   var XNa = -2.35, XCl = 2.35, RV = 1.25, i;
   function nguyenTu(mat, r) { var g = new T.Group(); g.add(U.sphere(r, mat, [0, 0, 0])); var v = new T.Group(); [0, PI / 2.6, -PI / 2.6].forEach(function (a, k) { var t = U.torus(RV, k ? 0.008 : 0.022, mV, [0, 0, 0], 'z'); t.rotation.x = a; v.add(t); }); var vo = U.sphere(RV, M.nuoc(0x86B8FF, 0.06), [0, 0, 0]); vo.castShadow = false; v.add(vo); g.add(v); return g; }
-  function dau(t) { var cv = document.createElement('canvas'); cv.width = 256; cv.height = 112; var g = cv.getContext('2d'); g.font = '800 68px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 9; g.strokeStyle = 'rgba(5,8,20,.85)'; g.strokeText(t, 128, 58); g.fillStyle = '#fff'; g.fillText(t, 128, 58); var tx = new T.CanvasTexture(cv), sp = new T.Sprite(new T.SpriteMaterial({ map: tx, transparent: true, depthTest: false })); sp.scale.set(1.05, 0.46, 1); return sp; }
+  function dau(t) { var cv = document.createElement('canvas'); cv.width = 256; cv.height = 112; var g = cv.getContext('2d'); g.font = '800 68px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 9; g.strokeStyle = 'rgba(5,8,20,.85)'; g.strokeText(t, 128, 58); g.fillStyle = '#fff'; vuaChu(g, t, 128, 58); var tx = new T.CanvasTexture(cv), sp = new T.Sprite(new T.SpriteMaterial({ map: tx, transparent: true, depthTest: false })); sp.scale.set(1.05, 0.46, 1); return sp; }
   var na = new T.Group(), cl = new T.Group(), naN = nguyenTu(mNa, 0.5), clN = nguyenTu(mCl, 0.68); na.add(naN); cl.add(clN);
   var tNa = [dau('Na'), dau('Na⁺')], tCl = [dau('Cl'), dau('Cl⁻')]; tNa.forEach(function (s) { naN.add(s); }); tCl.forEach(function (s) { clN.add(s); });
   var eCl = []; for (i = 0; i < 7; i++) { var e = U.sphere(0.13, mE, [0, 0, 0]); clN.add(e); eCl.push(e); }

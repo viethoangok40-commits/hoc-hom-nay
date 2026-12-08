@@ -3,10 +3,11 @@
    Cách vẽ của album (không phải số đo): quả cầu và que; mạch uốn từ thẳng sang vòng phẳng (không vẽ cấu dạng ghế); không vẽ H và các OH ở C2, C3, C4; độ dài liên kết, góc và đường chuyển động là minh họa. Thanh trượt chỉ để xem dạng α hoặc β. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['glucose-dong-vong'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u, PI = U.PI;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.15, roughness: 0.3 }, o || {})); }
   var mC = can(0x7C8796), mC1 = can(0xFF8A3D, { emissive: 0x8A3A00, emissiveIntensity: 0.45 }), mO = can(0xE5484D), mO5 = can(0xFF5C93, { emissive: 0x7A0F3A, emissiveIntensity: 0.5 }), mQ = can(0xC4CCD6), mNet = can(0xFFD23F, { emissive: 0xFFA000, emissiveIntensity: 0.9 });
-  function nhan(t) { var cv = document.createElement('canvas'); cv.width = 160; cv.height = 96; var g = cv.getContext('2d'); g.font = '800 56px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 8; g.strokeStyle = 'rgba(5,8,20,.9)'; g.strokeText(t, 80, 50); g.fillStyle = '#fff'; g.fillText(t, 80, 50); var sp = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); sp.scale.set(0.62, 0.37, 1); return sp; }
+  function nhan(t) { var cv = document.createElement('canvas'); cv.width = 160; cv.height = 96; var g = cv.getContext('2d'); g.font = '800 56px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 8; g.strokeStyle = 'rgba(5,8,20,.9)'; g.strokeText(t, 80, 50); g.fillStyle = '#fff'; vuaChu(g, t, 80, 50); var sp = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); sp.scale.set(0.62, 0.37, 1); return sp; }
   var V = function (a) { return new T.Vector3(a[0], a[1], a[2]); };
   // vị trí mạch hở (zigzag nằm ngang) và vị trí vòng (lục giác trong mặt phẳng nghiêng x–z): thứ tự C1..C6, O5
   var HO = [[-3.5, 0.15, 0], [-2.3, -0.35, 0], [-1.1, 0.15, 0], [0.1, -0.35, 0], [1.3, 0.15, 0], [2.5, -0.35, 0]];

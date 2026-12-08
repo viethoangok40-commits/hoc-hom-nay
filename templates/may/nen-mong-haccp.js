@@ -3,12 +3,13 @@
    Cách vẽ của album: công trình xây từng phần: móng đất, hai khối nền GMP và SSOP, khối HACCP. Thanh trượt "rút nền" cho thấy vì sao không bỏ nền được (hình ảnh minh họa, không phải phát biểu của slide). */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['nen-mong-haccp'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.1, roughness: 0.6 }, o || {})); }
   function sm(x) { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); }
   var i, k;
   var gNen = new T.Group(), gGMP = new T.Group(), gSSOP = new T.Group(), gHACCP = new T.Group(), tt = new T.Group();
-  function nhan(t, w) { var cv = document.createElement('canvas'); cv.width = 768; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = '#FFFFFF'; c.font = 'bold 74px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(t, 384, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 6, 1); return s; }
+  function nhan(t, w) { var cv = document.createElement('canvas'); cv.width = 768; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = '#FFFFFF'; c.font = 'bold 74px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, t, 384, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 6, 1); return s; }
   gNen.add(U.box(9.6, 0.6, 4.2, can(0x6D4C41), [0, 0.5, 0])); var sp = nhan('PRP: chương trình tiên quyết', 6.4); sp.position.set(0, 0.62, 2.35); gNen.add(sp);
   function khoi(g, x, mau, ten) {
     var n = new T.Group(); n.position.x = x;

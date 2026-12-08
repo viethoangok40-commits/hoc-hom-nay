@@ -3,13 +3,14 @@
    Giới hạn như bài: slide không có mặt bằng, không nêu cách ngăn hay đường đi của người, không khí; tường và cửa chuyển là cách vẽ của album. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['xuong-mot-chieu'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.1, roughness: 0.55 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
   var mKim = can(0x90A4AE, { metalness: 0.75, roughness: 0.3 }), mDo = can(0xEF5350, { emissive: 0xB71C1C, emissiveIntensity: 0.65 }), mXanh = can(0x66BB6A, { emissive: 0x2E7D32, emissiveIntensity: 0.6 });
   var i, k;
   var gBan = new T.Group(), gSach = new T.Group(), gTuong = new T.Group(), gSP = new T.Group(), gNguoc = new T.Group(), tt = new T.Group();
-  function nhan(t, w, mau) { var cv = document.createElement('canvas'); cv.width = 768; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = mau; c.font = 'bold 66px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(t, 384, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 6, 1); return s; }
+  function nhan(t, w, mau) { var cv = document.createElement('canvas'); cv.width = 768; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = mau; c.font = 'bold 66px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, t, 384, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 6, 1); return s; }
   gBan.add(U.box(6.4, 0.2, 5.6, can(0x8D6E63), [-3.4, 0.35, 0])); gSach.add(U.box(6.4, 0.2, 5.6, can(0xB0D7E8), [3.4, 0.35, 0]));
   gBan.add(U.box(6.4, 2.4, 0.12, mo(0xA1887F, 0.4), [-3.4, 1.65, -2.8])); gSach.add(U.box(6.4, 2.4, 0.12, mo(0x81D4FA, 0.3), [3.4, 1.65, -2.8]));
   var s1 = nhan('vùng bẩn: nguyên liệu thô', 5.6, '#FFCCBC'); s1.position.set(-2.6, 3.35, -2.6); gBan.add(s1);

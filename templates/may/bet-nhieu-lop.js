@@ -5,6 +5,7 @@
    Cách vẽ của album (không phải số đo): lưới 7×5 vị trí; thanh trượt aw; số phân tử tăng theo dạng công thức BET với C = 10 (CHỌN ĐỂ VẼ, không phải số của thực phẩm nào); vượt vùng khớp thì có cảnh báo. */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['bet-nhieu-lop'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.05, roughness: 0.45 }, o || {})); }
   var LOP = [can(0x1565C0, { emissive: 0x0D47A1, emissiveIntensity: 0.5 }), can(0x1E88E5, { emissive: 0x1565C0, emissiveIntensity: 0.45 }), can(0x42A5F5, { emissive: 0x1E88E5, emissiveIntensity: 0.4 }), can(0x81D4FA, { emissive: 0x29B6F6, emissiveIntensity: 0.4 }), can(0xB3E5FC, { emissive: 0x4FC3F7, emissiveIntensity: 0.4 }), can(0xE1F5FE, { emissive: 0x81D4FA, emissiveIntensity: 0.4 })];
@@ -16,7 +17,7 @@
   var hoi = []; for (k = 0; k < 40; k++) { var h = U.sphere(0.12, LOP[3], [0, 0, 0]); gHoi.add(h); hoi.push(h); }
   var cv = document.createElement('canvas'); cv.width = 1280; cv.height = 128; var c = cv.getContext('2d'), tex = new T.CanvasTexture(cv), cu = '';
   var nh = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, depthTest: false })); nh.scale.set(6.0, 0.6, 1); nh.position.set(0.6, 5.7, 0); gNhan.add(nh);
-  function viet(s, m) { if (s === cu) return; cu = s; c.clearRect(0, 0, 1280, 128); c.fillStyle = m; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(s, 640, 66); tex.needsUpdate = true; }
+  function viet(s, m) { if (s === cu) return; cu = s; c.clearRect(0, 0, 1280, 128); c.fillStyle = m; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, s, 640, 66); tex.needsUpdate = true; }
   tt.add(U.box(10, 0.08, 7, can(0x1E262E), [0, 0.2, 0]));
   /* BET: tỷ lệ vị trí còn trống và phân bố chiều cao cột */
   function capNhat(tg, e, val) {

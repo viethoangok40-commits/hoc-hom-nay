@@ -5,6 +5,7 @@
    khoảng "3–6 lần"). */
 (window.HHN_MAY_LIB = window.HHN_MAY_LIB || {})['hai-cach-lam-cung-aw'] = function (T, ctx) {
   'use strict';
+  function vuaChu(c, t, x, y) { var f = c.font, m = /(\d+)px/.exec(f), s = m ? +m[1] : 0, cw = c.canvas.width, W = c.textAlign === 'center' ? 2 * Math.min(x, cw - x) - 20 : (c.textAlign === 'right' || c.textAlign === 'end' ? x - 8 : cw - x - 8); while (s > 36 && c.measureText(t).width > W) { s -= 2; c.font = f.replace(/\d+px/, s + 'px'); } c.fillText(t, x, y, W); c.font = f; }
   var M = ctx.mat, U = ctx.u;
   function can(x, o) { return M.son(x, Object.assign({ metalness: 0.05, roughness: 0.5 }, o || {})); }
   function mo(x, op) { return can(x, { transparent: true, opacity: op, depthWrite: false, side: T.DoubleSide }); }
@@ -12,7 +13,7 @@
   var mH = can(0x4FC3F7, { emissive: 0x0277BD, emissiveIntensity: 0.6 }), mAm = can(0xCE93D8, { emissive: 0x6A1B9A, emissiveIntensity: 0.35 }), mKim = can(0x90A4AE, { metalness: 0.75, roughness: 0.3 }), mXT = can(0xFFEB3B, { emissive: 0xFBC02D, emissiveIntensity: 0.85 });
   var i, k, XP = 3.2, ZG = -2.1, ZH = 2.1;
   var gGH = new T.Group(), gHP = new T.Group(), gPG = new T.Group(), gPH = new T.Group(), gBeo = new T.Group(), tt = new T.Group();
-  function nhan(t, w, mau) { var cv = document.createElement('canvas'); cv.width = 1024; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = mau; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(t, 512, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 8, 1); return s; }
+  function nhan(t, w, mau) { var cv = document.createElement('canvas'); cv.width = 1024; cv.height = 128; var c = cv.getContext('2d'); c.fillStyle = mau; c.font = 'bold 62px Segoe UI, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; vuaChu(c, t, 512, 66); var s = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthTest: false })); s.scale.set(w, w / 8, 1); return s; }
   [ZG, ZH].forEach(function (z) { tt.add(U.box(9.6, 0.16, 2.3, can(0x37474F), [-1.4, 0.5, z])); });
   /* hàng sau: phối chất giữ ẩm */
   var boon = new T.Mesh(new T.CylinderGeometry(1.1, 0.9, 1.5, 36, 1, true), mo(0xCFE8F5, 0.22)); boon.position.set(-4.3, 1.45, ZG); gGH.add(boon);
