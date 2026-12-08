@@ -3545,5 +3545,74 @@
   ],
   "nguon": "- nguồn: Teng và cộng sự (D014), tinh bột gạo gia nhiệt 60–76 °C (qua Cảnh 4.3); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Mô hình minh họa, không phải số đo: kích thước, số lượng và vị trí là cách vẽ của album. Chỉ vẽ chiều hướng: hồ hóa càng nhiều, tinh thể càng ít, RDS càng cao, SDS và RS giảm; các tương quan (r = −0,954 với độ tinh thể, −0,992 với ΔH, 0,936 với To) chỉ là tương quan trên sáu điểm, chưa phải chứng minh nhân quả. Không có giá trị phần trăm từng thanh."
+ },
+ {
+  "them": {
+   "bai": "D009",
+   "canh": "1.3"
+  },
+  "moi": "cung-aw-khac-emc",
+  "nhin": "bấm Chạy: hai mẫu trong cùng một bình kín ở aw 0,70 hút hơi nước tới cân bằng; cột nước của bơ đậu phộng dừng ở 15, của sữa bột dừng ở 8",
+  "boPhan": [
+   "- bộ phận: Bình kín | mã: binh | chức năng: Hai mẫu cùng ở một không khí nên cùng đi tới aw 0,70. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đồng hồ aw | mã: amke | chức năng: Chỉ aw 0,70 chung cho cả hai mẫu. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bơ đậu phộng | mã: bo | chức năng: Ở aw 0,70 có độ ẩm 15% (FDA, 1984). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Sữa bột | mã: sua | chức năng: Ở aw 0,70 có độ ẩm 8% (FDA, 1984). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lượng nước của bơ đậu phộng | mã: ongbo | chức năng: Cột dâng tới 15. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lượng nước của sữa bột | mã: ongsua | chức năng: Cột dâng tới 8. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hơi nước trong bình | mã: hoi | chức năng: Mẫu hút hơi nước cho tới khi cân bằng. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Hai thực phẩm cùng ở không khí aw 0,70. | vì sao: Bài (FDA, 1984).",
+   "- bước: 2 | chữ: Mỗi mẫu hút nước tới cân bằng. | vì sao: Mỗi điểm của đường đẳng nhiệt là một trạng thái cân bằng (Cảnh 1.1).",
+   "- bước: 3 | chữ: Cùng aw 0,70: bơ đậu phộng 15%, sữa bột 8%, nên không dùng đường của sản phẩm này cho sản phẩm khác. | vì sao: Bài (FDA, 1984)."
+  ],
+  "nguon": "- nguồn: FDA (1984), qua Cảnh 1.3 của bài; mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Tỉ lệ chiều cao hai cột đúng 15:8; tốc độ hút nước, số phân tử hơi và hình dạng mẫu là cách vẽ, không phải động học thật. Bài không ghi nhiệt độ của hai số này."
+ },
+ {
+  "them": {
+   "bai": "D009",
+   "canh": "3.2"
+  },
+  "moi": "gab-them-k",
+  "nhin": "kéo aw và K: bên trái cột phân tử theo BET, bên phải theo GAB; ở aw cao BET chồng lớp vút lên sớm, kéo K về 1 thì hai bên như nhau",
+  "boPhan": [
+   "- bộ phận: Bề mặt hấp phụ | mã: bemat | chức năng: Cùng một bề mặt, cùng m0 và C cho cả hai mô hình. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lớp thứ nhất (m0) | mã: lop1 | chức năng: Nước vừa phủ kín một lớp ứng với m0. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lớp trên theo BET | mã: bet | chức năng: BET là trường hợp K = 1 của GAB. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Lớp trên theo GAB | mã: gab | chức năng: Từ lớp thứ hai trở đi ở một trạng thái giống nhau nhưng khác nước lỏng (Pantuso và cs., 2019). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hai đường m/m0 theo aw | mã: dothi | chức năng: Tính từ hai công thức của bài với C = 10. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Lớp thứ nhất như nhau ở cả hai mô hình. | vì sao: Cả hai có cùng m0 và C (phương trình 3 và 4, Giannakourou và cs., 2026).",
+   "- bước: 2 | chữ: GAB thêm K cho các lớp từ thứ hai trở đi. | vì sao: Pantuso và cs. (2019).",
+   "- bước: 3 | chữ: GAB dùng tới aw 0,8–0,9; K = 1 thì trở về BET. | vì sao: Pantuso và cs. (2019); bài."
+  ],
+  "nguon": "- nguồn: Pantuso và cs. (2019); Giannakourou và cs. (2026), phương trình 3 và 4 (qua Cảnh 3.1–3.2 của bài); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: C = 10 và K = 0,8 lấy từ ví dụ giả định của bài (Cảnh 4.2), không phải số của thực phẩm nào. Số lớp trung bình tính đúng theo công thức; cách xếp phân tử vào từng cột là cách vẽ. Màu khác nhau chỉ để phân biệt giả thiết, không phải hình thật của nước."
+ },
+ {
+  "them": {
+   "bai": "D009",
+   "canh": "4.2"
+  },
+  "moi": "gab-du-doan-kho",
+  "nhin": "kéo aw trong gói từ 0,50 lên 0,70: màn số M và cột nước đi từ vạch 8,7 g lên vạch 12,6 g trên 100 g chất khô",
+  "boPhan": [
+   "- bộ phận: Kho 70% RH | mã: kho | chức năng: Không khí kho 70% RH (đề bài). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Bao bì | mã: goi | chức năng: Làm aw bên trong chỉ đạt 0,50 (đề bài). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mẫu trong gói | mã: mau | chức năng: Độ ẩm cân bằng theo GAB với M0 = 0,06; C = 10; K = 0,8. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Màn số M | mã: can | chức năng: M tính theo công thức GAB ở aw đang chọn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cột nước trên 100 g chất khô | mã: cot | chức năng: 8,7 g ở aw 0,50 và 12,6 g ở aw 0,70. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Hơi nước qua bao bì | mã: hoi | chức năng: Khi aw trong gói dâng lên phía RH kho, mẫu hút thêm nước. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Bao bì giữ aw 0,50: M ≈ 0,087 g/g. | vì sao: Ví dụ giải Cảnh 4.2.",
+   "- bước: 2 | chữ: aw lên 0,70: M ≈ 0,126 g/g. | vì sao: Ô bỏ trống của Cảnh 4.2.",
+   "- bước: 3 | chữ: Hút thêm 0,039 g/g, tức 3,9 g trên 100 g chất khô. | vì sao: Ô tự làm của Cảnh 4.2."
+  ],
+  "nguon": "- nguồn: Ví dụ giải Cảnh 4.2 của bài (số giả định); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Số liệu là đề bài giả định, không phải thí nghiệm thật. Kho, gói, cân và độ phồng của mẫu là hình minh họa; chỉ số trên màn và chiều cao cột nước tính theo công thức."
  }
 ]
