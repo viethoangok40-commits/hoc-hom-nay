@@ -3614,5 +3614,71 @@
   ],
   "nguon": "- nguồn: Ví dụ giải Cảnh 4.2 của bài (số giả định); mô hình 3D tự dựng",
   "gioiHan": "- giới hạn: Số liệu là đề bài giả định, không phải thí nghiệm thật. Kho, gói, cân và độ phồng của mẫu là hình minh họa; chỉ số trên màn và chiều cao cột nước tính theo công thức."
+ },
+ {
+  "them": {
+   "bai": "D010",
+   "canh": "2.3"
+  },
+  "moi": "thanh-aw-danh-doi",
+  "nhin": "bấm Chạy: ở aw 0,68 hai đồng hồ chỉ vùng nhanh và thanh uốn dẻo; hạ aw gần M0 thì kim về vùng chậm nhưng thanh gãy giòn; cuối cùng cân đòn đặt hạn dùng và kết cấu lên hai đĩa",
+  "boPhan": [
+   "- bộ phận: Thanh aw 0,68 | mã: thanh | chức năng: Chứa đường khử, protein và hạt (lipid không bão hòa); aw 0,68 là vùng ẩm trung bình. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tốc độ oxy hóa lipid và Maillard | mã: dongho | chức năng: Ở aw 0,68 cả hai ở vùng nhanh; hạ gần M0 thì cả hai chậm. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Thử uốn thanh | mã: ep | chức năng: Cho thấy thanh còn dẻo hay đã giòn. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cân hạn dùng – kết cấu | mã: can | chức năng: Chọn aw đích là bài toán đánh đổi giữa hạn dùng và kết cấu. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: aw 0,68: oxy hóa lipid và Maillard đều ở vùng nhanh. | vì sao: Cảnh 2.1 của bài.",
+   "- bước: 2 | chữ: Hạ aw gần vùng M0: cả hai phản ứng chậm, nhưng sản phẩm giòn hơn và mất độ dẻo. | vì sao: Ví dụ giải Cảnh 2.3, bước 2 (D009).",
+   "- bước: 3 | chữ: Quyết định dựa trên cả kết cấu lẫn hạn dùng; cần đo hạn dùng thật. | vì sao: Bản đồ ổn định là định tính nên không cho con số hạn dùng (Cảnh 2.3)."
+  ],
+  "nguon": "- nguồn: Ví dụ giải Cảnh 2.3 của bài; bản đồ ổn định theo Labuza (1971) qua Cảnh 2.1; mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Hai đồng hồ chỉ nhanh/chậm định tính, không có số tốc độ. Bài không ghi tốc độ ở aw cụ thể nào; độ uốn, vết nứt, màu nâu và cân đòn là cách vẽ của album, không phải phép đo kết cấu."
+ },
+ {
+  "them": {
+   "bai": "D010",
+   "canh": "5.1"
+  },
+  "moi": "thanh-protein-37do",
+  "nhin": "bấm Chạy: ba thanh vào túi, tủ ủ lên 37 °C, chấm vàng chạy trên ray 42 ngày và ở mỗi mốc 7, 14, 20, 42 lấy mẫu sang bàn đo; cuối cùng năm nhóm phép đo sáng lần lượt",
+  "boPhan": [
+   "- bộ phận: Ba thanh protein | mã: thanh | chức năng: Thanh đậu Hà Lan, whey và gạo. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Túi Ziploc | mã: tui | chức năng: Mỗi thanh được bảo quản trong túi Ziploc. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Tủ ủ 37 °C | mã: tu | chức năng: Giữ 37 °C để làm già nhanh (bảo quản tăng tốc). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Mốc kiểm tra | mã: ngay | chức năng: Kiểm tra ở 7, 14, 20 và 42 ngày. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Các phép đo | mã: do | chức năng: Oxy hóa protein (huỳnh quang tryptophan, nhóm sulfhydryl tự do, carbonyl), oxy hóa lipid (peroxide, TBARS), glycation do Maillard (khối phổ), kết tụ protein và vi cấu trúc. | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Ba thanh protein: đậu Hà Lan, whey, gạo. | vì sao: Dietrich và cs. (2025), qua Cảnh 5.1.",
+   "- bước: 2 | chữ: Bảo quản trong túi Ziploc ở 37 °C để làm già nhanh. | vì sao: Cảnh 5.1: bảo quản tăng tốc, không phải điều kiện kho thường.",
+   "- bước: 3 | chữ: Kiểm tra ở 7, 14, 20 và 42 ngày. | vì sao: Cảnh 5.1.",
+   "- bước: 4 | chữ: Đo oxy hóa protein, oxy hóa lipid, glycation do Maillard, kết tụ protein và vi cấu trúc. | vì sao: Cảnh 5.1."
+  ],
+  "nguon": "- nguồn: Dietrich và cs. (2025), J Food Sci 90(1):e17657, đọc qua PMC11743340 (qua Cảnh 5.1 của bài); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Tủ ủ, túi, kệ, ray thời gian và các khối máy đo là cách vẽ của album, không phải thiết bị của nghiên cứu. Bài không ghi độ ẩm không khí, cỡ thanh hay số mẫu mỗi lần lấy."
+ },
+ {
+  "them": {
+   "bai": "D010",
+   "canh": "5.2"
+  },
+  "moi": "thanh-protein-6-tuan",
+  "nhin": "bấm Chạy: máy ép nhấn lên ba thanh và cột đỏ dâng theo độ cứng; rồi cột đổi lần lượt sang mất nhóm SH, glycation và mất ẩm, có giọt nước thoát khỏi thanh",
+  "boPhan": [
+   "- bộ phận: Ba thanh protein | mã: thanh | chức năng: Đậu Hà Lan, whey và gạo, bảo quản 42 ngày ở 37 °C. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Đo độ cứng | mã: ep | chức năng: Độ cứng tăng 7,2 lần (đậu Hà Lan), 5,4 lần (whey), 4,4 lần (gạo). | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Cột số theo chỉ tiêu | mã: cot | chức năng: Mỗi chỉ tiêu một thang; chiều cao tỉ lệ với số của bài. | vì sao ở đó: Cần kiểm tra",
+   "- bộ phận: Ẩm thoát ra | mã: nuoc | chức năng: Mất ẩm khoảng 22% (đậu Hà Lan), 33% (whey), 12% (gạo không dầu). | vì sao ở đó: Cần kiểm tra"
+  ],
+  "buoc": [
+   "- bước: 1 | chữ: Độ cứng tăng 7,2 lần (đậu Hà Lan), 5,4 lần (whey), 4,4 lần (gạo). | vì sao: Dietrich và cs. (2025), qua Cảnh 5.2.",
+   "- bước: 2 | chữ: Nhóm sulfhydryl tự do mất 57% (đậu Hà Lan) và 44% (whey); thanh gạo oxy hóa tối thiểu. | vì sao: Cảnh 5.2.",
+   "- bước: 3 | chữ: Glycation do Maillard 6,9% (đậu Hà Lan), 7,7% (whey), 2,1% (gạo). | vì sao: Cảnh 5.2; whey nhiều lysine dễ phản ứng Maillard.",
+   "- bước: 4 | chữ: Sau 42 ngày mất ẩm khoảng 22% (đậu Hà Lan), 33% (whey), 12% (gạo không dầu); aw thanh whey cũng giảm. | vì sao: Cảnh 5.2: aw giảm mà thanh vẫn cứng lên."
+  ],
+  "nguon": "- nguồn: Dietrich và cs. (2025), J Food Sci 90(1):e17657, đọc qua PMC11743340 (qua Cảnh 5.2 của bài); mô hình 3D tự dựng",
+  "gioiHan": "- giới hạn: Mỗi chỉ tiêu dùng một thang riêng nên không so chiều cao cột giữa hai chỉ tiêu. Thanh gạo: bài chỉ ghi oxy hóa tối thiểu, không có số, nên cột để mờ và thấp. Máy ép, màu nâu và số giọt nước là cách vẽ của album. Đây là tương quan trong một thí nghiệm tăng tốc với ba công thức, chưa tách riêng từng cơ chế."
  }
 ]
