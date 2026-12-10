@@ -23,7 +23,7 @@
 
 ## Chương 1 – Thuật ngữ cơ bản của ISO 22000 theo slide
 
-[HỎI TRƯỚC: Một công ty chỉ sản xuất hộp nhựa đựng thức ăn, không làm ra món ăn nào. Theo định nghĩa trên slide, công ty này có nằm trong chuỗi thực phẩm không? | đáp: Có. | vì sao: Chú thích 2 của định nghĩa chuỗi thực phẩm trên slide nói chuỗi bao gồm cả việc sản xuất các nguyên liệu tiếp xúc với thực phẩm (Cảnh 1.3).]
+[HỎI TRƯỚC: Một công ty chỉ sản xuất hộp nhựa đựng thức ăn, không làm ra món ăn nào. Theo định nghĩa, công ty này có nằm trong chuỗi thực phẩm không? | đáp: Có. | vì sao: Chú thích 2 của định nghĩa chuỗi thực phẩm trên slide nói chuỗi bao gồm cả việc sản xuất các nguyên liệu tiếp xúc với thực phẩm (Cảnh 1.3).]
 
 ### Cảnh 1.1 – Quá trình là tập hợp hoạt động biến đầu vào thành đầu ra, còn hệ thống quản lý là tập hợp yếu tố để đặt chính sách, mục tiêu và các quá trình đạt mục tiêu đó
 
@@ -73,10 +73,10 @@
 - Tự làm: Công ty diệt côn trùng mà nhà máy bánh thuê theo hợp đồng có thuộc chuỗi thực phẩm không? Vì sao? | đáp: Có, theo chú thích 3 vì đây là nhà cung cấp dịch vụ cho cơ sở thực phẩm (cách đọc của album, cần đối chiếu bài giảng).
 [/VÍ DỤ GIẢI]
 
-[TỰ GIẢI THÍCH: Hãy tự nói vì sao định nghĩa an toàn thực phẩm trên slide phải có cụm "đúng mục đích sử dụng dự kiến". | đáp: Nhiều thực phẩm chỉ an toàn khi được dùng đúng cách mà nhà sản xuất định sẵn, ví dụ thịt sống phải nấu chín. Nếu bỏ cụm này thì thịt sống, trứng sống hay bột mì đều bị coi là không an toàn vì ăn sống có thể gây bệnh. Vì vậy slide gắn an toàn với mục đích sử dụng dự kiến. Hệ quả là nhà sản xuất phải xác định và ghi rõ mục đích sử dụng, ví dụ bằng hướng dẫn nấu trên nhãn, trước khi phân tích mối nguy.]
+[TỰ GIẢI THÍCH: Hãy tự nói vì sao định nghĩa an toàn thực phẩm phải có cụm "đúng mục đích sử dụng dự kiến". | đáp: Nhiều thực phẩm chỉ an toàn khi được dùng đúng cách mà nhà sản xuất định sẵn, ví dụ thịt sống phải nấu chín. Nếu bỏ cụm này thì thịt sống, trứng sống hay bột mì đều bị coi là không an toàn vì ăn sống có thể gây bệnh. Vì vậy slide gắn an toàn với mục đích sử dụng dự kiến. Hệ quả là nhà sản xuất phải xác định và ghi rõ mục đích sử dụng, ví dụ bằng hướng dẫn nấu trên nhãn, trước khi phân tích mối nguy.]
 
 [QUIZ]
-1. Theo slide, quá trình là gì?
+1. Quá trình là gì?
   - A) Một chiếc máy trong dây chuyền
   - B) Tập hợp các hoạt động có liên quan hoặc tương tác lẫn nhau chuyển đổi đầu vào thành đầu ra
   - C) Văn bản hướng dẫn công việc
@@ -90,14 +90,14 @@
   - D) Ca 2 hiệu quả hơn
   - đáp: B
   - vì sao: Hiệu lực xét có đạt kết quả mong đợi và cả hai đều đạt. Hiệu quả xét kết quả so với nguồn lực nên ca 1 hơn; sai A: hiệu lực không xét nguồn lực; sai C: nguồn lực khác nhau nên hiệu quả khác nhau; sai D: ca 2 tốn nhiều giờ công hơn nên kém hiệu quả hơn.
-3. Theo các chú thích của slide, đối tượng nào KHÔNG được nêu là một phần của chuỗi thực phẩm?
+3. Theo các chú thích, đối tượng nào KHÔNG được nêu là một phần của chuỗi thực phẩm?
   - A) Sản xuất thức ăn cho vật nuôi không dùng làm thực phẩm
   - B) Sản xuất nguyên liệu tiếp xúc với thực phẩm
   - C) Nhà cung cấp dịch vụ
   - D) Công ty sản xuất xi măng xây dựng
   - đáp: D
   - vì sao: Xi măng không tiếp xúc thực phẩm và không phải thức ăn hay dịch vụ cho cơ sở thực phẩm; sai A: chú thích 1 nêu rõ; sai B: chú thích 2 nêu rõ; sai C: chú thích 3 nêu rõ.
-4. An toàn thực phẩm theo slide được đánh giá trong điều kiện nào?
+4. An toàn thực phẩm được đánh giá trong điều kiện nào?
   - A) Khi thực phẩm được chế biến hoặc tiêu thụ đúng mục đích sử dụng dự kiến
   - B) Trong mọi cách sử dụng, kể cả sai hướng dẫn
   - C) Chỉ khi thực phẩm còn trong nhà máy
@@ -113,7 +113,7 @@
 
 ## Chương 2 – PRP, OPRP và CCP theo định nghĩa và bảng phân biệt trên slide
 
-[HỎI TRƯỚC: Bảng "Sự khác biệt nổi bật giữa OPRP, PRP và CCP" trên slide so sánh ba loại biện pháp theo mấy tiêu chí? | đáp: Ba tiêu chí. | vì sao: Bảng có ba hàng: loại biện pháp kiểm soát (phạm vi), liên quan đến các mối nguy, và tiêu chí (Cảnh 2.4).]
+[HỎI TRƯỚC: Lịch vệ sinh sàn nhà xưởng và bước thanh trùng sữa đều giúp thực phẩm an toàn. Theo bạn, hai biện pháp này khác nhau ở điểm nào? | đáp: Vệ sinh sàn là nền chung không nhắm mối nguy riêng (PRP); thanh trùng nhắm vi khuẩn gây bệnh và có giới hạn nhiệt độ – thời gian đo được (CCP). | vì sao: PRP, OPRP và CCP khác nhau ở ba điểm: phạm vi, có gắn với mối nguy cụ thể không, và được theo dõi bằng loại tiêu chí nào (Cảnh 2.4).]
 
 ### Cảnh 2.1 – PRP là điều kiện và hoạt động cơ bản để duy trì an toàn thực phẩm trong tổ chức và toàn chuỗi, không gắn với mối nguy cụ thể nào và không có tiêu chí
 
@@ -155,31 +155,31 @@
 - Tự làm: Chương trình đặt bẫy chuột quanh kho là PRP, OPRP hay CCP? | đáp: PRP, vì kiểm soát sinh vật gây hại là một nhánh của TCVN ISO/TS 22002-1 trên slide, tạo môi trường chung và không có tiêu chí cho một mối nguy riêng.
 [/VÍ DỤ GIẢI]
 
-[TỰ GIẢI THÍCH: Hãy tự nói vì sao OPRP giống CCP ở hai hàng của bảng nhưng vẫn không được gọi là CCP. | đáp: Ở hàng phạm vi và hàng mối nguy, OPRP và CCP đều là biện pháp liên quan đến môi trường hoặc sản phẩm, làm sau PRP và nhắm cụ thể một mối nguy hoặc nhóm mối nguy. Khác biệt nằm ở hàng tiêu chí: CCP bắt buộc có giới hạn tới hạn đo được, còn OPRP chỉ cần tiêu chí đo được hoặc quan sát được. Một biện pháp chỉ đánh giá được bằng quan sát thì không có ranh giới số để quyết định ngay từng mẻ đạt hay không đạt. Vì vậy nó không đủ điều kiện làm CCP và được xếp là OPRP.]
+[TỰ GIẢI THÍCH: Hãy tự nói vì sao OPRP giống CCP ở phạm vi và ở việc nhắm mối nguy cụ thể nhưng vẫn không được gọi là CCP. | đáp: Ở hàng phạm vi và hàng mối nguy, OPRP và CCP đều là biện pháp liên quan đến môi trường hoặc sản phẩm, làm sau PRP và nhắm cụ thể một mối nguy hoặc nhóm mối nguy. Khác biệt nằm ở hàng tiêu chí: CCP bắt buộc có giới hạn tới hạn đo được, còn OPRP chỉ cần tiêu chí đo được hoặc quan sát được. Một biện pháp chỉ đánh giá được bằng quan sát thì không có ranh giới số để quyết định ngay từng mẻ đạt hay không đạt. Vì vậy nó không đủ điều kiện làm CCP và được xếp là OPRP.]
 
 [QUIZ]
-1. Theo slide, PRP là gì?
+1. PRP là gì?
   - A) Điều kiện và hoạt động cơ bản cần thiết trong tổ chức và toàn chuỗi thực phẩm để duy trì an toàn thực phẩm
   - B) Một bước có giới hạn tới hạn đo được
   - C) Biện pháp nhắm riêng một mối nguy đáng kể
   - D) Tài liệu ghi kết quả giám sát
   - đáp: A
   - vì sao: Đây là định nghĩa PRP trên slide thuật ngữ; sai B: đó là CCP; sai C: đó là OPRP hoặc CCP vì PRP không cụ thể cho mối nguy nào; sai D: hồ sơ không phải là biện pháp kiểm soát.
-2. Hàng "Tiêu chí" của bảng trên slide ghi gì cho OPRP?
+2. OPRP được theo dõi bằng loại tiêu chí nào?
   - A) Không có tiêu chí
   - B) Tiêu chí đo lường được hoặc quan sát được
   - C) Giới hạn tới hạn có thể đo được
   - D) Tiêu chí tài chính
   - đáp: B
   - vì sao: Bảng ghi đúng như vậy; sai A: đó là PRP; sai C: đó là CCP; sai D: bảng không có tiêu chí tài chính.
-3. Điểm GIỐNG nhau giữa OPRP và CCP theo bảng slide là gì?
+3. Điểm GIỐNG nhau giữa OPRP và CCP là gì?
   - A) Cả hai đều không có tiêu chí
   - B) Cả hai đều cụ thể cho từng mối nguy hoặc nhóm mối nguy và làm sau PRP
   - C) Cả hai đều dùng giới hạn tới hạn đo được
   - D) Cả hai đều chỉ tạo môi trường chung
   - đáp: B
   - vì sao: Hai hàng phạm vi và mối nguy của OPRP và CCP ghi giống nhau; sai A: chỉ PRP không có tiêu chí; sai C: OPRP có thể dùng tiêu chí quan sát; sai D: tạo môi trường chung là PRP.
-4. Theo định nghĩa trên slide, CCP là gì?
+4. Theo định nghĩa, CCP là gì?
   - A) Một loại mối nguy hóa học
   - B) Một bước mà tại đó kiểm soát có thể được áp dụng và là cần thiết để ngăn chặn, loại bỏ hoặc giảm mối nguy tới mức chấp nhận được
   - C) Chương trình vệ sinh chung của nhà máy
@@ -193,7 +193,7 @@
   - D) Không cần kiểm soát
   - đáp: B
   - vì sao: Biện pháp nhắm cụ thể chất gây dị ứng từ lạc nhưng tiêu chí là quan sát (ví dụ của album); sai A: PRP không nhắm một mối nguy cụ thể; sai C: thiếu giới hạn tới hạn đo được; sai D: chất gây dị ứng là mối nguy cần kiểm soát.
-6. [TỰ LUẬN] Phân biệt PRP, OPRP và CCP theo bảng trên slide Chương 5. | mẫu: Bảng slide so sánh theo ba tiêu chí. (1) Phạm vi: PRP là các biện pháp tạo môi trường cho thực phẩm an toàn; OPRP và CCP là các biện pháp liên quan đến môi trường và/hoặc sản phẩm, hoặc kết hợp các biện pháp, được thực hiện sau khi thực hiện PRP. (2) Liên quan đến mối nguy: PRP không cụ thể cho bất kỳ mối nguy nào; OPRP và CCP cụ thể cho từng mối nguy hoặc nhóm mối nguy. (3) Tiêu chí: PRP không có tiêu chí; OPRP có tiêu chí đo lường được hoặc quan sát được; CCP có giới hạn tới hạn có thể đo được. Định nghĩa: PRP là điều kiện và hoạt động cơ bản cần thiết trong tổ chức và toàn chuỗi để duy trì an toàn thực phẩm; OPRP là biện pháp hoặc kết hợp biện pháp để ngăn ngừa hoặc giảm mối nguy đáng kể tới mức chấp nhận được, áp dụng khi tiêu chí hành động và việc đo lường hoặc quan sát cho thấy kiểm soát có hiệu lực; CCP là bước mà tại đó kiểm soát có thể áp dụng và cần thiết để ngăn chặn, loại bỏ hoặc giảm mối nguy tới mức chấp nhận được. Ví dụ: vệ sinh nhà xưởng là PRP; vệ sinh chuyển đổi dây chuyền chống nhiễm chéo lạc là OPRP; thanh trùng là CCP.
+6. [TỰ LUẬN] Phân biệt PRP, OPRP và CCP. | mẫu: Bảng slide so sánh theo ba tiêu chí. (1) Phạm vi: PRP là các biện pháp tạo môi trường cho thực phẩm an toàn; OPRP và CCP là các biện pháp liên quan đến môi trường và/hoặc sản phẩm, hoặc kết hợp các biện pháp, được thực hiện sau khi thực hiện PRP. (2) Liên quan đến mối nguy: PRP không cụ thể cho bất kỳ mối nguy nào; OPRP và CCP cụ thể cho từng mối nguy hoặc nhóm mối nguy. (3) Tiêu chí: PRP không có tiêu chí; OPRP có tiêu chí đo lường được hoặc quan sát được; CCP có giới hạn tới hạn có thể đo được. Định nghĩa: PRP là điều kiện và hoạt động cơ bản cần thiết trong tổ chức và toàn chuỗi để duy trì an toàn thực phẩm; OPRP là biện pháp hoặc kết hợp biện pháp để ngăn ngừa hoặc giảm mối nguy đáng kể tới mức chấp nhận được, áp dụng khi tiêu chí hành động và việc đo lường hoặc quan sát cho thấy kiểm soát có hiệu lực; CCP là bước mà tại đó kiểm soát có thể áp dụng và cần thiết để ngăn chặn, loại bỏ hoặc giảm mối nguy tới mức chấp nhận được. Ví dụ: vệ sinh nhà xưởng là PRP; vệ sinh chuyển đổi dây chuyền chống nhiễm chéo lạc là OPRP; thanh trùng là CCP.
 [/QUIZ]
 
 [TÓM: PRP là nền điều kiện và hoạt động chung, không gắn mối nguy riêng và không có tiêu chí | CCP là bước cần thiết để chặn mối nguy và có giới hạn tới hạn đo được | OPRP nhắm mối nguy đáng kể như CCP nhưng dùng tiêu chí đo được hoặc quan sát được]
@@ -202,7 +202,7 @@
 
 ## Chương 3 – Xác định mức độ rủi ro bằng ma trận 5 × 5 trên slide
 
-[HỎI TRƯỚC: Trong ma trận rủi ro 5 × 5 trên slide, mức thấp là điểm 1 đến 4, mức trung bình là 5 đến 10 và mức cao là 12 đến 25. Vậy một mối nguy được 11 điểm thì xếp mức nào? | đáp: Không có mối nguy nào được 11 điểm. | vì sao: Điểm là tích của hai số từ 1 đến 5, và không có cặp số nào như vậy nhân ra 11, nên các khoảng của slide không bỏ sót ô nào (Cảnh 3.3).]
+[HỎI TRƯỚC: Trong ma trận rủi ro 5 × 5, mức thấp là điểm 1 đến 4, mức trung bình là 5 đến 10 và mức cao là 12 đến 25. Vậy một mối nguy được 11 điểm thì xếp mức nào? | đáp: Không có mối nguy nào được 11 điểm. | vì sao: Điểm là tích của hai số từ 1 đến 5, và không có cặp số nào như vậy nhân ra 11, nên các khoảng của slide không bỏ sót ô nào (Cảnh 3.3).]
 
 ### Cảnh 3.1 – Theo slide, nguy cơ là tác động của sự không chắc chắn và với an toàn thực phẩm thì nó là hàm của xác suất gây hại và mức độ nghiêm trọng, nên nguy cơ khác mối nguy
 
@@ -254,17 +254,17 @@
 - Tự làm: Một mối nguy có hậu quả 5 điểm nhưng khả năng chỉ 1 điểm thì ở mức nào, và nhóm HACCP nên làm gì thêm? | đáp: 1 × 5 = 5 là mức trung bình theo slide; vì hậu quả là hại sức khỏe, nhóm nên ghi lại lý do chấm khả năng thấp bằng dữ liệu (cách làm của album, cần đối chiếu bài giảng).
 [/VÍ DỤ GIẢI]
 
-[TỰ GIẢI THÍCH: Hãy tự nói vì sao slide dùng phép nhân khả năng với hậu quả thay vì phép cộng. | đáp: Với phép nhân, một yếu tố rất nhỏ sẽ kéo cả tích xuống, nên mối nguy chỉ lên mức cao khi cả khả năng và hậu quả đều đáng kể. Ví dụ 1 × 5 chỉ được 5 điểm, nhưng 3 × 5 đã được 15 điểm. Nếu cộng, 1 + 5 = 6 và 3 + 3 = 6 sẽ bằng nhau, làm mối nguy gần như không xảy ra trông đáng lo như mối nguy xảy ra hằng năm với hậu quả vừa. Vì vậy phép nhân phân tách các mức rõ hơn và hợp với định nghĩa nguy cơ là hàm của xác suất và mức nghiêm trọng (lý giải của album).]
+[TỰ GIẢI THÍCH: Hãy tự nói vì sao điểm rủi ro được tính bằng phép nhân khả năng với hậu quả thay vì phép cộng. | đáp: Với phép nhân, một yếu tố rất nhỏ sẽ kéo cả tích xuống, nên mối nguy chỉ lên mức cao khi cả khả năng và hậu quả đều đáng kể. Ví dụ 1 × 5 chỉ được 5 điểm, nhưng 3 × 5 đã được 15 điểm. Nếu cộng, 1 + 5 = 6 và 3 + 3 = 6 sẽ bằng nhau, làm mối nguy gần như không xảy ra trông đáng lo như mối nguy xảy ra hằng năm với hậu quả vừa. Vì vậy phép nhân phân tách các mức rõ hơn và hợp với định nghĩa nguy cơ là hàm của xác suất và mức nghiêm trọng (lý giải của album).]
 
 [QUIZ]
-1. Theo slide thuật ngữ, nguy cơ đối với an toàn thực phẩm là gì?
+1. Nguy cơ đối với an toàn thực phẩm là gì?
   - A) Một tác nhân sinh học, hóa học hay vật lý trong thực phẩm
   - B) Hàm xác suất giữa tác động xấu đến sức khỏe và mức độ nghiêm trọng của tác động đó, bắt nguồn từ mối nguy
   - C) Một bước có giới hạn tới hạn
   - D) Chi phí sửa chữa thiết bị
   - đáp: B
   - vì sao: Đây là định nghĩa nguy cơ trên slide; sai A: tác nhân gây hại là mối nguy, không phải nguy cơ; sai C: đó là CCP; sai D: chi phí không nằm trong định nghĩa.
-2. Theo thang khả năng xảy ra trên slide Chương 5, "xảy ra 1 lần trong nhiều năm" được mấy điểm?
+2. Theo thang khả năng xảy ra, "xảy ra 1 lần trong nhiều năm" được mấy điểm?
   - A) 1
   - B) 2
   - C) 3
@@ -278,7 +278,7 @@
   - D) 5
   - đáp: C
   - vì sao: Slide ghi nghiêm trọng là 4 điểm; sai A: 2 điểm là có tác động nhưng dễ khắc phục; sai B: 3 điểm là phải tăng cường kiểm soát; sai D: 5 điểm là ảnh hưởng sức khỏe người tiêu dùng.
-4. Mối nguy được 10 điểm theo ma trận, slide gợi ý kiểm soát bằng gì?
+4. Mối nguy được 10 điểm theo ma trận rủi ro thì nên kiểm soát bằng gì?
   - A) Chỉ PRPs
   - B) PRPs và OPRP
   - C) CCP và OPRP
@@ -286,13 +286,13 @@
   - đáp: B
   - vì sao: 10 thuộc mức trung bình 5 đến 10; sai A: chỉ PRPs dành cho mức thấp 1 đến 4; sai C: CCP và OPRP dành cho mức cao 12 đến 25; sai D: mức nào cũng có biện pháp kiểm soát.
 5. Vì sao trong ma trận 5 × 5 không có mối nguy nào được 11 điểm?
-  - A) Vì slide cấm điểm 11
+  - A) Vì điểm 11 bị cấm dùng
   - B) Vì 11 không là tích của hai số nguyên từ 1 đến 5
   - C) Vì 11 thuộc mức cao
   - D) Vì điểm được cộng chứ không nhân
   - đáp: B
   - vì sao: 11 là số nguyên tố lớn hơn 5 nên không cặp nào từ 1 đến 5 nhân ra 11; sai A: slide không cấm, chỉ là không có ô nào; sai C: mức cao bắt đầu từ 12; sai D: slide dùng phép nhân.
-6. [TỰ LUẬN] Trình bày cách xác định mức độ rủi ro theo slide Chương 5 và cho một ví dụ. | mẫu: Mức độ rủi ro trong HACCP dựa vào hai yếu tố là khả năng xảy ra và hậu quả (mức độ nghiêm trọng), mỗi yếu tố chấm từ 1 đến 5. Khả năng: mức 1 hiếm khi (hầu như không xảy ra); mức 2 ít khả năng (1 lần trong nhiều năm); mức 3 có khả năng (1 lần trong năm). Mức 4 nhiều khả năng (nhiều lần trong năm) và mức 5 chắc chắn (thường xuyên trong năm, quý hay tháng). Hậu quả: mức 1 không quan trọng; mức 2 ít quan trọng (dễ khắc phục); mức 3 vừa phải (phải tăng cường kiểm soát). Mức 4 nghiêm trọng (ngưng dây chuyền và bỏ sản phẩm) và mức 5 rất nghiêm trọng (ảnh hưởng sức khỏe người tiêu dùng). Điểm rủi ro bằng khả năng nhân hậu quả. Từ 1 đến 4 là mức thấp, kiểm soát bằng PRPs. Từ 5 đến 10 là mức trung bình, kiểm soát bằng PRPs và OPRP. Từ 12 đến 25 là mức cao, kiểm soát bằng CCP và OPRP. Ví dụ Salmonella khi nấu thịt gà chưa đủ nhiệt có khả năng 3 và hậu quả 5 nên được 15 điểm. Đây là mức cao, cần xét CCP hoặc OPRP bằng cây quyết định.
+6. [TỰ LUẬN] Trình bày cách xác định mức độ rủi ro và cho một ví dụ. | mẫu: Mức độ rủi ro trong HACCP dựa vào hai yếu tố là khả năng xảy ra và hậu quả (mức độ nghiêm trọng), mỗi yếu tố chấm từ 1 đến 5. Khả năng: mức 1 hiếm khi (hầu như không xảy ra); mức 2 ít khả năng (1 lần trong nhiều năm); mức 3 có khả năng (1 lần trong năm). Mức 4 nhiều khả năng (nhiều lần trong năm) và mức 5 chắc chắn (thường xuyên trong năm, quý hay tháng). Hậu quả: mức 1 không quan trọng; mức 2 ít quan trọng (dễ khắc phục); mức 3 vừa phải (phải tăng cường kiểm soát). Mức 4 nghiêm trọng (ngưng dây chuyền và bỏ sản phẩm) và mức 5 rất nghiêm trọng (ảnh hưởng sức khỏe người tiêu dùng). Điểm rủi ro bằng khả năng nhân hậu quả. Từ 1 đến 4 là mức thấp, kiểm soát bằng PRPs. Từ 5 đến 10 là mức trung bình, kiểm soát bằng PRPs và OPRP. Từ 12 đến 25 là mức cao, kiểm soát bằng CCP và OPRP. Ví dụ Salmonella khi nấu thịt gà chưa đủ nhiệt có khả năng 3 và hậu quả 5 nên được 15 điểm. Đây là mức cao, cần xét CCP hoặc OPRP bằng cây quyết định.
 [/QUIZ]
 
 [TÓM: Mối nguy là cái gây hại còn nguy cơ là khả năng xảy ra kết hợp với mức nghiêm trọng | Điểm rủi ro bằng khả năng nhân hậu quả, mỗi yếu tố chấm 1 đến 5 theo chữ của slide Chương 5 | Thấp 1 đến 4 dùng PRP, trung bình 5 đến 10 dùng PRP hoặc OPRP, cao 12 đến 25 cần CCP hoặc OPRP]
@@ -301,7 +301,7 @@
 
 ## Chương 4 – Cây quyết định CCP/OPRP năm câu trên slide
 
-[HỎI TRƯỚC: Trên cây quyết định CCP/OPRP của slide, nếu trả lời "không" ở câu 4 (không cần thiết lập giới hạn tới hạn) thì kết luận là gì? | đáp: Biện pháp đó là OPRP. | vì sao: Lưu đồ ghi câu 4 trả lời không thì ra OPRP, còn trả lời có thì sang câu 5 (Cảnh 4.4).]
+[HỎI TRƯỚC: Trên cây quyết định CCP/OPRP, nếu trả lời "không" ở câu 4 (không cần thiết lập giới hạn tới hạn) thì kết luận là gì? | đáp: Biện pháp đó là OPRP. | vì sao: Lưu đồ ghi câu 4 trả lời không thì ra OPRP, còn trả lời có thì sang câu 5 (Cảnh 4.4).]
 
 ### Cảnh 4.1 – Cây quyết định CCP/OPRP trên slide hỏi năm câu theo thứ tự và mỗi câu có một lối ra riêng, nên mỗi mối nguy chỉ đi một đường duy nhất
 
@@ -357,14 +357,14 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao cây quyết định đặt câu 2 về bước sau trước câu 3 về biện pháp tại chỗ. | đáp: Nếu một bước phía sau đã chắc chắn loại bỏ được mối nguy, thì bước hiện tại không cần kiểm soát riêng, nên hỏi câu 2 trước giúp tránh đặt biện pháp trùng lặp. Chỉ khi không còn bước nào phía sau làm được việc đó thì mới cần xét bước hiện tại có biện pháp hay không. Vì vậy thứ tự này giúp nhà máy dồn công giám sát vào đúng chỗ cuối cùng còn chặn được mối nguy. Nếu đảo thứ tự, nhiều bước sẽ bị gắn biện pháp không cần thiết và số OPRP, CCP sẽ tăng vô ích.]
 
 [QUIZ]
-1. Câu 1 của cây quyết định CCP/OPRP trên slide dựa vào những yếu tố nào?
+1. Câu 1 của cây quyết định CCP/OPRP dựa vào những yếu tố nào?
   - A) Giá thành và năng suất
   - B) Khả năng xảy ra và mức độ nghiêm trọng về mặt an toàn thực phẩm
   - C) Số công nhân và số máy
   - D) Ý kiến khách hàng
   - đáp: B
   - vì sao: Slide ghi đúng hai yếu tố này; sai A: giá và năng suất không liên quan an toàn; sai C: nguồn lực không quyết định mối nguy có đáng kể; sai D: ý kiến khách hàng không phải tiêu chí của câu 1.
-2. Nếu câu 2 trả lời "có" thì slide yêu cầu làm gì?
+2. Nếu câu 2 của cây quyết định trả lời "có" thì phải làm gì?
   - A) Xếp ngay là CCP
   - B) Xác định tên của bước hoặc các bước tiếp theo loại bỏ mối nguy đó
   - C) Hiệu chỉnh quy trình
@@ -385,7 +385,7 @@
   - D) Bước sau
   - đáp: C
   - vì sao: Câu 4 có và câu 5 có thì ra CCP; sai A: PRP là lối ra của câu 1; sai B: OPRP là khi câu 4 hoặc câu 5 trả lời không; sai D: "bước sau" là lối ra của câu 2.
-5. Theo slide, trước khi trả lời "không" ở câu 5 cần làm gì?
+5. Trước khi trả lời "không" ở câu 5 cần làm gì?
   - A) Hỏi ý kiến khách hàng
   - B) Xem xét các thông tin, dữ liệu khoa học và đánh giá mối nguy phù hợp
   - C) Tăng giá sản phẩm
@@ -399,7 +399,7 @@
   - D) Vì xét nghiệm vi sinh là PRP
   - đáp: B
   - vì sao: CCP cần giám sát để hành động tức thời và kết quả sau ba ngày không đáp ứng được (lý giải của album); sai A: vi sinh là mối nguy sinh học; sai C: vi sinh có thể có giới hạn; sai D: xét nghiệm là cách giám sát hoặc thẩm tra, không phải chương trình nền.
-7. [TỰ LUẬN] Trình bày cây quyết định CCP/OPRP theo slide Chương 5. | mẫu: Cây gồm năm câu hỏi có hoặc không áp cho từng mối nguy tại từng bước. Q1: dựa vào khả năng xảy ra và mức độ nghiêm trọng, mối nguy có đáng kể không; không thì kiểm soát bằng PRP, có thì sang Q2. Q2: các bước tiếp theo đơn lẻ hay kết hợp (kể cả cách sử dụng dự kiến của người tiêu dùng) có bảo đảm loại bỏ mối nguy đáng kể không; có thì xác định tên bước hoặc các bước đó, không thì sang Q3. Q3: tại bước này có biện pháp kiểm soát hoặc thực hành tại chỗ để loại trừ, giảm thiểu hay ổn định mối nguy như cần thiết không; không thì hiệu chỉnh quy trình và quay lại Q1, có thì sang Q4. Q4: có cần thiết lập giới hạn tới hạn cho biện pháp tại bước này không; không thì là OPRP, có thì sang Q5. Q5: có cần giám sát biện pháp sao cho hành động được thực hiện ngay khi mất kiểm soát không; có thì là CCP; không thì phải xem xét thông tin khoa học và đánh giá mối nguy trước khi trả lời không, và biện pháp là OPRP. Ví dụ trên slide: công đoạn dò kim loại gói X-ray có Q1 Y, Q2 N, Q3 Y, Q4 Y và Q5 Y nên là CCP2.
+7. [TỰ LUẬN] Trình bày cây quyết định CCP/OPRP. | mẫu: Cây gồm năm câu hỏi có hoặc không áp cho từng mối nguy tại từng bước. Q1: dựa vào khả năng xảy ra và mức độ nghiêm trọng, mối nguy có đáng kể không; không thì kiểm soát bằng PRP, có thì sang Q2. Q2: các bước tiếp theo đơn lẻ hay kết hợp (kể cả cách sử dụng dự kiến của người tiêu dùng) có bảo đảm loại bỏ mối nguy đáng kể không; có thì xác định tên bước hoặc các bước đó, không thì sang Q3. Q3: tại bước này có biện pháp kiểm soát hoặc thực hành tại chỗ để loại trừ, giảm thiểu hay ổn định mối nguy như cần thiết không; không thì hiệu chỉnh quy trình và quay lại Q1, có thì sang Q4. Q4: có cần thiết lập giới hạn tới hạn cho biện pháp tại bước này không; không thì là OPRP, có thì sang Q5. Q5: có cần giám sát biện pháp sao cho hành động được thực hiện ngay khi mất kiểm soát không; có thì là CCP; không thì phải xem xét thông tin khoa học và đánh giá mối nguy trước khi trả lời không, và biện pháp là OPRP. Ví dụ trên slide: công đoạn dò kim loại gói X-ray có Q1 Y, Q2 N, Q3 Y, Q4 Y và Q5 Y nên là CCP2.
 [/QUIZ]
 
 [TÓM: Cây quyết định hỏi năm câu lần lượt về mối nguy đáng kể, bước sau, biện pháp tại chỗ, giới hạn tới hạn và hành động ngay | Không đáng kể thì PRP, bước sau loại bỏ được thì ghi tên bước sau và không có biện pháp thì sửa quy trình | Không cần giới hạn tới hạn thì OPRP, cần giới hạn tới hạn và cần hành động ngay thì CCP]
@@ -408,7 +408,7 @@
 
 ## Chương 5 – Vận dụng: ví dụ dò kim loại trên slide, điểm kiểm soát CP và chỗ khác với cây Codex
 
-[HỎI TRƯỚC: Trong bảng "Ví dụ phân tích" trên slide Chương 4, nhà máy có hai công đoạn dò kim loại nối tiếp nhau. Công đoạn nào được chọn là CCP? | đáp: Công đoạn dò kim loại gói bằng máy X-ray ở phía sau. | vì sao: Slide ghi công đoạn trước chỉ là CP vì máy X-ray ở công đoạn sau sẽ loại bỏ, còn công đoạn X-ray là CCP2 vì đây là công đoạn cuối để loại bỏ dị vật kim loại (Cảnh 5.1).]
+[HỎI TRƯỚC: Một nhà máy có hai công đoạn dò kim loại nối tiếp nhau: dò kim loại ly rồi dò kim loại gói bằng máy X-ray. Công đoạn nào được chọn là CCP? | đáp: Công đoạn dò kim loại gói bằng máy X-ray ở phía sau. | vì sao: Công đoạn trước chỉ là CP vì máy X-ray ở công đoạn sau sẽ loại bỏ, còn công đoạn X-ray là CCP2 vì đây là công đoạn cuối để loại bỏ dị vật kim loại (Cảnh 5.1).]
 
 ### Cảnh 5.1 – Trong ví dụ trên slide, công đoạn dò kim loại ly chỉ là CP vì máy X-ray phía sau sẽ loại bỏ dị vật, còn công đoạn dò kim loại gói bằng X-ray là CCP vì đó là công đoạn cuối
 
@@ -442,38 +442,38 @@
 - Tự làm: Theo câu tự hỏi của slide bước 7, bước rửa trái cây trước khi thanh trùng là CCP hay CP đối với vi sinh vật? | đáp: CP, vì nếu mất kiểm soát ở bước rửa thì bước thanh trùng phía sau vẫn diệt vi sinh vật, nên không dẫn tới nguy hiểm đáng kể (cách áp dụng của album).
 [/VÍ DỤ GIẢI]
 
-[TỰ GIẢI THÍCH: Hãy tự nói vì sao trong ví dụ của slide, hai máy dò kim loại cùng một mối nguy nhưng chỉ một máy là CCP. | đáp: Cây quyết định xét từng bước, và câu hỏi then chốt là còn bước nào phía sau chặn được mối nguy không. Sau máy dò kim loại ly vẫn còn máy X-ray, nên nếu máy đầu mất kiểm soát thì dị vật vẫn bị loại, vì vậy máy đầu chỉ là CP. Máy X-ray là công đoạn cuối, mất kiểm soát ở đây thì dị vật đi thẳng tới người tiêu dùng. Máy lại có giới hạn đo được bằng mẫu thử và loại sản phẩm ngay, nên nó là CCP. Đây cũng là ý của khung chữ trên slide: công đoạn có mối nguy đáng kể chưa chắc là CCP.]
+[TỰ GIẢI THÍCH: Hãy tự nói vì sao trong ví dụ, hai máy dò kim loại cùng một mối nguy nhưng chỉ một máy là CCP. | đáp: Cây quyết định xét từng bước, và câu hỏi then chốt là còn bước nào phía sau chặn được mối nguy không. Sau máy dò kim loại ly vẫn còn máy X-ray, nên nếu máy đầu mất kiểm soát thì dị vật vẫn bị loại, vì vậy máy đầu chỉ là CP. Máy X-ray là công đoạn cuối, mất kiểm soát ở đây thì dị vật đi thẳng tới người tiêu dùng. Máy lại có giới hạn đo được bằng mẫu thử và loại sản phẩm ngay, nên nó là CCP. Đây cũng là ý của khung chữ trên slide: công đoạn có mối nguy đáng kể chưa chắc là CCP.]
 
 [QUIZ]
-1. Trong ví dụ trên slide, vì sao công đoạn dò kim loại ly được kết luận là CP?
+1. Trong ví dụ, vì sao công đoạn dò kim loại ly được kết luận là CP?
   - A) Vì không có mối nguy kim loại
   - B) Vì máy X-ray dò kim loại ở công đoạn sau sẽ loại bỏ
   - C) Vì Sev được chấm thấp
   - D) Vì không có biện pháp kiểm soát
   - đáp: B
   - vì sao: Slide ghi đúng lý do này; sai A: dòng này có mối nguy dị vật kim loại; sai C: Sev được chấm H, tức cao; sai D: slide có ghi biện pháp theo hướng dẫn vệ sinh.
-2. Công đoạn dò kim loại gói X-ray có kết quả Q1 đến Q5 thế nào trên slide?
+2. Công đoạn dò kim loại gói X-ray có kết quả Q1 đến Q5 thế nào?
   - A) Y, N, Y, Y, Y nên là CCP2
   - B) N, N, N, N, N nên là CP
   - C) Y, Y, N, N, N nên là OPRP
   - D) Y, N, N, Y, Y nên là PRP
   - đáp: A
   - vì sao: Slide ghi Y N Y Y Y cho Q1 đến Q5 và kết luận CCP2 vì đây là công đoạn cuối; sai B: đó không phải dòng X-ray; sai C: Q2 có thì đã dừng ở việc ghi tên bước sau; sai D: Q3 không thì phải hiệu chỉnh quy trình chứ không ra PRP.
-3. Theo slide bước 7, câu tự hỏi để phân biệt CCP với CP là gì?
+3. Câu tự hỏi để phân biệt CCP với CP là gì?
   - A) Bước này có tốn nhiều tiền không?
   - B) Nếu tôi mất kiểm soát, có thể xảy ra mối nguy cho sức khỏe không?
   - C) Bước này có nhiều công nhân không?
   - D) Khách hàng có thích bước này không?
   - đáp: B
   - vì sao: Slide ghi câu này: có thì CCP và không thì CP; sai A: chi phí không quyết định; sai C: số công nhân không liên quan; sai D: ý kiến khách hàng không phải tiêu chí.
-4. Cây quyết định Codex 2020 ở bài đọc trước khác cây trên slide của cô ở điểm nào?
-  - A) Cây Codex có lối ra OPRP còn cây slide thì không
-  - B) Cây slide có lối ra OPRP còn cây Codex chỉ trả lời có phải CCP hay không
+4. Cây quyết định Codex 2020 (bốn câu) khác cây CCP/OPRP năm câu ở điểm nào?
+  - A) Cây Codex có lối ra OPRP còn cây năm câu thì không
+  - B) Cây năm câu có lối ra OPRP còn cây Codex chỉ trả lời có phải CCP hay không
   - C) Hai cây giống hệt nhau
-  - D) Cây slide không có câu nào về bước sau
+  - D) Cây năm câu không có câu nào về bước sau
   - đáp: B
   - vì sao: Cây slide có câu 4 và câu 5 để tách OPRP; sai A: đảo ngược; sai C: số câu và lối ra khác nhau; sai D: câu 2 của cây slide hỏi về các bước tiếp theo.
-5. [TỰ LUẬN] Dùng ví dụ trên slide, giải thích vì sao một công đoạn có mối nguy đáng kể có thể không phải CCP. | mẫu: Theo slide, một công đoạn có mối nguy đáng kể nhưng có thể không là CCP, và một mối nguy có thể có nhiều điểm kiểm soát. Ví dụ trong bảng phân tích, dị vật kim loại (Lik M, Sev H) xuất hiện ở công đoạn dò kim loại ly và công đoạn dò kim loại gói X-ray. Công đoạn dò kim loại ly chỉ là CP vì máy X-ray ở công đoạn sau sẽ loại bỏ dị vật, nên nếu mất kiểm soát ở đây thì vẫn không gây nguy hiểm đáng kể. Công đoạn X-ray trả lời có ở Q1, không ở Q2, rồi có ở Q3, Q4 và Q5 nên là CCP2 vì đây là công đoạn cuối để loại bỏ dị vật kim loại. Giới hạn tới hạn là phát hiện và loại ra 100% sản phẩm mang mẫu thử Fe, Non-Fe và SUS. Câu tự hỏi của slide là "nếu tôi mất kiểm soát, có thể xảy ra mối nguy cho sức khỏe không": có là CCP, không là CP.
+5. [TỰ LUẬN] Dùng ví dụ, giải thích vì sao một công đoạn có mối nguy đáng kể có thể không phải CCP. | mẫu: Theo slide, một công đoạn có mối nguy đáng kể nhưng có thể không là CCP, và một mối nguy có thể có nhiều điểm kiểm soát. Ví dụ trong bảng phân tích, dị vật kim loại (Lik M, Sev H) xuất hiện ở công đoạn dò kim loại ly và công đoạn dò kim loại gói X-ray. Công đoạn dò kim loại ly chỉ là CP vì máy X-ray ở công đoạn sau sẽ loại bỏ dị vật, nên nếu mất kiểm soát ở đây thì vẫn không gây nguy hiểm đáng kể. Công đoạn X-ray trả lời có ở Q1, không ở Q2, rồi có ở Q3, Q4 và Q5 nên là CCP2 vì đây là công đoạn cuối để loại bỏ dị vật kim loại. Giới hạn tới hạn là phát hiện và loại ra 100% sản phẩm mang mẫu thử Fe, Non-Fe và SUS. Câu tự hỏi của slide là "nếu tôi mất kiểm soát, có thể xảy ra mối nguy cho sức khỏe không": có là CCP, không là CP.
 [/QUIZ]
 
 [TÓM: Dò kim loại ly là CP vì X-ray phía sau loại bỏ còn X-ray là CCP2 vì là công đoạn cuối | CP là bước mà mất kiểm soát vẫn không gây nguy hiểm đáng kể còn CCP thì có | Thi theo cây năm câu của slide có lối ra OPRP, không theo cây Codex bốn câu của bài đọc trước]
@@ -583,16 +583,16 @@ Cây quyết định CCP/OPRP --chốt--> PRP, OPRP hoặc CCP
 Làm không nhìn lại rồi đối chiếu; lịch ôn 1, 3, 7, 21 ngày.
 
 [ÔN RẢI: lịch: 1,3,7,21]
-1. Phân biệt hiệu lực và hiệu quả theo slide. | từ: CNTP-N19-C1 | đáp: Hiệu lực là khả năng đạt kết quả mong đợi; hiệu quả là kết quả đạt được so với nguồn lực sử dụng.
-2. Ba chú thích của định nghĩa chuỗi thực phẩm trên slide nói gì? | từ: CNTP-N19-C1 | đáp: Gồm thức ăn cho vật nuôi (dùng hay không dùng làm thực phẩm), sản xuất nguyên liệu tiếp xúc với thực phẩm và nguyên liệu thô, và các nhà cung cấp dịch vụ.
-3. Ba tiêu chí của bảng phân biệt PRP, OPRP, CCP trên slide? | từ: CNTP-N19-C2 | đáp: Phạm vi (loại biện pháp), liên quan đến mối nguy, tiêu chí.
+1. Phân biệt hiệu lực và hiệu quả. | từ: CNTP-N19-C1 | đáp: Hiệu lực là khả năng đạt kết quả mong đợi; hiệu quả là kết quả đạt được so với nguồn lực sử dụng.
+2. Ba chú thích của định nghĩa chuỗi thực phẩm nói gì? | từ: CNTP-N19-C1 | đáp: Gồm thức ăn cho vật nuôi (dùng hay không dùng làm thực phẩm), sản xuất nguyên liệu tiếp xúc với thực phẩm và nguyên liệu thô, và các nhà cung cấp dịch vụ.
+3. PRP, OPRP và CCP khác nhau theo ba tiêu chí nào? | từ: CNTP-N19-C2 | đáp: Phạm vi (loại biện pháp), liên quan đến mối nguy, tiêu chí.
 4. Hàng tiêu chí ghi gì cho PRP, OPRP và CCP? | từ: CNTP-N19-C2 | đáp: PRP không có tiêu chí; OPRP tiêu chí đo được hoặc quan sát được; CCP giới hạn tới hạn đo được.
 5. Mối nguy khác nguy cơ thế nào? | từ: CNTP-N19-C3 | đáp: Mối nguy là tác nhân gây hại; nguy cơ là hàm của khả năng xảy ra và mức nghiêm trọng của tác động xấu.
 6. Ba mức của ma trận rủi ro và loại biện pháp tương ứng? | từ: CNTP-N19-C3 | đáp: 1–4 thấp: PRPs; 5–10 trung bình: PRPs và OPRP; 12–25 cao: CCP và OPRP.
 7. Khả năng 3 điểm và hậu quả 4 điểm cho mấy điểm, mức nào? | từ: CNTP-N19-C3 | đáp: 12 điểm, mức cao.
-8. Kể năm câu của cây quyết định CCP/OPRP trên slide. | từ: CNTP-N19-C4 | đáp: Mối nguy có đáng kể không; bước sau có loại bỏ không; tại bước có biện pháp không; có cần giới hạn tới hạn không; có cần giám sát để hành động ngay khi mất kiểm soát không.
+8. Kể năm câu của cây quyết định CCP/OPRP. | từ: CNTP-N19-C4 | đáp: Mối nguy có đáng kể không; bước sau có loại bỏ không; tại bước có biện pháp không; có cần giới hạn tới hạn không; có cần giám sát để hành động ngay khi mất kiểm soát không.
 9. Câu 4 trả lời không thì ra gì; câu 5 trả lời có thì ra gì? | từ: CNTP-N19-C4 | đáp: Câu 4 không thì OPRP; câu 5 có thì CCP.
-10. Trong ví dụ trên slide, vì sao dò kim loại ly là CP còn dò kim loại gói X-ray là CCP2? | từ: CNTP-N19-C5 | đáp: Máy X-ray ở công đoạn sau sẽ loại bỏ dị vật nên dò kim loại ly chỉ là CP; X-ray là công đoạn cuối để loại bỏ dị vật kim loại (Y N Y Y Y cho Q1 đến Q5) nên là CCP2.
+10. Trong ví dụ, vì sao dò kim loại ly là CP còn dò kim loại gói X-ray là CCP2? | từ: CNTP-N19-C5 | đáp: Máy X-ray ở công đoạn sau sẽ loại bỏ dị vật nên dò kim loại ly chỉ là CP; X-ray là công đoạn cuối để loại bỏ dị vật kim loại (Y N Y Y Y cho Q1 đến Q5) nên là CCP2.
 11. Validation, giám sát, thẩm tra làm lúc nào? | từ: CNTP-N16-C4 | đáp: Trước, trong và sau hoạt động.
 12. Vì sao lạnh đông chậm làm dâu mềm nhũn sau rã đông? | từ: CNTP-N18-C2 | đáp: Đá lớn ở gian bào kéo nước ra khỏi tế bào vì áp suất hơi trên đá thấp hơn; tế bào co lại và không trương trở lại.
 [/ÔN RẢI]

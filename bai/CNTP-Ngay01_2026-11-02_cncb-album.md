@@ -22,7 +22,7 @@
 
 ## Chương 1 – Ly tâm: phân riêng theo khối lượng riêng
 
-[HỎI TRƯỚC: Động lực của ly tâm là gì, và nó phân biệt hai chất dựa vào tính chất nào? | đáp: Động lực là lực ly tâm; yếu tố tạo khác biệt là khối lượng riêng. | vì sao: Giáo trình nêu đúng hai ý này ở mục ly tâm; chênh lệch khối lượng riêng càng lớn thì tách càng dễ (Lê Văn Việt Mẫn và cs., 2011, tr.80).]
+[HỎI TRƯỚC: Động lực của ly tâm là gì, và nó phân biệt hai chất dựa vào tính chất nào? | đáp: Động lực là lực ly tâm; yếu tố tạo khác biệt là khối lượng riêng. | vì sao: Lực ly tâm đẩy phần nặng ra xa tâm, nên hai chất có khối lượng riêng khác nhau sẽ tách lớp; chênh lệch khối lượng riêng càng lớn thì tách càng dễ (Lê Văn Việt Mẫn và cs., 2011, tr.80).]
 
 ### Cảnh 1.1 – Ly tâm phân riêng các cấu tử nhờ chênh lệch khối lượng riêng dưới lực ly tâm
 
@@ -214,7 +214,7 @@
 
 ## Chương 3 – Membrane: hai dòng permeate và retentate, bốn loại màng
 
-[HỎI TRƯỚC: Làm sao cô đặc nước cam mà không cần đun sôi? | đáp: Dùng thẩm thấu ngược (RO): màng giữ các chất hòa tan và chỉ cho nước đi qua. | vì sao: Giáo trình nêu RO tách nước làm tăng nồng độ chất khô trong dòng bị giữ lại, mục đích khai thác (Lê Văn Việt Mẫn và cs., 2011, tr.105, 108).]
+[HỎI TRƯỚC: Làm sao cô đặc nước cam mà không cần đun sôi? | đáp: Dùng thẩm thấu ngược (RO): màng giữ các chất hòa tan và chỉ cho nước đi qua. | vì sao: RO tách nước làm tăng nồng độ chất khô trong dòng bị giữ lại, mục đích khai thác (Lê Văn Việt Mẫn và cs., 2011, tr.105, 108).]
 
 ### Cảnh 3.1 – Membrane tách theo kích thước phân tử thành hai dòng permeate và retentate dưới áp suất
 
@@ -414,7 +414,7 @@
 
 ## Chương 6 – Ngân hàng đề: áp dụng phân riêng và trích ly vào câu thi thật
 
-[HỎI TRƯỚC: Đề thi hay hỏi "công đoạn này có mục đích gì". Lọc rượu vang sau tàng trữ để loại cặn protein, tăng độ trong thuộc mục đích nào? | đáp: Hoàn thiện. | vì sao: Giáo trình nêu đúng ví dụ này là mục đích hoàn thiện (Lê Văn Việt Mẫn và cs., 2011, tr.95).]
+[HỎI TRƯỚC: Đề thi hay hỏi "công đoạn này có mục đích gì". Lọc rượu vang sau tàng trữ để loại cặn protein, tăng độ trong thuộc mục đích nào? | đáp: Hoàn thiện. | vì sao: Lọc cặn để rượu trong hơn là làm đẹp, ổn định sản phẩm cuối, nên thuộc mục đích hoàn thiện (Lê Văn Việt Mẫn và cs., 2011, tr.95).]
 
 ### Cảnh 6.1 – Ba ý nền về hoàn thiện, tách nước và dung môi giúp làm nhanh bốn câu đề
 

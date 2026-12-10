@@ -16,14 +16,14 @@
 [NHỚ LẠI]
 1. Enzyme chỉ thị của chần là gì và vì sao? | từ: CNTP-N05-C1 | đáp: Peroxidase, vì bền nhiệt nhất cùng catalase và phép phát hiện đơn giản; hết peroxidase thì chần đạt.
 2. Ba giai đoạn của chần là gì? | từ: CNTP-N05-C1 | đáp: Gia nhiệt, giữ nhiệt, làm nguội nhanh.
-3. Cách chần nào mất ít vitamin C nhất ở đậu theo bảng 2.1.16.1? | từ: CNTP-N05-C2 | đáp: Hơi nước kèm làm nguội không khí lạnh, mất 14,0%.
+3. Cách chần nào mất ít vitamin C nhất ở đậu? | từ: CNTP-N05-C2 | đáp: Hơi nước kèm làm nguội không khí lạnh, mất 14,0%.
 [/NHỚ LẠI]
 
 ---
 
 ## Chương 1 – Chế độ chần, sáu yếu tố ảnh hưởng và mục đích (câu hỏi 1 của cô)
 
-[HỎI TRƯỚC: Sách mới có khi ghi chần chỉ 30 giây, còn slide ghi 3–15 phút, ai đúng? | đáp: Cả hai có thể đúng vì khác thiết bị và cách truyền nhiệt. | vì sao: Ghi chú lớp: cô giải thích do công nghệ thiết bị hiện đại hơn, phun trực diện hoặc nhiệt độ đồng đều nên thời gian ngắn lại (Cảnh 1.1).]
+[HỎI TRƯỚC: Có tài liệu ghi chần chỉ 30 giây, có tài liệu ghi 3–15 phút. Vì sao thời gian chần lại chênh nhau nhiều như vậy? | đáp: Cả hai có thể đúng vì khác thiết bị và cách truyền nhiệt. | vì sao: Ghi chú lớp: cô giải thích do công nghệ thiết bị hiện đại hơn, phun trực diện hoặc nhiệt độ đồng đều nên thời gian ngắn lại (Cảnh 1.1).]
 
 ### Cảnh 1.1 – Slide chế độ chần ghi nhiệt độ 75 đến 100 °C và thời gian 3 đến 15 phút
 
@@ -56,31 +56,31 @@
 - Hiểu sai thứ hai: "chần để nấu chín rau". Slide chỉ liệt kê "tạo hương vị nấu chín ở một số rau quả" là một mục đích phụ; mục đích đầu là đình chỉ các quá trình sinh hóa.
 - Nhớ: Chế độ đúng là đủ vô hoạt enzyme chỉ thị rồi dừng · chần không phải nấu chín.
 
-[TỰ GIẢI THÍCH: Hãy tự nói vì sao slide không cho một thời gian chần duy nhất mà cho khoảng 3–15 phút và liệt kê sáu yếu tố. | đáp: Mỗi nguyên liệu có độ bền nhiệt enzyme, kích thước, phương pháp truyền nhiệt và tỉ lệ nước khác nhau, nên thời gian đủ để đạt nhiệt độ chần và vô hoạt enzyme chỉ thị khác nhau; thiết bị hiện đại truyền nhiệt nhanh hơn nên có thể chỉ cần rất ngắn.]
+[TỰ GIẢI THÍCH: Hãy tự nói vì sao thời gian chần không có một con số duy nhất mà là một khoảng 3–15 phút, phụ thuộc sáu yếu tố. | đáp: Mỗi nguyên liệu có độ bền nhiệt enzyme, kích thước, phương pháp truyền nhiệt và tỉ lệ nước khác nhau, nên thời gian đủ để đạt nhiệt độ chần và vô hoạt enzyme chỉ thị khác nhau; thiết bị hiện đại truyền nhiệt nhanh hơn nên có thể chỉ cần rất ngắn.]
 
 [QUIZ]
-1. Chế độ chần – hấp trên slide là?
+1. Chế độ chần – hấp là?
   - A) 75–100 °C, 3–15 phút
   - B) 40–50 °C, 30–60 phút
   - C) 121 °C, 30 phút
   - D) 100–120 °C, 1–2 giây
   - đáp: A
   - vì sao: Ảnh slide ghi nhiệt độ 75–100 °C và thời gian 3–15 phút; sai B, C, D: không có trên slide (C là chế độ tiệt trùng ví dụ).
-2. Yếu tố nào KHÔNG nằm trong sáu yếu tố ảnh hưởng đến chế độ chần trên slide?
+2. Yếu tố nào KHÔNG nằm trong sáu yếu tố ảnh hưởng đến chế độ chần?
   - A) Kích thước nguyên liệu
   - B) Tỉ lệ nguyên liệu : dung dịch chần
   - C) Màu sắc bao bì
   - D) Phương pháp chần và làm nguội
   - đáp: C
   - vì sao: Slide không nhắc bao bì; sai A, B, D: đều là yếu tố của slide.
-3. Vì sao thời gian chần ở sách mới có thể ngắn hơn ở slide theo ghi chú lớp?
+3. Vì sao có tài liệu ghi thời gian chần ngắn hơn nhiều so với 3–15 phút?
   - A) Vì rau mới hơn
   - B) Vì thiết bị hiện đại phun trực diện hoặc đồng đều nhiệt độ
   - C) Vì enzyme yếu đi
   - D) Vì bỏ giai đoạn làm nguội
   - đáp: B
   - vì sao: Ghi chú lớp ghi đúng lý do này; sai A, C: không phải lý do cô nêu; sai D: làm nguội vẫn là giai đoạn của chần.
-4. Theo slide, chần hoặc ngâm trong dung dịch muối ăn hay acid nhằm mục đích chính nào?
+4. Chần hoặc ngâm trong dung dịch muối ăn hay acid nhằm mục đích chính nào?
   - A) Giữ màu
   - B) Tăng độ nhớt
   - C) Tạo vị mặn cho sản phẩm cuối
@@ -103,7 +103,7 @@
 
 ## Chương 2 – Thiết bị chần làm việc gián đoạn: nồi hai vỏ
 
-[HỎI TRƯỚC: Trong nồi hai vỏ, hơi nước có chạm vào nguyên liệu không? | đáp: Theo cấu tạo thì không, hơi nằm ở phòng hơi giữa hai vỏ. | vì sao: Slide chú thích vỏ trong 1 chứa nguyên liệu, vỏ ngoài 2 và phòng hơi 3 ở giữa; hơi vào phòng hơi qua ống 4 (suy từ chú thích, Cảnh 2.2).]
+[HỎI TRƯỚC: Trong nồi hai vỏ, hơi nước có chạm vào nguyên liệu không? | đáp: Theo cấu tạo thì không, hơi nằm ở phòng hơi giữa hai vỏ. | vì sao: Vỏ trong 1 chứa nguyên liệu, vỏ ngoài 2 và phòng hơi 3 ở giữa; hơi vào phòng hơi qua ống 4 (suy từ chú thích, Cảnh 2.2).]
 
 ### Cảnh 2.1 – Slide chia thiết bị chần – hấp thành làm việc gián đoạn với nồi hai vỏ và làm việc liên tục với băng tải
 
@@ -157,7 +157,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao hơi nước nằm giữa hai vỏ mà không trộn vào nguyên liệu và vì sao cần van tháo nước ngưng. | đáp: Hơi nhả nhiệt qua thành vỏ trong để đun nguyên liệu nên hơi và nguyên liệu tách riêng; khi nhả nhiệt hơi thành nước ngưng tích lại nên phải tháo qua van 6 để phòng hơi tiếp tục nhận hơi mới (suy luận từ cấu tạo trên slide).]
 
 [QUIZ]
-1. Trong nồi hai vỏ trên slide, bộ phận số 1 là?
+1. Trong nồi hai vỏ, bộ phận số 1 là?
   - A) Vỏ trong
   - B) Vỏ ngoài
   - C) Phòng hơi
@@ -171,7 +171,7 @@
   - D) 9
   - đáp: B
   - vì sao: Chú thích: 6 van tháo nước ngưng; sai A: 4 là ống dẫn hơi; sai C: 7 là van hơi an toàn; sai D: 9 là giá đỡ.
-3. Nồi hai vỏ thuộc nhóm thiết bị chần nào theo slide?
+3. Nồi hai vỏ thuộc nhóm thiết bị chần nào?
   - A) Làm việc liên tục
   - B) Làm việc gián đoạn
   - C) Tầng sôi
@@ -185,7 +185,7 @@
   - D) Trong áp kế
   - đáp: B
   - vì sao: Chú thích: 3 phòng hơi, 4 ống dẫn hơi; sai A: vỏ trong chứa nguyên liệu; sai C, D: không phải chỗ chứa hơi.
-5. Vì sao không nên học thuộc bảng thông số nồi trên slide 11?
+5. Vì sao không nên học thuộc từng con số thông số kỹ thuật của nồi hai vỏ?
   - A) Vì cô cấm
   - B) Vì OCR chỉ ghép được rời rạc, chưa biết hàng cột
   - C) Vì nồi không có thông số
@@ -258,14 +258,14 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao chần phun thường mất ít chất hòa tan hơn chần ngâm, và vì sao tầng sôi làm nguyên liệu nóng đều. | đáp: Phun chỉ cho nước chảy qua bề mặt nên nguyên liệu tiếp xúc ít nước hơn ngâm; ghi chú lớp nói tiếp xúc nước càng nhiều thì thất thoát càng nhiều. Tầng sôi nâng nguyên liệu lơ lửng và đảo trộn nên mỗi miếng nhận nhiệt từ mọi phía (kiến thức thêm).]
 
 [QUIZ]
-1. Theo slide, hai cách chần bằng nước nóng là?
+1. Hai cách chần bằng nước nóng là?
   - A) Ngâm và phun
   - B) Hấp và rang
   - C) Sấy và nướng
   - D) Chiên và luộc
   - đáp: A
   - vì sao: Slide ghi ngâm nguyên liệu trong nước chần và phun nước chần lên bề mặt; sai B, C, D: không nằm trong slide.
-2. Phương pháp chần nào có xu hướng ít tổn thất hơn theo ghi chú lớp (tiếp xúc nước ít hơn)?
+2. Phương pháp chần nào có xu hướng ít tổn thất hơn (tiếp xúc nước ít hơn)?
   - A) Ngâm
   - B) Phun
   - C) Luộc lâu
@@ -286,7 +286,7 @@
   - D) Hộp thủy tinh
   - đáp: B
   - vì sao: Slide 13 ghi đúng công dụng này; sai A, C, D: không nêu.
-5. Thiết bị nào trên slide thuộc nhóm làm việc liên tục?
+5. Thiết bị nào thuộc nhóm làm việc liên tục?
   - A) Nồi hai vỏ
   - B) Băng tải
   - C) Nồi có tay quay
@@ -302,7 +302,7 @@
 
 ## Chương 4 – Biến đổi sau chần, hạn chế và cách khắc phục (câu hỏi 2 và 3 của cô)
 
-[HỎI TRƯỚC: Chần bằng nước có làm mất vitamin không? | đáp: Có, và chần mất nhiều hơn hấp. | vì sao: Slide bất lợi nêu mất một số vitamin và ghi chần thì tổn thất dinh dưỡng nhiều hơn hấp (Cảnh 4.2).]
+[HỎI TRƯỚC: Chần bằng nước có làm mất vitamin không? | đáp: Có, và chần mất nhiều hơn hấp. | vì sao: Mất một số vitamin và ghi chần thì tổn thất dinh dưỡng nhiều hơn hấp (Cảnh 4.2).]
 
 ### Cảnh 4.1 – Biến đổi của nguyên liệu sau chần chia theo năm ô vật lý, hóa học, hóa lý, sinh học và hóa sinh
 
@@ -365,7 +365,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao nước chần có đường gần bằng độ khô của quả lại làm quả mất ít chất hòa tan hơn nước chần thuần. | đáp: Chất tan khuếch tán từ nơi nồng độ cao sang thấp; nước đường gần độ khô của quả làm chênh lệch nồng độ nhỏ nên chất hòa tan trong quả ít bị kéo ra nước chần; nhưng siro quá đặc lại làm quả teo (slide).]
 
 [QUIZ]
-1. Slide "Ảnh hưởng đến thực phẩm" có mấy ô và là gì?
+1. Chần – hấp ảnh hưởng đến thực phẩm theo những mặt (nhóm biến đổi) nào?
   - A) 5 ô: vật lý, hóa học, hóa lý, sinh học, hóa sinh
   - B) 3 ô: vật lý, hóa học, sinh học
   - C) 4 ô: nhiệt, ẩm, màu, mùi
@@ -379,14 +379,14 @@
   - D) Rau được ngâm đường
   - đáp: A
   - vì sao: Slide ghi chlorophyll trong môi trường acid hoặc có oxy thành pheophytin vàng xanh hoặc nâu; sai B: kiềm giữ xanh; sai C, D: không nêu.
-3. Cách nào giảm tổn thất chất hòa tan trong quả khi chần theo slide?
+3. Cách nào giảm tổn thất chất hòa tan trong quả khi chần?
   - A) Dùng nước đường nồng độ xấp xỉ độ khô của quả
   - B) Dùng nước lã thật nhiều
   - C) Chần thật lâu
   - D) Dùng siro càng đặc càng tốt
   - đáp: A
   - vì sao: Slide ghi đúng ý này; sai B, C: tăng tổn thất; sai D: siro cao làm quả teo.
-4. Chần hay hấp mất dinh dưỡng nhiều hơn theo slide?
+4. Chần hay hấp mất dinh dưỡng nhiều hơn?
   - A) Chần
   - B) Hấp
   - C) Bằng nhau
@@ -428,14 +428,14 @@ Nước vôi --giúp--> rau ít nhũn
 Làm không nhìn lại rồi đối chiếu; lịch ôn 1, 3, 7, 21 ngày.
 
 [ÔN RẢI: lịch: 1,3,7,21]
-1. Chế độ chần – hấp trên slide là gì? | từ: CNTP-N09-C1 | đáp: 75–100 °C, 3–15 phút.
+1. Chế độ chần – hấp là gì? | từ: CNTP-N09-C1 | đáp: 75–100 °C, 3–15 phút.
 2. Sáu yếu tố ảnh hưởng đến chế độ chần? | từ: CNTP-N09-C1 | đáp: Thời gian, nhiệt độ, bản chất nguyên liệu, kích thước, phương pháp chần và làm nguội, tỉ lệ nguyên liệu : dung dịch chần.
 3. Vì sao sách mới có khi ghi chần chỉ 30 giây? | từ: CNTP-N09-C1 | đáp: Thiết bị hiện đại phun trực diện hoặc đồng đều nhiệt độ (ghi chú lớp).
 4. Nồi hai vỏ có bộ phận số 3 và số 6 là gì? | từ: CNTP-N09-C2 | đáp: 3 phòng hơi, 6 van tháo nước ngưng.
-5. Thiết bị chần gián đoạn và liên tục trên slide là gì? | từ: CNTP-N09-C2 | đáp: Gián đoạn là nồi hai vỏ; liên tục là băng tải (và đường hầm).
+5. Thiết bị chần gián đoạn và liên tục là gì? | từ: CNTP-N09-C2 | đáp: Gián đoạn là nồi hai vỏ; liên tục là băng tải (và đường hầm).
 6. Hai cách chần bằng nước nóng là gì và cách nào tiếp xúc nước nhiều hơn? | từ: CNTP-N09-C3 | đáp: Ngâm và phun; ngâm tiếp xúc nhiều nước hơn.
 7. Tầng sôi hoạt động ra sao? | từ: CNTP-N09-C3 | đáp: Dòng chất lưu đi từ dưới lên nâng nguyên liệu lơ lửng, đảo trộn, nóng đều (kiến thức thêm).
-8. Slide Ảnh hưởng đến thực phẩm có các ô nào? | từ: CNTP-N09-C4 | đáp: Vật lý, hóa học, hóa lý, sinh học, hóa sinh.
+8. Chần – hấp gây những nhóm biến đổi nào ở thực phẩm? | từ: CNTP-N09-C4 | đáp: Vật lý, hóa học, hóa lý, sinh học, hóa sinh.
 9. Chlorophyll biến thành gì trong acid hoặc có oxy? | từ: CNTP-N09-C4 | đáp: Pheophytin màu vàng xanh hoặc nâu.
 10. Ba bất lợi của chần và hai cách khắc phục? | từ: CNTP-N09-C4 | đáp: Mất chất khô hòa tan, mềm nhũn, mất vitamin; khắc phục: nước đường gần độ khô quả, nước vôi, kiềm giữ màu, hấp hoặc phun.
 11. Enzyme chỉ thị của chần? | từ: CNTP-N05-C1 | đáp: Peroxidase.

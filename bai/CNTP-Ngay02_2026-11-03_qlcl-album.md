@@ -23,7 +23,7 @@
 
 ## Chương 1 – Bảy nguyên tắc quản lý chất lượng theo slide của cô
 
-[HỎI TRƯỚC: Hai nhà máy cùng có máy tốt và nguyên liệu tốt, nhưng một nhà máy vẫn liên tục bị trả hàng. Theo bạn nguyên nhân nằm ở máy móc hay ở cách quản lý? | đáp: Nhiều khả năng ở cách quản lý. | vì sao: Slide cô nhấn rằng chất lượng do mọi thành viên trong tổ chức tạo ra, không chỉ do máy móc, và bảy nguyên tắc là khung của cách quản lý đó (Cảnh 1.1).]
+[HỎI TRƯỚC: Hai nhà máy cùng có máy tốt và nguyên liệu tốt, nhưng một nhà máy vẫn liên tục bị trả hàng. Theo bạn nguyên nhân nằm ở máy móc hay ở cách quản lý? | đáp: Nhiều khả năng ở cách quản lý. | vì sao: Chất lượng do mọi thành viên trong tổ chức tạo ra, không chỉ do máy móc, và bảy nguyên tắc là khung của cách quản lý đó (Cảnh 1.1).]
 
 ### Cảnh 1.1 – Bảy nguyên tắc không xếp thứ tự ưu tiên và ba nguyên tắc đầu lấy khách hàng, lãnh đạo, mọi người làm gốc
 
@@ -75,14 +75,14 @@
 - Nhớ: Bằng chứng: dữ liệu → quyết định (cân bằng với kinh nghiệm) · Quan hệ: nhà cung cấp, khách hàng.
 
 [QUIZ]
-1. Theo ISO 9000:2015 và slide cô, có bao nhiêu nguyên tắc quản lý chất lượng?
+1. Theo ISO 9000:2015, có bao nhiêu nguyên tắc quản lý chất lượng?
   - A) 5
   - B) 6
   - C) 7
   - D) 10
   - đáp: C
   - vì sao: Slide vẽ bảy ô quanh nhãn ISO 9001 và các slide chi tiết đi từ nguyên tắc 1 đến 7; sai A, B, D: không khớp số ô trên slide.
-2. Quá trình (process) trong slide cô được mô tả là gì?
+2. Quá trình (process) được mô tả là gì?
   - A) Cách thức cụ thể để tiến hành một hoạt động
   - B) Tập hợp các hoạt động có quan hệ lẫn nhau hoặc tương tác để biến đổi đầu vào thành đầu ra
   - C) Văn bản hướng dẫn công nhân
@@ -119,7 +119,7 @@
 
 ## Chương 2 – Bậc thang các phương thức quản lý chất lượng
 
-[HỎI TRƯỚC: Nhà máy chỉ có người kiểm tra cuối dây chuyền để loại sản phẩm hỏng. Đây là bậc nào trên bậc thang quản lý chất lượng, và theo slide 05/11 còn mấy bậc cao hơn? | đáp: Bậc đầu (kiểm tra chất lượng); còn bốn bậc cao hơn. | vì sao: Slide mô tả kiểm tra là loại bỏ sản phẩm không đạt yêu cầu, sau đó là kiểm soát, đảm bảo, TQC và TQM (Cảnh 2.1).]
+[HỎI TRƯỚC: Nhà máy chỉ có người kiểm tra cuối dây chuyền để loại sản phẩm hỏng. Đây là bậc nào trên bậc thang quản lý chất lượng, và còn mấy bậc cao hơn? | đáp: Bậc đầu (kiểm tra chất lượng); còn bốn bậc cao hơn. | vì sao: Kiểm tra là loại bỏ sản phẩm không đạt yêu cầu, sau đó là kiểm soát, đảm bảo, TQC và TQM (Cảnh 2.1).]
 
 ### Cảnh 2.1 – Năm bậc thang đi từ loại bỏ sản phẩm lỗi đến bảo đảm lợi ích cho mọi bên liên quan
 
@@ -161,42 +161,42 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao một nhà máy chỉ tăng số người kiểm tra cuối dây chuyền thì chất lượng vẫn không tốt lên. | đáp: Kiểm tra chỉ phân loại và loại bỏ sản phẩm không đạt, không sửa nguyên nhân gây lỗi; theo slide cô, chất lượng cần được nhập thân từ nghiên cứu và thiết kế, và nhiều khuyết tật bắt nguồn từ các khâu đó.]
 
 [QUIZ]
-1. Theo slide 05/11, bậc "Kiểm tra chất lượng" được mô tả bằng câu nào?
+1. Bậc "Kiểm tra chất lượng" được mô tả bằng câu nào?
   - A) Xây dựng hệ thống bảo đảm chất lượng nhằm tạo niềm tin cho khách hàng
   - B) Con người đóng vai trò chủ đạo
   - C) Loại bỏ sản phẩm không đạt yêu cầu
   - D) Bảo đảm lợi ích cho tất cả các bên liên quan
   - đáp: C
   - vì sao: Đây là câu mô tả bậc thấp nhất; sai A: là bậc đảm bảo; sai B: là bậc TQC; sai D: là bậc TQM.
-2. Thứ tự đúng từ thấp lên cao của bậc thang theo slide 05/11 là?
+2. Thứ tự đúng từ thấp lên cao của bậc thang là?
   - A) Kiểm soát → Kiểm tra → Đảm bảo → TQC → TQM
   - B) Kiểm tra → Kiểm soát → Đảm bảo → TQC → TQM
   - C) Kiểm tra → Đảm bảo → Kiểm soát → TQM → TQC
   - D) Đảm bảo → Kiểm soát → Kiểm tra → TQC → TQM
   - đáp: B
   - vì sao: Slide đi từ kiểm tra loại bỏ sản phẩm lỗi lên TQM; sai A, C, D: đảo thứ tự các bậc.
-3. Bậc đảm bảo chất lượng trên slide nhằm mục đích chính nào?
+3. Bậc đảm bảo chất lượng nhằm mục đích chính nào?
   - A) Loại bỏ sản phẩm lỗi
   - B) Tối ưu nguồn lực của doanh nghiệp
   - C) Tạo niềm tin cho khách hàng và thỏa mãn khách hàng
   - D) Kiểm soát 4M
   - đáp: C
   - vì sao: Slide ghi xây dựng hệ thống bảo đảm chất lượng nhằm tạo niềm tin cho khách hàng; sai D: kiểm soát 4M là bậc kiểm soát.
-4. Chữ nào KHÔNG nằm trong 6M của slide?
+4. Chữ nào KHÔNG nằm trong 6M?
   - A) Method
   - B) Measurement
   - C) Milieu
   - D) Money
   - đáp: D
   - vì sao: Sáu chữ M là Materials, Method, Machines, Measurement, Manpower, Milieu; sai A, B, C: đều thuộc 6M.
-5. Quan niệm nào sau đây được slide coi là SAI?
+5. Quan niệm nào sau đây là SAI về quản lý chất lượng?
   - A) Chất lượng được đảm bảo nhờ kiểm tra
   - B) Chất lượng cần nhập thân vào sản phẩm từ thiết kế
   - C) Chất lượng đo được bằng chi phí không chất lượng
   - D) Chất lượng là mục tiêu chiến lược của doanh nghiệp
   - đáp: A
   - vì sao: Slide nêu kiểm tra chỉ phân loại, sàng lọc nên không đảm bảo hay cải tiến được chất lượng; sai B, C, D: là điều slide khuyên làm.
-6. [TỰ LUẬN] Nêu năm bậc thang quản lý chất lượng theo slide 05/11 kèm câu mô tả ngắn của từng bậc. | mẫu: Kiểm tra: loại bỏ sản phẩm không đạt yêu cầu; Kiểm soát: kiểm soát các yếu tố cơ bản 4M; Đảm bảo: xây dựng hệ thống bảo đảm chất lượng để tạo niềm tin cho khách hàng; TQC: con người đóng vai trò chủ đạo, tối ưu hóa nguồn lực; TQM: quản lý toàn diện, bảo đảm lợi ích cho mọi bên liên quan.
+6. [TỰ LUẬN] Nêu năm bậc thang quản lý chất lượng kèm câu mô tả ngắn của từng bậc. | mẫu: Kiểm tra: loại bỏ sản phẩm không đạt yêu cầu; Kiểm soát: kiểm soát các yếu tố cơ bản 4M; Đảm bảo: xây dựng hệ thống bảo đảm chất lượng để tạo niềm tin cho khách hàng; TQC: con người đóng vai trò chủ đạo, tối ưu hóa nguồn lực; TQM: quản lý toàn diện, bảo đảm lợi ích cho mọi bên liên quan.
 [/QUIZ]
 
 [TÓM: Bậc thang đi từ kiểm tra rồi kiểm soát rồi đảm bảo rồi TQC rồi TQM và buổi 1 chỉ vẽ bốn bậc | TQM bảo đảm lợi ích cho mọi bên liên quan với cải tiến liên tục | Kiểm tra chỉ sàng lọc nên chất lượng phải nhập thân từ thiết kế và 6M giúp tìm nguyên nhân]
@@ -333,7 +333,7 @@
   - D) ISO/TS 22002-1
   - đáp: B
   - vì sao: ISO 9001 áp dụng cho tổ chức mọi quy mô, mọi ngành; sai A và C: hướng tới an toàn thực phẩm trong chuỗi thực phẩm.
-2. Theo slide cô, muốn xây dựng HACCP trước tiên phải có gì?
+2. Muốn xây dựng HACCP trước tiên phải có gì?
   - A) GMP và SSOP
   - B) FSSC 22000
   - C) BRCGS
@@ -534,10 +534,10 @@ FSSC 22000 --xây trên--> ISO 22000
 Làm không nhìn lại rồi đối chiếu; lịch ôn 1, 3, 7, 21 ngày.
 
 [ÔN RẢI: lịch: 1,3,7,21]
-1. Kể bảy nguyên tắc quản lý chất lượng theo slide cô. | từ: CNTP-N02-C1 | đáp: Hướng vào khách hàng, sự lãnh đạo, sự tham gia của mọi người, tiếp cận theo quá trình, cải tiến, quyết định dựa trên bằng chứng, quản lý mối quan hệ.
+1. Kể bảy nguyên tắc quản lý chất lượng. | từ: CNTP-N02-C1 | đáp: Hướng vào khách hàng, sự lãnh đạo, sự tham gia của mọi người, tiếp cận theo quá trình, cải tiến, quyết định dựa trên bằng chứng, quản lý mối quan hệ.
 2. Quá trình khác quy trình thế nào? | từ: CNTP-N02-C1 | đáp: Quá trình = WHAT, chuỗi hoạt động biến đầu vào thành đầu ra; quy trình hay thủ tục = HOW, cách thức cụ thể thực hiện hoạt động.
-3. PDCA lặp từ đâu đến đâu trên hình bậc thang của slide? | từ: CNTP-N02-C1 | đáp: Từ hiện trạng đến chuẩn quốc gia rồi chuẩn quốc tế, gọi là cải tiến liên tục.
-4. Năm bậc thang quản lý chất lượng theo slide 05/11 là gì? | từ: CNTP-N02-C2 | đáp: Kiểm tra, kiểm soát, đảm bảo, TQC, TQM.
+3. PDCA lặp từ đâu đến đâu? | từ: CNTP-N02-C1 | đáp: Từ hiện trạng đến chuẩn quốc gia rồi chuẩn quốc tế, gọi là cải tiến liên tục.
+4. Năm bậc thang quản lý chất lượng là gì? | từ: CNTP-N02-C2 | đáp: Kiểm tra, kiểm soát, đảm bảo, TQC, TQM.
 5. Vì sao kiểm tra không đảm bảo được chất lượng? | từ: CNTP-N02-C2 | đáp: Kiểm tra chỉ phân loại, sàng lọc sản phẩm; chất lượng cần nhập thân từ nghiên cứu, thiết kế.
 6. Từ khóa phân biệt QA với QC theo ISO 9000:2015? | từ: CNTP-N02-C3 | đáp: QA: mang lại lòng tin rằng yêu cầu sẽ được thực hiện; QC: thực hiện các yêu cầu.
 7. Mẻ 1000 kg đo 13,1 °Bx, đưa về 12,0 °Bx cần thêm bao nhiêu nước? | từ: CNTP-N02-C3 | đáp: Khoảng 91,7 kg (9,2% khối lượng mẻ), mô hình giả định Brix là phần trăm chất khô.

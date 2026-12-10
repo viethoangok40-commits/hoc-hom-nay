@@ -14,16 +14,16 @@
 3. Giải BT1–BT4 bằng cân bằng chất khô và quy tắc đường chéo, rồi viết đúng cấu trúc bốn đoạn cho đề Task 2 dạng thảo luận hai quan điểm.
 
 [NHỚ LẠI]
-1. Mục 3.3.3 của slide GMP chia việc giám sát thông số công nghệ cốt lõi thành những đại lượng nào? | từ: CNTP-N04-C4 | đáp: Nhiệt độ, thời gian, áp suất, pH, hoạt độ nước aw tại công đoạn trọng yếu, và thiết bị đo luôn được hiệu chuẩn.
+1. Mục 3.3.3 chia việc giám sát thông số công nghệ cốt lõi thành những đại lượng nào? | từ: CNTP-N04-C4 | đáp: Nhiệt độ, thời gian, áp suất, pH, hoạt độ nước aw tại công đoạn trọng yếu, và thiết bị đo luôn được hiệu chuẩn.
 2. FEFO khác FIFO thế nào? | từ: CNTP-N04-C4 | đáp: FIFO xuất lô vào trước, FEFO xuất lô hết hạn trước.
-3. Trong hình tháp của slide Chương 3, HACCP đứng trên nền nào? | từ: CNTP-N04-C3 | đáp: Trên PRP, gồm GMP và SSOP.
+3. Trong hình tháp, HACCP đứng trên nền nào? | từ: CNTP-N04-C3 | đáp: Trên PRP, gồm GMP và SSOP.
 [/NHỚ LẠI]
 
 ---
 
 ## Chương 1 – Chần: ba giai đoạn, mục đích trên slide và enzyme chỉ thị
 
-[HỎI TRƯỚC: Chần rau có phải để diệt hết vi sinh vật không? | đáp: Không, chỉ tiêu diệt một phần vi sinh vật. | vì sao: Slide 5 ghi mục đích là tiêu diệt một phần vi sinh vật, còn mục đích đầu là đình chỉ các quá trình sinh hóa (Cảnh 1.4).]
+[HỎI TRƯỚC: Chần rau có phải để diệt hết vi sinh vật không? | đáp: Không, chỉ tiêu diệt một phần vi sinh vật. | vì sao: Mục đích là tiêu diệt một phần vi sinh vật, còn mục đích đầu là đình chỉ các quá trình sinh hóa (Cảnh 1.4).]
 
 ### Cảnh 1.1 – Chần là xử lý nhiệt bằng nước nóng hoặc hơi nước gồm ba giai đoạn gia nhiệt, giữ nhiệt và làm nguội nhanh
 
@@ -79,14 +79,14 @@
   - D) Polyphenoloxidase
   - đáp: A
   - vì sao: LVVM tr.222 nêu peroxidase là enzyme bền nhiệt nhất và là chỉ thị đánh giá chần đạt yêu cầu; sai B, C, D: không được sách dùng làm chỉ thị.
-2. Ba giai đoạn của chần theo giáo trình, đúng thứ tự, là?
+2. Ba giai đoạn của chần, đúng thứ tự, là?
   - A) Gia nhiệt → giữ nhiệt → làm nguội nhanh
   - B) Làm nguội → gia nhiệt → giữ nhiệt
   - C) Giữ nhiệt → gia nhiệt → làm nguội
   - D) Gia nhiệt → làm nguội → giữ nhiệt
   - đáp: A
   - vì sao: Phải đưa nguyên liệu lên nhiệt độ chần, giữ đủ thời gian rồi hạ nhiệt nhanh; sai B, C, D: đảo thứ tự.
-3. Theo slide 5, chần – hấp tác động thế nào đến vi sinh vật?
+3. Chần – hấp tác động thế nào đến vi sinh vật?
   - A) Tiêu diệt toàn bộ vi sinh vật
   - B) Tiêu diệt một phần vi sinh vật
   - C) Không ảnh hưởng gì
@@ -107,7 +107,7 @@
   - D) Vì tinh bột không hồ hóa
   - đáp: B
   - vì sao: LVVM tr.225 nêu oxy hóa polyphenol, thủy phân pectin, oxy hóa chất béo xảy ra khi nhiệt tăng chậm; sai A, C, D: không phải lý do sách nêu.
-6. [TỰ LUẬN] Nêu ba giai đoạn của chần và bốn trong tám mục đích trên slide 5. | mẫu: Gia nhiệt → giữ nhiệt → làm nguội nhanh. Mục đích: đình chỉ enzyme oxi hóa khử; màu sắc ổn định, sáng; bài khí; tiêu diệt một phần vi sinh vật; (còn: đổi cấu trúc, bóc vỏ, protein chắc, hương vị chín).
+6. [TỰ LUẬN] Nêu ba giai đoạn của chần và bốn trong tám mục đích. | mẫu: Gia nhiệt → giữ nhiệt → làm nguội nhanh. Mục đích: đình chỉ enzyme oxi hóa khử; màu sắc ổn định, sáng; bài khí; tiêu diệt một phần vi sinh vật; (còn: đổi cấu trúc, bóc vỏ, protein chắc, hương vị chín).
 [/QUIZ]
 
 [TÓM: Chần là xử lý bằng nước nóng hoặc hơi nước qua ba giai đoạn gia nhiệt giữ nhiệt làm nguội nhanh | Slide 5 nêu tám mục đích mở đầu bằng đình chỉ quá trình sinh hóa và chỉ tiêu diệt một phần vi sinh vật | Peroxidase là enzyme chỉ thị vì bền nhiệt nhất và dễ kiểm tra còn D và z đo độ bền nhiệt]
@@ -116,7 +116,7 @@
 
 ## Chương 2 – Chần: yếu tố ảnh hưởng, bảng vitamin C, thiết bị hơi nước và bài báo 2026
 
-[HỎI TRƯỚC: Chần bằng hơi nước hay bằng nước nóng thì mất vitamin C nhiều hơn? | đáp: Nước nóng mất nhiều hơn. | vì sao: Bảng 2.1.16.1 cho đậu mất 29,1% (nước nóng, nguội nước lạnh) so với 24,2% (hơi nước, nguội nước lạnh) (Cảnh 2.2).]
+[HỎI TRƯỚC: Chần bằng hơi nước hay bằng nước nóng thì mất vitamin C nhiều hơn? | đáp: Nước nóng mất nhiều hơn. | vì sao: Đậu mất 29,1% (nước nóng, nguội nước lạnh) so với 24,2% (hơi nước, nguội nước lạnh) (Cảnh 2.2).]
 
 ### Cảnh 2.1 – Nhiệt độ và thời gian là hai thông số quan trọng nhất của chần nhưng tăng quá mức thì chất lượng giảm
 
@@ -165,31 +165,31 @@
 - Tự làm: Ở đậu, chuyển từ làm nguội nước lạnh sang không khí lạnh khi chần bằng hơi nước giảm tổn thất bao nhiêu điểm phần trăm? | đáp: 24,2 − 14,0 = 10,2
 [/VÍ DỤ GIẢI]
 
-[TỰ GIẢI THÍCH: Hãy tự nói vì sao hơi nước lại mất ít vitamin C hơn nước nóng, theo bảng 2.1.16.1 và theo nhược điểm của hơi nước. | đáp: Bảng cho hơi nước mất ít hơn ở cả hai kiểu làm nguội (24,2% so với 29,1% ở đậu). Sách giải thích hơi nước ít tổn thất dinh dưỡng vì không ngâm trong nước, nhưng đổi lại không rửa trôi được bụi bẩn và vi sinh vật bám bề mặt.]
+[TỰ GIẢI THÍCH: Hãy tự nói vì sao hơi nước lại mất ít vitamin C hơn nước nóng và theo nhược điểm của hơi nước. | đáp: Bảng cho hơi nước mất ít hơn ở cả hai kiểu làm nguội (24,2% so với 29,1% ở đậu). Sách giải thích hơi nước ít tổn thất dinh dưỡng vì không ngâm trong nước, nhưng đổi lại không rửa trôi được bụi bẩn và vi sinh vật bám bề mặt.]
 
 [QUIZ]
-1. Theo giáo trình, hai thông số công nghệ quan trọng nhất của chần là?
+1. Hai thông số công nghệ quan trọng nhất của chần là?
   - A) Nhiệt độ và thời gian
   - B) Áp suất và độ ẩm
   - C) Kích thước và màu sắc
   - D) pH và độ nhớt
   - đáp: A
   - vì sao: LVVM tr.225 nêu nhiệt độ và thời gian; sai B, C, D: không phải hai thông số chính.
-2. Trong bảng 2.1.16.1, cách nào làm mất vitamin C ít nhất ở đậu?
+2. Cách nào làm mất vitamin C ít nhất ở đậu?
   - A) Nước nóng, làm nguội nước lạnh
   - B) Nước nóng, làm nguội không khí lạnh
   - C) Hơi nước, làm nguội nước lạnh
   - D) Hơi nước, làm nguội không khí lạnh
   - đáp: D
   - vì sao: Hàng này chỉ mất 14,0%; sai A: 29,1% là cao nhất; sai B: 25,0%; sai C: 24,2%.
-3. Theo chú thích slide hệ thống chần bằng hơi nước, nơi xảy ra quá trình chần là bộ phận số mấy?
-  - A) 3
-  - B) 1
-  - C) 4
-  - D) 7
+3. Trong hệ thống chần bằng hơi nước, quá trình chần xảy ra ở bộ phận nào?
+  - A) Thiết bị nâng nằm sau đường hầm gia nhiệt (bộ phận 3)
+  - B) Thiết bị nâng đưa nguyên liệu vào (bộ phận 1)
+  - C) Vùng làm nguội (bộ phận 4)
+  - D) Cửa tháo sản phẩm (bộ phận 7)
   - đáp: A
   - vì sao: Slide ghi 3 là thiết bị nâng nơi xảy ra quá trình chần; sai B: 1 nạp nguyên liệu vào vùng gia nhiệt; sai C: 4 là vùng làm nguội; sai D: 7 là cửa tháo.
-4. So với chần bằng nước nóng, chần bằng hơi nước có nhược điểm nào theo giáo trình?
+4. So với chần bằng nước nóng, chần bằng hơi nước có nhược điểm nào?
   - A) Tổn thất dinh dưỡng nhiều hơn
   - B) Không rửa trôi được bụi bẩn và vi sinh vật bám bề mặt
   - C) Thiết bị khó vệ sinh hơn
@@ -203,7 +203,7 @@
   - D) Catalase
   - đáp: B
   - vì sao: Bài nêu LOX nhạy hơn POD dù POD là chỉ báo thực tế; sai A: là chỉ báo thực tế nhưng không nhạy nhất; sai C, D: không được nêu.
-6. [TỰ LUẬN] Kể thứ tự đi của nguyên liệu qua bảy bộ phận trên slide và nói bộ phận nào là nơi chần. | mẫu: Cửa nạp 5 → thiết bị nâng 1 → đường hầm gia nhiệt 2 (hơi vào qua cửa 6) → thiết bị nâng 3 (nơi xảy ra chần) → vùng làm nguội 4 → cửa tháo 7.
+6. [TỰ LUẬN] Kể thứ tự đi của nguyên liệu qua bảy bộ phận và nói bộ phận nào là nơi chần. | mẫu: Cửa nạp 5 → thiết bị nâng 1 → đường hầm gia nhiệt 2 (hơi vào qua cửa 6) → thiết bị nâng 3 (nơi xảy ra chần) → vùng làm nguội 4 → cửa tháo 7.
 [/QUIZ]
 
 [TÓM: Nhiệt độ và thời gian là hai thông số chính nhưng tăng quá mức thì chất lượng giảm | Bảng 2.1.16.1 cho hơi nước kèm không khí lạnh mất ít vitamin C nhất 14,0 phần trăm ở đậu và hệ thống chần hơi nước đi theo thứ tự 5 1 2 3 4 7 | Bài báo 2026 nêu peroxidase là chỉ thị thực tế còn lipoxygenase nhạy hơn nhưng chỉ làm trên đậu cô ve ở phòng thí nghiệm]
@@ -212,7 +212,7 @@
 
 ## Chương 3 – Thanh trùng và tiệt trùng: khái niệm, D, z, F₀ và nhiệt độ tâm
 
-[HỎI TRƯỚC: Hộp sữa tiệt trùng để cả năm, bên trong có còn vi sinh vật nào không? | đáp: Có thể còn một số rất ít, vì đó là vô trùng công nghiệp. | vì sao: Sách định nghĩa thực phẩm vô trùng công nghiệp là không chứa vi sinh vật gây bệnh, chỉ còn vi sinh vật không gây bệnh với số lượng rất hạn chế (Cảnh 3.1).]
+[HỎI TRƯỚC: Hộp sữa tiệt trùng để cả năm, bên trong có còn vi sinh vật nào không? | đáp: Có thể còn một số rất ít, vì đó là vô trùng công nghiệp. | vì sao: Thực phẩm vô trùng công nghiệp là không chứa vi sinh vật gây bệnh, chỉ còn vi sinh vật không gây bệnh với số lượng rất hạn chế (Cảnh 3.1).]
 
 ### Cảnh 3.1 – Tiệt trùng diệt toàn bộ vi sinh vật còn thanh trùng chỉ diệt vi sinh vật gây bệnh nên có khái niệm vô trùng công nghiệp
 
@@ -635,9 +635,9 @@ Làm không nhìn lại rồi đối chiếu; lịch ôn 1, 3, 7, 21 ngày.
 
 [ÔN RẢI: lịch: 1,3,7,21]
 1. Kể ba giai đoạn của chần và enzyme chỉ thị. | từ: CNTP-N05-C1 | đáp: Gia nhiệt, giữ nhiệt, làm nguội nhanh; enzyme chỉ thị là peroxidase.
-2. Slide 5 nói chần – hấp tác động thế nào đến vi sinh vật? | từ: CNTP-N05-C1 | đáp: Tiêu diệt một phần vi sinh vật, không diệt hết.
+2. Chần – hấp tác động thế nào đến vi sinh vật? | từ: CNTP-N05-C1 | đáp: Tiêu diệt một phần vi sinh vật, không diệt hết.
 3. Cách chần nào mất ít vitamin C nhất ở đậu và bao nhiêu phần trăm? | từ: CNTP-N05-C2 | đáp: Hơi nước kèm làm nguội không khí lạnh, 14,0%.
-4. Thứ tự bảy bộ phận trong hệ thống chần hơi nước trên slide? | từ: CNTP-N05-C2 | đáp: Cửa nạp 5, nâng 1, hầm gia nhiệt 2 (hơi vào qua 6), nâng 3 (chần), làm nguội 4, cửa tháo 7.
+4. Thứ tự bảy bộ phận trong hệ thống chần hơi nước? | từ: CNTP-N05-C2 | đáp: Cửa nạp 5, nâng 1, hầm gia nhiệt 2 (hơi vào qua 6), nâng 3 (chần), làm nguội 4, cửa tháo 7.
 5. Khác nhau giữa tiệt trùng và thanh trùng? | từ: CNTP-N05-C3 | đáp: Tiệt trùng diệt toàn bộ vi sinh vật và vô hoạt enzyme; thanh trùng diệt vi sinh vật gây bệnh, còn bào tử.
 6. Định nghĩa D và z. | từ: CNTP-N05-C3 | đáp: D là thời gian để số tế bào hoặc hoạt tính giảm 10 lần; z là khoảng nhiệt độ làm D giảm 10 lần.
 7. Mẫu 10⁹ tế bào, D = 1 phút, xử lý 10 phút còn bao nhiêu? | từ: CNTP-N05-C3 | đáp: 0,1 tế bào kỳ vọng (xác suất 10% mẫu còn tế bào sống).
@@ -645,7 +645,7 @@ Làm không nhìn lại rồi đối chiếu; lịch ôn 1, 3, 7, 21 ngày.
 9. Thiết bị bản mỏng dùng cho nhóm nào? | từ: CNTP-N05-C4 | đáp: Thực phẩm lỏng xử lý ngoài bao bì.
 10. BT1 đáp số và cách giải. | từ: CNTP-N05-C5 | đáp: 75 ml; 100×15 + V×50 = 30×(100 + V) hoặc đường chéo 15 : 20.
 11. Thùng quay dùng để phối trộn gì? | từ: CNTP-N05-C5 | đáp: Vật liệu rời.
-12. Nêu thông số công nghệ cốt lõi mà GMP mục 3.3.3 yêu cầu giám sát. | từ: CNTP-N04-C4 | đáp: Nhiệt độ, thời gian, áp suất, pH, aw và hiệu chuẩn thiết bị đo.
+12. Nêu các thông số công nghệ cốt lõi mà GMP yêu cầu giám sát. | từ: CNTP-N04-C4 | đáp: Nhiệt độ, thời gian, áp suất, pH, aw và hiệu chuẩn thiết bị đo.
 [/ÔN RẢI]
 
 **Bài sau:** CNTP-Ngay06.

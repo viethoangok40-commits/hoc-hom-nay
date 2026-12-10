@@ -14,16 +14,16 @@
 3. Nêu ba nhóm biện pháp phòng ngừa vi sinh, nguyên nhân và cách phòng ngừa mối nguy hóa học và vật lý, tám nhóm chất gây dị ứng theo TCVN 7087:2013 và việc ghi nhãn khác nhau giữa các nước.
 
 [NHỚ LẠI]
-1. Hình tháp của slide Chương 3 xếp HACCP, PRP, GMP và SSOP như thế nào? | từ: CNTP-N04-C3 | đáp: HACCP nằm trên PRP, PRP gồm GMP và SSOP.
+1. Hình tháp xếp HACCP, PRP, GMP và SSOP như thế nào? | từ: CNTP-N04-C3 | đáp: HACCP nằm trên PRP, PRP gồm GMP và SSOP.
 2. Mục 3.3.3 của GMP ngăn ô nhiễm chéo bằng cách nào? | từ: CNTP-N04-C4 | đáp: Phân luồng một chiều từ vùng bẩn sang vùng sạch và biệt lập khu xử lý nguyên liệu thô với khu đóng gói thành phẩm.
-3. SSOP có bao nhiêu lĩnh vực theo slide và SSOP 2 nói về gì? | từ: CNTP-N04-C4 | đáp: 11 lĩnh vực; SSOP 2 là an toàn nước đá, lấy mẫu kiểm nghiệm tối thiểu 6 tháng một lần.
+3. SSOP có bao nhiêu lĩnh vực và SSOP 2 nói về gì? | từ: CNTP-N04-C4 | đáp: 11 lĩnh vực; SSOP 2 là an toàn nước đá, lấy mẫu kiểm nghiệm tối thiểu 6 tháng một lần.
 [/NHỚ LẠI]
 
 ---
 
 ## Chương 1 – HACCP là gì, vì sao đứng trên GMP và SSOP, bảy nguyên tắc và mười hai bước
 
-[HỎI TRƯỚC: Một công ty muốn xây HACCP nhưng chưa có GMP và SSOP. Theo slide 12/11, họ nên làm gì trước? | đáp: Xây GMP và SSOP trước, vì muốn xây dựng HACCP trước tiên phải có hai chương trình này. | vì sao: Slide mục 4.2 nêu đúng điều kiện đó (Cảnh 1.2).]
+[HỎI TRƯỚC: Một công ty muốn xây HACCP nhưng chưa có GMP và SSOP. Họ nên làm gì trước? | đáp: Xây GMP và SSOP trước, vì muốn xây dựng HACCP trước tiên phải có hai chương trình này. | vì sao: GMP và SSOP là nền vệ sinh chung; nếu nền này chưa có thì HACCP phải gánh quá nhiều mối nguy và không kiểm soát nổi (Cảnh 1.2).]
 
 ### Cảnh 1.1 – HACCP là hệ thống phòng ngừa phân tích mối nguy và kiểm soát tại điểm tới hạn nhưng không bảo đảm an toàn tuyệt đối
 
@@ -64,7 +64,7 @@
 - Kiến thức thêm, cần đối chiếu bài giảng: theo hiểu biết của mình quy định HACCP thủy sản của FDA được đăng ngày 18/12/1995 và có hiệu lực 18/12/1997, nên mốc trên slide có thể là ngày có hiệu lực; hỏi lại cô khi học mốc này.
 - Nhớ: 1959 NASA · 1971 công bố (3 nguyên tắc) · 1993 Codex · 2005 ISO 22000 · VN: 1991 tập huấn, 2005 QĐ 43, 2018 NĐ 15.
 
-[TỰ GIẢI THÍCH: Hãy tự nói vì sao slide nhấn mạnh HACCP không phải là bảo đảm an toàn tuyệt đối mà chỉ tối thiểu hóa rủi ro. | đáp: HACCP là hệ thống phòng ngừa dựa trên phân tích mối nguy và kiểm soát tại điểm tới hạn; nó giảm xác suất và hậu quả của mối nguy nhưng không loại bỏ hết mọi rủi ro, nên vẫn cần GMP, SSOP và thẩm tra liên tục.]
+[TỰ GIẢI THÍCH: Hãy tự nói vì sao HACCP không phải là bảo đảm an toàn tuyệt đối mà chỉ tối thiểu hóa rủi ro. | đáp: HACCP là hệ thống phòng ngừa dựa trên phân tích mối nguy và kiểm soát tại điểm tới hạn; nó giảm xác suất và hậu quả của mối nguy nhưng không loại bỏ hết mọi rủi ro, nên vẫn cần GMP, SSOP và thẩm tra liên tục.]
 
 [QUIZ]
 1. Chữ H đầu tiên trong HACCP là viết tắt của?
@@ -74,35 +74,35 @@
   - D) Handling
   - đáp: A
   - vì sao: Slide ghi H là Hazard (mối nguy); sai B, C, D: không có trên slide, Handling chỉ xuất hiện trong chú thích tiếng Anh của chữ Control.
-2. Theo slide 4.2, trước tiên muốn xây dựng HACCP phải có?
+2. Trước tiên muốn xây dựng HACCP phải có?
   - A) Chứng nhận ISO 22000
   - B) GMP và SSOP
   - C) Hệ thống truy xuất ở mọi khâu
   - D) Nhóm khách hàng lớn
   - đáp: B
   - vì sao: Slide 4.2 nêu rõ GMP và SSOP là điều kiện phần cứng làm nền; sai A: ISO 22000 ra đời năm 2005 và tích hợp HACCP chứ không phải điều kiện trước.
-3. Slide nói gì về mức độ an toàn mà HACCP mang lại?
+3. HACCP mang lại mức độ an toàn như thế nào?
   - A) Bảo đảm an toàn tuyệt đối cho mọi lô sản phẩm
   - B) Không phải bảo đảm tuyệt đối, được thiết kế để tối thiểu hóa rủi ro của các mối nguy
   - C) Chỉ bảo đảm về chất lượng cảm quan
   - D) Chỉ áp dụng cho xuất khẩu
   - đáp: B
   - vì sao: Slide 4.1 nói HACCP không phải hệ thống không có rủi ro; sai A: ngược với slide; sai D: slide không giới hạn ở xuất khẩu.
-4. Số nguyên tắc và số bước xây dựng HACCP trên slide lần lượt là?
+4. Số nguyên tắc và số bước xây dựng HACCP lần lượt là?
   - A) 5 nguyên tắc và 7 bước
   - B) 7 nguyên tắc và 12 bước
   - C) 12 nguyên tắc và 7 bước
   - D) 7 nguyên tắc và 7 bước
   - đáp: B
   - vì sao: Slide có bảy nguyên tắc và mười hai bước xây dựng; sai A, C, D: đổi hoặc lặp số.
-5. Bước 6 trong 12 bước theo slide là?
+5. Bước 6 trong 12 bước là?
   - A) Thành lập nhóm HACCP
   - B) Xác định các điểm kiểm soát tới hạn
   - C) Tiến hành phân tích mối nguy và xác định biện pháp kiểm soát
   - D) Thiết lập hệ thống tài liệu và lưu trữ hồ sơ
   - đáp: C
   - vì sao: Bước 1 là nhóm HACCP, bước 7 là xác định CCP, bước 12 là hồ sơ; sai A, B, D: đó là bước 1, 7 và 12.
-6. Năm 1959, theo slide, ai phối hợp nghiên cứu hệ thống kiểm soát an toàn thực phẩm cho phi hành gia?
+6. Năm 1959, ai phối hợp nghiên cứu hệ thống kiểm soát an toàn thực phẩm cho phi hành gia?
   - A) FDA và Codex
   - B) NASA và Pillsbury
   - C) EU và Bộ Y tế
@@ -118,7 +118,7 @@
 
 ## Chương 2 – Mối nguy, rủi ro và thang điểm khả năng xảy ra nhân hậu quả
 
-[HỎI TRƯỚC: Một mối nguy rất hiếm khi xảy ra nhưng nếu xảy ra thì có thể gây tử vong. Theo slide, mức rủi ro được tính từ những yếu tố nào? | đáp: Từ khả năng xảy ra và hậu quả hay mức độ nghiêm trọng: Rủi ro = khả năng xảy ra × hậu quả. | vì sao: Slide 4.3 nêu đúng công thức này (Cảnh 2.2).]
+[HỎI TRƯỚC: Một mối nguy rất hiếm khi xảy ra nhưng nếu xảy ra thì có thể gây tử vong. Mức rủi ro được tính từ những yếu tố nào? | đáp: Từ khả năng xảy ra và hậu quả hay mức độ nghiêm trọng: Rủi ro = khả năng xảy ra × hậu quả. | vì sao: Rủi ro bằng khả năng xảy ra nhân hậu quả, nên phải biết cả hai yếu tố mới tính được (Cảnh 2.2).]
 
 ### Cảnh 2.1 – Mối nguy là bất cứ thứ gì có khả năng gây tổn thương, ốm hay tử vong nếu không được kiểm soát và gồm bốn nhóm
 
@@ -160,35 +160,35 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao hai mối nguy có điểm rủi ro bằng nhau vẫn có thể cần xử lý khác nhau. | đáp: Điểm rủi ro là tích nên 5 × 1 và 1 × 5 cùng bằng 5, nhưng một bên hay xảy ra mà nhẹ còn bên kia hiếm mà gây tử vong; cách kiểm soát và mức ưu tiên khác nhau, nên phải xem từng thành phần chứ không chỉ điểm tổng (kiến thức thêm, cần đối chiếu bài giảng).]
 
 [QUIZ]
-1. Theo slide 4.3, mối nguy (hazard) là?
+1. Mối nguy (hazard) là?
   - A) Bất cứ thứ gì có khả năng gây tổn thương, ốm hay tử vong cho người tiêu dùng nếu không được kiểm soát
   - B) Xác suất xảy ra của một sự cố
   - C) Một điểm trên dây chuyền
   - D) Chi phí thu hồi sản phẩm
   - đáp: A
   - vì sao: Slide định nghĩa như vậy; sai B: xác suất là một thành phần của rủi ro, không phải mối nguy.
-2. Bốn nhóm mối nguy trên slide gồm?
+2. Bốn nhóm mối nguy gồm?
   - A) Vật lý, hóa học, vi sinh, chất gây dị ứng
   - B) Vật lý, hóa học, kinh tế, pháp lý
   - C) Vi sinh, cảm quan, bao bì, vận chuyển
   - D) Con người, máy móc, vật liệu, môi trường
   - đáp: A
   - vì sao: Slide 4.3 liệt kê bốn nhóm này; sai D: đó là các nhóm của sơ đồ xương cá 6M.
-3. Công thức rủi ro trên slide là?
+3. Công thức rủi ro là?
   - A) Rủi ro = khả năng xảy ra + hậu quả
   - B) Rủi ro = khả năng xảy ra × hậu quả
   - C) Rủi ro = hậu quả ÷ khả năng xảy ra
   - D) Rủi ro = khả năng xảy ra − hậu quả
   - đáp: B
   - vì sao: Slide ghi Risk = khả năng xảy ra × hậu quả; sai A, C, D: không phải phép tính của slide.
-4. Mức 5 của thang khả năng xảy ra (very likely) ứng với xác suất nào trên slide?
+4. Mức 5 của thang khả năng xảy ra (very likely) ứng với xác suất nào?
   - A) 1/1.000.000
   - B) 1/10.000
   - C) 1/1.000
   - D) 1/100
   - đáp: D
   - vì sao: Slide ghi mức 5 là 1/100; sai A: đó là mức 1; sai B: mức 3; sai C: mức 4.
-5. Hậu quả mức 3 (moderate) theo slide ứng với?
+5. Hậu quả mức 3 (moderate) ứng với?
   - A) Không gây chấn thương
   - B) Cần sơ cứu
   - C) Cần điều trị hoặc nghỉ ngơi từ 1 đến 3 ngày
@@ -202,7 +202,7 @@
   - D) 25
   - đáp: C
   - vì sao: 4 × 5 = 20; sai A: đó là tổng 4 + 5; sai D: chỉ đạt khi cả hai mức đều là 5.
-7. [TỰ LUẬN] Viết công thức rủi ro, nêu hai thang mức của slide và cho ví dụ hai mối nguy cùng điểm nhưng bản chất khác nhau. | mẫu: Rủi ro = khả năng xảy ra × hậu quả; khả năng mức 1 đến 5 từ 1/1.000.000 đến 1/100, hậu quả mức 1 đến 5 từ không đáng kể đến tử vong; ví dụ 5 × 1 = 1 × 5 = 5 nhưng một bên hay xảy ra mà nhẹ, bên kia hiếm mà tử vong.
+7. [TỰ LUẬN] Viết công thức rủi ro, nêu hai thang mức và cho ví dụ hai mối nguy cùng điểm nhưng bản chất khác nhau. | mẫu: Rủi ro = khả năng xảy ra × hậu quả; khả năng mức 1 đến 5 từ 1/1.000.000 đến 1/100, hậu quả mức 1 đến 5 từ không đáng kể đến tử vong; ví dụ 5 × 1 = 1 × 5 = 5 nhưng một bên hay xảy ra mà nhẹ, bên kia hiếm mà tử vong.
 [/QUIZ]
 
 [TÓM: Mối nguy là thứ có thể gây tổn thương ốm hay tử vong nếu không kiểm soát và gồm bốn nhóm vật lý hóa học vi sinh và dị ứng | Rủi ro bằng khả năng xảy ra nhân hậu quả với mỗi yếu tố chấm từ 1 đến 5 nên điểm nằm từ 1 đến 25 | Cùng điểm chưa chắc cùng mức ưu tiên và slide chưa nêu ngưỡng điểm nên cần hỏi cô cách chấm trong đề thi]
@@ -264,10 +264,10 @@
 - Cả ba slide cho cùng một ý: vệ sinh có hóa chất xác định, có lấy mẫu sau khi vệ sinh và cuối chu kỳ, có người giám sát và biểu mẫu ghi lại, phù hợp với tinh thần SSOP của Chương 3.
 - Nhớ: Hóa chất theo công dụng · lấy mẫu sau vệ sinh và cuối chu kỳ · chỉ tiêu TPC, Coliform, E. coli, S. aureus, nấm men – mốc · giám sát có người và biểu mẫu.
 
-[TỰ GIẢI THÍCH: Hãy tự nói vì sao một tế bào vi khuẩn lại đủ để lô thực phẩm thành nguy hiểm nếu để lâu trong điều kiện thuận lợi, và ba nhóm biện pháp trên slide chặn ở khâu nào. | đáp: Cứ 20 phút số tế bào nhân đôi nên sau vài giờ tăng theo lũy thừa của 2; vì vậy phải chặn từ đầu bằng cách không để nhiễm (người), không để sinh sôi (vệ sinh nhà xưởng, thiết bị, dụng cụ) và diệt vi sinh vật bằng nhiệt, chân không hoặc hóa chất.]
+[TỰ GIẢI THÍCH: Hãy tự nói vì sao một tế bào vi khuẩn lại đủ để lô thực phẩm thành nguy hiểm nếu để lâu trong điều kiện thuận lợi, và ba nhóm biện pháp chặn ở khâu nào. | đáp: Cứ 20 phút số tế bào nhân đôi nên sau vài giờ tăng theo lũy thừa của 2; vì vậy phải chặn từ đầu bằng cách không để nhiễm (người), không để sinh sôi (vệ sinh nhà xưởng, thiết bị, dụng cụ) và diệt vi sinh vật bằng nhiệt, chân không hoặc hóa chất.]
 
 [QUIZ]
-1. Theo slide, vi khuẩn nhân lên bằng cách nào và cứ bao lâu?
+1. Vi khuẩn nhân lên bằng cách nào và cứ bao lâu?
   - A) Phân chia tế bào, cứ sau 20 phút
   - B) Nảy chồi, cứ sau 2 giờ
   - C) Phân chia tế bào, cứ sau 24 giờ
@@ -281,35 +281,35 @@
   - D) 120
   - đáp: C
   - vì sao: 120 ÷ 20 = 6 lần phân chia và 2^6 = 64; sai A, B: nhầm số lần với số tế bào.
-3. Tác nhân sinh học nào slide gắn với việc "tập trung vào vệ sinh cá nhân"?
+3. Muốn kiểm soát tác nhân sinh học nào thì phải tập trung vào vệ sinh cá nhân?
   - A) Virus
   - B) Nấm mốc
   - C) Ký sinh trùng
   - D) Vi khuẩn
   - đáp: A
   - vì sao: Slide ghi virus: tập trung vào vệ sinh cá nhân; sai C: ký sinh trùng cần vật chủ; sai D: vi khuẩn gây hầu hết các bệnh trong thực phẩm.
-4. Bốn yếu tố cần phối hợp trong làm sạch và khử trùng theo slide là?
+4. Bốn yếu tố cần phối hợp trong làm sạch và khử trùng là?
   - A) Cơ học, thời gian, nhiệt độ, hóa chất
   - B) Nhiệt độ, oxy, dinh dưỡng, độ ẩm
   - C) Ánh sáng, tiếng ồn, độ ẩm, bao bì
   - D) Con người, máy móc, vật liệu, phương pháp
   - đáp: A
   - vì sao: Slide "Làm sạch và khử trùng" nêu bốn yếu tố này; sai B: đó là yếu tố sống sót của vi sinh vật; sai D: đó là nhánh xương cá 6M.
-5. Cắt ngắn móng tay và vệ sinh tay thuộc nhóm biện pháp nào của slide?
+5. Cắt ngắn móng tay và vệ sinh tay thuộc nhóm biện pháp nào?
   - A) Diệt vi sinh vật
   - B) Không để nhiễm từ con người
   - C) Lấy mẫu vi sinh
   - D) Giám sát nhiệt độ kho
   - đáp: B
   - vì sao: Slide ghi các nội dung này ở cột biện pháp liên quan người; sai A: diệt vi sinh vật dùng nhiệt, chân không, hóa chất.
-6. Slide ví dụ lấy mẫu vi sinh chọn thời điểm lấy mẫu nào?
+6. Khi lấy mẫu vi sinh để kiểm tra vệ sinh, nên chọn thời điểm nào?
   - A) Chỉ trước khi bắt đầu ca
   - B) Ngay sau khi vệ sinh và cuối chu kỳ vệ sinh
   - C) Chỉ khi có khiếu nại
   - D) Mỗi 20 phút
   - đáp: B
   - vì sao: Bảng ghi hai thời điểm này cho từng hạng mục; sai D: 20 phút là thời gian phân chia của vi khuẩn.
-7. [TỰ LUẬN] Giải thích vì sao vi khuẩn gây nguy hiểm nhanh và kể ba nhóm biện pháp phòng ngừa vi sinh trên slide. | mẫu: Vi khuẩn phân chia mỗi 20 phút nên số lượng tăng theo lũy thừa của 2 (120 phút từ một tế bào thành 64). Ba nhóm: không để nhiễm từ con người (bảo hộ, móng tay, rửa tay, không vết thương hở, không làm việc khi bệnh truyền nhiễm); không để sinh sôi (vệ sinh nhà xưởng, thiết bị, dụng cụ); diệt vi sinh vật (nhiệt nóng, nhiệt lạnh, bao gói chân không, hóa chất).
+7. [TỰ LUẬN] Giải thích vì sao vi khuẩn gây nguy hiểm nhanh và kể ba nhóm biện pháp phòng ngừa vi sinh. | mẫu: Vi khuẩn phân chia mỗi 20 phút nên số lượng tăng theo lũy thừa của 2 (120 phút từ một tế bào thành 64). Ba nhóm: không để nhiễm từ con người (bảo hộ, móng tay, rửa tay, không vết thương hở, không làm việc khi bệnh truyền nhiễm); không để sinh sôi (vệ sinh nhà xưởng, thiết bị, dụng cụ); diệt vi sinh vật (nhiệt nóng, nhiệt lạnh, bao gói chân không, hóa chất).
 [/QUIZ]
 
 [TÓM: Vi khuẩn gây hầu hết bệnh truyền qua thực phẩm và phân chia cứ 20 phút một lần nên một tế bào thành 64 sau 120 phút | Sự sống sót của vi sinh vật phụ thuộc nhiệt độ oxy dinh dưỡng độ ẩm axit chất bảo quản còn làm sạch cần cơ học thời gian nhiệt độ hóa chất | Biện pháp phòng ngừa gồm không để nhiễm từ con người không để sinh sôi và diệt vi sinh vật và vệ sinh phải có hóa chất lấy mẫu giám sát và biểu mẫu]
@@ -318,7 +318,7 @@
 
 ## Chương 4 – Mối nguy hóa học và vật lý: nguyên nhân có sẵn, phát sinh trong quá trình và cách phòng ngừa
 
-[HỎI TRƯỚC: Khoai tây mọc mầm hoặc chuyển màu xanh chứa hàm lượng cao hai chất độc nào theo slide? | đáp: Solanin và chaconin. | vì sao: Slide "Một số hình ảnh về mối nguy hóa học" nêu đúng hai chất này (Cảnh 4.1).]
+[HỎI TRƯỚC: Khoai tây mọc mầm hoặc chuyển màu xanh chứa hàm lượng cao hai chất độc nào? | đáp: Solanin và chaconin. | vì sao: Khi khoai tây mọc mầm hay bị xanh do ánh sáng, củ tích lũy solanin và chaconin, hai chất độc không bị phá hủy hoàn toàn khi nấu (Cảnh 4.1).]
 
 ### Cảnh 4.1 – Mối nguy hóa học gồm kim loại nặng, kháng sinh, chất bảo quản, phẩm màu, hóa chất tẩy rửa và chất sinh ra khi nướng rán
 
@@ -344,14 +344,14 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao biện pháp phòng ngừa mối nguy hóa học phải chia theo hai nguồn là có sẵn từ nguyên liệu và phát sinh trong quá trình. | đáp: Chất có sẵn từ nguyên liệu (kim loại nặng, tồn dư kháng sinh) phải chặn ở đầu vào bằng kiểm soát nguyên liệu, cam kết nhà cung cấp và kiểm nghiệm; chất phát sinh (vật liệu dùng khi bảo trì, hóa chất khử trùng, phụ gia, acrylamide) phải chặn bằng cách dùng đúng loại, đúng lượng, che chắn và kiểm soát thông số chế biến ngay trong quá trình.]
 
 [QUIZ]
-1. Hai độc chất trong khoai tây mọc mầm hoặc chuyển xanh theo slide là?
+1. Hai độc chất trong khoai tây mọc mầm hoặc chuyển xanh là?
   - A) Solanin và chaconin
   - B) Histamin và acrylamide
   - C) Asen và chì
   - D) Aflatoxin và ochratoxin
   - đáp: A
   - vì sao: Slide nêu đúng solanin và chaconin; sai B: histamin và acrylamide là ví dụ hóa học khác; sai C: kim loại nặng là nhóm khác trên slide.
-2. Acrylamide theo slide sinh ra khi nào?
+2. Acrylamide sinh ra khi nào?
   - A) Khi nướng, rán ở nhiệt độ cao
   - B) Khi bảo quản lạnh
   - C) Khi rửa tay
@@ -365,7 +365,7 @@
   - D) Chất gây dị ứng
   - đáp: C
   - vì sao: Đây là dị vật nên slide xếp vào mối nguy vật lý; sai B: hóa học là histamin, kim loại nặng, kháng sinh.
-4. Biện pháp nào thuộc phòng ngừa mối nguy vật lý do con người theo slide?
+4. Biện pháp nào thuộc phòng ngừa mối nguy vật lý do con người?
   - A) Qua cửa airshower và trang bị bảo hộ lao động
   - B) Thay dầu máy mỗi tháng
   - C) Xét nghiệm kháng sinh nguyên liệu
@@ -386,7 +386,7 @@
   - D) Cát
   - đáp: A
   - vì sao: Đây là ghi chú của bạn về thủy tinh; sai B, C, D: không phải ví dụ được ghi chú như vậy (slide không xếp hạng dị vật).
-7. [TỰ LUẬN] Kể ví dụ mối nguy hóa học và mối nguy vật lý trên slide và nêu một biện pháp phòng ngừa cho mỗi nhóm. | mẫu: Hóa học: histamin, kim loại nặng, kháng sinh, solanin và chaconin, acrylamide; phòng ngừa bằng kiểm soát nguyên liệu, nhà cung cấp, kiểm nghiệm và dùng đúng loại đúng lượng chất khử trùng, phụ gia. Vật lý: thủy tinh, kim loại, cát sạn, tóc, côn trùng, trang sức; phòng ngừa bằng bảo hộ lao động, airshower, lưới và bẫy côn trùng, bảo trì thiết bị, kiểm tra trần sàn tường.
+7. [TỰ LUẬN] Kể ví dụ mối nguy hóa học và mối nguy vật lý và nêu một biện pháp phòng ngừa cho mỗi nhóm. | mẫu: Hóa học: histamin, kim loại nặng, kháng sinh, solanin và chaconin, acrylamide; phòng ngừa bằng kiểm soát nguyên liệu, nhà cung cấp, kiểm nghiệm và dùng đúng loại đúng lượng chất khử trùng, phụ gia. Vật lý: thủy tinh, kim loại, cát sạn, tóc, côn trùng, trang sức; phòng ngừa bằng bảo hộ lao động, airshower, lưới và bẫy côn trùng, bảo trì thiết bị, kiểm tra trần sàn tường.
 [/QUIZ]
 
 [TÓM: Mối nguy hóa học gồm histamin kim loại nặng kháng sinh solanin acrylamide và có hai nguồn là có sẵn từ nguyên liệu hoặc phát sinh trong quá trình | Mối nguy vật lý là dị vật như thủy tinh kim loại cát sạn tóc côn trùng trang sức và phòng ngừa theo nguyên liệu con người côn trùng thiết bị dụng cụ nhà xưởng | Muốn phân biệt nhóm mối nguy hãy đọc ví dụ xem là sinh vật hóa chất dị vật hay protein gây phản ứng miễn dịch]
@@ -395,7 +395,7 @@
 
 ## Chương 5 – Chất gây dị ứng: khái niệm, triệu chứng, tám nhóm theo TCVN 7087:2013 và quy định ghi nhãn các nước
 
-[HỎI TRƯỚC: Sulfite có phải là chất gây dị ứng không theo slide so sánh quy định các nước? | đáp: Slide nói sulfite không phải là chất gây dị ứng nhưng được quản lý tương tự vì có thể gây phản ứng bất lợi ở một số người. | vì sao: Câu này nằm ở cuối slide phân loại nhóm chất gây dị ứng (Cảnh 5.4).]
+[HỎI TRƯỚC: Sulfite có phải là chất gây dị ứng không? | đáp: Sulfite không phải là chất gây dị ứng, nhưng được quản lý tương tự vì có thể gây phản ứng bất lợi ở một số người. | vì sao: Sulfite không gây phản ứng miễn dịch như dị ứng thật, nhưng người nhạy cảm (nhất là người hen) vẫn có thể bị khó thở, nên nhiều nước bắt ghi nhãn như chất gây dị ứng (Cảnh 5.4).]
 
 ### Cảnh 5.1 – Chất gây dị ứng được hệ miễn dịch nhận biết nên dị ứng thực phẩm là phản ứng dị thường với protein và có thể dẫn tới sốc phản vệ
 
@@ -445,28 +445,28 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao một nhà máy xuất khẩu không thể dùng một danh sách chất gây dị ứng duy nhất cho mọi thị trường. | đáp: Slide cho thấy quy định ghi nhãn khác nhau theo nước (Mỹ, Canada, Úc và New Zealand, châu Âu và Việt Nam có số nhóm và nhóm khác nhau), nên nhãn phải theo nước nhập khẩu; thiếu một nhóm bắt buộc ở nước đó là vi phạm ghi nhãn và có thể gây nguy hiểm cho người tiêu dùng.]
 
 [QUIZ]
-1. Dị ứng thực phẩm theo slide là?
+1. Dị ứng thực phẩm là?
   - A) Phản ứng dị thường của hệ miễn dịch xảy ra ngay sau khi ăn một hoặc nhiều loại thức ăn nhất định
   - B) Nhiễm khuẩn qua đường tiêu hóa
   - C) Ngộ độc do kim loại nặng
   - D) Phản ứng hóa học khi nướng ở nhiệt độ cao
   - đáp: A
   - vì sao: Slide định nghĩa dị ứng thực phẩm là phản ứng dị thường của hệ miễn dịch với một protein hoặc chất nào đó; sai B: đó là nhiễm vi sinh; sai D: đó là acrylamide.
-2. Triệu chứng nào KHÔNG nằm trong danh sách triệu chứng cơ bản trên slide?
+2. Triệu chứng nào KHÔNG nằm trong danh sách triệu chứng cơ bản?
   - A) Phát ban, ngứa
   - B) Khó thở, thở khò khè
   - C) Chóng mặt, choáng váng, ngất xỉu
   - D) Rụng tóc kéo dài vài tuần
   - đáp: D
   - vì sao: Slide không ghi rụng tóc; sai A, B, C: đều có trên slide.
-3. Biến chứng nặng nhất của dị ứng thực phẩm trên slide là?
+3. Biến chứng nặng nhất của dị ứng thực phẩm là?
   - A) Sốc phản vệ
   - B) Nhiễm trùng huyết
   - C) Loét dạ dày
   - D) Thiếu máu
   - đáp: A
   - vì sao: Slide ghi một số người có thể sốc phản vệ, cần điều trị khẩn cấp; sai B, C, D: không có trên slide.
-4. TCVN 7087:2013 theo slide quy định bao nhiêu nhóm chất gây dị ứng cần ghi nhãn?
+4. TCVN 7087:2013 quy định bao nhiêu nhóm chất gây dị ứng cần ghi nhãn?
   - A) 5
   - B) 8
   - C) 10
@@ -480,7 +480,7 @@
   - D) Chỉ khi sản phẩm xuất khẩu
   - đáp: B
   - vì sao: Slide ghi sulphite có hàm lượng từ 10 mg/kg; sai A: không phải mọi lượng đều phải ghi; sai D: slide không nói xuất khẩu.
-6. Theo slide so sánh các nước, sulfite được mô tả thế nào?
+6. Khi so sánh quy định các nước, sulfite được xếp như thế nào?
   - A) Là chất gây dị ứng như mọi nhóm khác
   - B) Không phải chất gây dị ứng nhưng được quản lý tương tự vì có thể gây phản ứng bất lợi ở một số người
   - C) Không cần quản lý
@@ -516,12 +516,12 @@ Làm không nhìn lại rồi đối chiếu; lịch ôn 1, 3, 7, 21 ngày.
 [ÔN RẢI: lịch: 1,3,7,21]
 1. Giải nghĩa năm chữ trong HACCP và nói vì sao HACCP không bảo đảm tuyệt đối. | từ: CNTP-N11-C1 | đáp: Hazard, Analysis, Critical, Control, Point; HACCP chỉ tối thiểu hóa rủi ro của các mối nguy.
 2. Muốn xây dựng HACCP trước tiên phải có gì? | từ: CNTP-N11-C1 | đáp: GMP và SSOP, điều kiện phần cứng làm nền.
-3. Bảy nguyên tắc HACCP theo slide kể thứ tự thế nào? | từ: CNTP-N11-C1 | đáp: Phân tích mối nguy, xác định CCP, giới hạn tới hạn, giám sát, hành động khắc phục, thẩm tra, hồ sơ.
+3. Bảy nguyên tắc HACCP kể thứ tự thế nào? | từ: CNTP-N11-C1 | đáp: Phân tích mối nguy, xác định CCP, giới hạn tới hạn, giám sát, hành động khắc phục, thẩm tra, hồ sơ.
 4. Năm bước đầu của 12 bước là gì? | từ: CNTP-N11-C1 | đáp: Nhóm HACCP, mô tả sản phẩm, mục đích sử dụng, sơ đồ quy trình, xác nhận sơ đồ tại dây chuyền.
 5. Bốn nhóm mối nguy và một ví dụ cho mỗi nhóm. | từ: CNTP-N11-C2 | đáp: Vi sinh (vi khuẩn), hóa học (kháng sinh), vật lý (thủy tinh), chất gây dị ứng (protein sữa).
 6. Công thức rủi ro và điểm của khả năng mức 4 với hậu quả mức 5. | từ: CNTP-N11-C2 | đáp: Rủi ro = khả năng × hậu quả; 4 × 5 = 20.
 7. Một tế bào vi khuẩn sau 100 phút (20 phút một lần phân chia) có bao nhiêu tế bào? | từ: CNTP-N11-C3 | đáp: 100 ÷ 20 = 5 lần; 2^5 = 32.
-8. Ba nhóm biện pháp phòng ngừa vi sinh trên slide. | từ: CNTP-N11-C3 | đáp: Không để nhiễm từ con người, không để sinh sôi (vệ sinh nhà xưởng, thiết bị, dụng cụ), diệt vi sinh vật (nhiệt nóng, nhiệt lạnh, chân không, hóa chất).
+8. Ba nhóm biện pháp phòng ngừa vi sinh. | từ: CNTP-N11-C3 | đáp: Không để nhiễm từ con người, không để sinh sôi (vệ sinh nhà xưởng, thiết bị, dụng cụ), diệt vi sinh vật (nhiệt nóng, nhiệt lạnh, chân không, hóa chất).
 9. Hai nguồn của mối nguy hóa học và cho một biện pháp mỗi nguồn. | từ: CNTP-N11-C4 | đáp: Có sẵn từ nguyên liệu (kiểm soát nguyên liệu, nhà cung cấp, kiểm nghiệm) và phát sinh trong quá trình (dùng đúng loại đúng lượng chất khử trùng, phụ gia).
 10. Tám nhóm chất gây dị ứng theo TCVN 7087:2013. | từ: CNTP-N11-C5 | đáp: Sữa, trứng, lạc và đậu tương, ngũ cốc chứa gluten, hạt cây, giáp xác, cá, sulphite từ 10 mg/kg.
 11. Hình tháp Chương 3 xếp HACCP, PRP, GMP, SSOP thế nào? | từ: CNTP-N04-C3 | đáp: HACCP trên PRP, PRP gồm GMP và SSOP.

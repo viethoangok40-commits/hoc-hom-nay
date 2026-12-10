@@ -14,9 +14,9 @@
 3. Phân biệt PRP, OPRP và CCP theo năm tiêu chí (gắn mối nguy, tiêu chí, validation, giám sát, xử lý khi mất kiểm soát); nối 12 bước HACCP với điều 8.5; phân biệt khắc phục với hành động khắc phục; và làm một bài IELTS Listening về vườn rau cộng đồng.
 
 [NHỚ LẠI]
-1. Chất béo trong chảo chiên hư hỏng theo chuỗi phản ứng nào theo giáo trình Lê Văn Việt Mẫn? | từ: CNTP-N15-C2 | đáp: Thủy phân triglyceride tạo acid béo tự do, rồi oxy hóa tạo hydroperoxide và aldehyde, ketone, rồi polymer hóa tạo hợp chất phân tử lượng cao, nên dầu nhớt và sậm màu dần.
+1. Chất béo trong chảo chiên hư hỏng theo chuỗi phản ứng nào? | từ: CNTP-N15-C2 | đáp: Thủy phân triglyceride tạo acid béo tự do, rồi oxy hóa tạo hydroperoxide và aldehyde, ketone, rồi polymer hóa tạo hợp chất phân tử lượng cao, nên dầu nhớt và sậm màu dần.
 2. Vì sao khi nướng ở áp suất khí quyển nhiệt độ tâm sản phẩm không vượt quá 100 °C? | từ: CNTP-N15-C4 | đáp: Vì tâm vẫn còn nước đang bốc hơi; ở áp suất khí quyển nước sôi ở 100 °C nên nhiệt cấp vào dùng để bốc hơi chứ không nâng nhiệt độ tâm lên cao hơn.
-3. Bảo ôn đồ hộp sau thanh trùng kéo dài tối thiểu bao lâu theo giáo trình Lê Mỹ Hồng và để làm gì? | từ: CNTP-N14-C3 | đáp: Ít nhất 15 ngày, để phát hiện hộp hư hỏng (phồng, rò, đục) trước khi xuất xưởng.
+3. Bảo ôn đồ hộp sau thanh trùng kéo dài tối thiểu bao lâu và để làm gì? | từ: CNTP-N14-C3 | đáp: Ít nhất 15 ngày, để phát hiện hộp hư hỏng (phồng, rò, đục) trước khi xuất xưởng.
 [/NHỚ LẠI]
 
 ---
@@ -80,7 +80,7 @@
   - D) Bối cảnh – Hỗ trợ – Lãnh đạo – Vận hành – Hoạch định – Cải tiến – Đánh giá
   - đáp: A
   - vì sao: Đúng mục lục ISO 22000:2018; sai B, C, D: đảo thứ tự.
-4. Bốn yếu tố chính của ISO 22000 (vòng quanh logo trên slide chương 3) gồm?
+4. Bốn yếu tố chính của ISO 22000 (vòng quanh logo chương 3) gồm?
   - A) Trao đổi thông tin tương tác, quản lý hệ thống, chương trình tiên quyết, nguyên tắc HACCP
   - B) Giá, chất lượng, giao hàng, dịch vụ
   - C) GMP, GAP, GDP, GTP
@@ -103,7 +103,7 @@
 
 ## Chương 2 – Hai vòng PDCA và tư duy dựa trên rủi ro
 
-[HỎI TRƯỚC: Slide buổi 1 nói PDCA là "linh hồn" của ISO 22000. Vậy trong ISO 22000:2018 có một vòng PDCA hay nhiều hơn? | đáp: Hai vòng lồng nhau. | vì sao: Theo NQA, ngoài vòng PDCA của tổ chức theo cấu trúc cấp cao, còn một vòng PDCA thứ hai cho các quá trình vận hành nằm trong điều 8 (Cảnh 2.1 và 2.2).]
+[HỎI TRƯỚC: PDCA được coi là "linh hồn" của ISO 22000. Vậy trong ISO 22000:2018 có một vòng PDCA hay nhiều hơn? | đáp: Hai vòng lồng nhau. | vì sao: Theo NQA, ngoài vòng PDCA của tổ chức theo cấu trúc cấp cao, còn một vòng PDCA thứ hai cho các quá trình vận hành nằm trong điều 8 (Cảnh 2.1 và 2.2).]
 
 ### Cảnh 2.1 – Vòng PDCA của tổ chức xếp điều 4 đến 7 vào Plan, điều 8 vào Do, điều 9 vào Check và điều 10 vào Act
 
@@ -146,7 +146,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao ISO 22000:2018 cần thêm vòng PDCA thứ hai bên trong điều 8 thay vì chỉ có một vòng của tổ chức. | đáp: Vòng của tổ chức chạy chậm (theo chu kỳ đánh giá nội bộ, xem xét của lãnh đạo) và nói về hệ thống nói chung; còn mối nguy trong sản xuất thay đổi theo từng nguyên liệu, từng mẻ, nên kế hoạch HACCP/OPRP cần vòng riêng: hoạch định biện pháp, làm và giám sát, thẩm tra, rồi cập nhật ngay khi có thông tin mới. Hai vòng lồng nhau giúp vừa quản lý chiến lược vừa kiểm soát mối nguy hằng ngày.]
 
 [QUIZ]
-1. Trong vòng PDCA của tổ chức theo NQA, phần Plan gồm các điều nào?
+1. Trong vòng PDCA của tổ chức, phần Plan gồm các điều nào?
   - A) Điều 4, 5, 6, 7
   - B) Chỉ điều 6
   - C) Điều 8 và 9
@@ -241,7 +241,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao kiểm soát dị ứng bằng cách vệ sinh dây chuyền giữa hai sản phẩm (một có lạc, một không) thường hợp với OPRP hơn CCP. | đáp: Vệ sinh chuyển đổi sản phẩm là biện pháp thiết yếu cho một mối nguy đáng kể cụ thể (chất gây dị ứng từ lạc) nên không chỉ là PRP chung; nhưng kết quả thường được đánh giá bằng quan sát (bề mặt sạch nhìn thấy, đúng quy trình) hoặc phép thử mất thời gian, khó có một giới hạn tới hạn đo tức thời như nhiệt độ. Vì vậy theo bảng FSA nó hợp với OPRP: tiêu chí đo hoặc quan sát được, sai thì khắc phục quá trình và xét lô sản phẩm từng trường hợp. Đây là ví dụ suy luận của album, cần đối chiếu bài giảng.]
 
 [QUIZ]
-1. Đặc điểm nào đúng với PRP theo bảng FSA?
+1. Đặc điểm nào đúng với PRP?
   - A) Không đặc hiệu cho mối nguy nào và không có tiêu chí
   - B) Có giới hạn tới hạn đo được
   - C) Luôn phải do chính cơ sở xác nhận giá trị sử dụng
@@ -262,7 +262,7 @@
   - D) Cả hai đều không cần hồ sơ
   - đáp: B
   - vì sao: Bảng FSA và NQA; sai C: OPRP dùng tiêu chí hành động; sai D: cả hai đều ghi hồ sơ.
-4. Khi một CCP mất kiểm soát, bảng FSA mô tả cách xử lý sản phẩm là?
+4. Khi một CCP mất kiểm soát, sản phẩm bị ảnh hưởng được xử lý thế nào?
   - A) Không cần làm gì với sản phẩm
   - B) Khắc phục định sẵn trên sản phẩm, có thể thêm hành động khắc phục trên quá trình
   - C) Chỉ ghi hồ sơ
@@ -276,7 +276,7 @@
   - D) 9.2
   - đáp: C
   - vì sao: Mục lục ghi 8.5.2.4 Selection and categorization of control measure(s); sai A: phạm vi; sai B: thông tin dạng văn bản; sai D: đánh giá nội bộ.
-6. Theo ví dụ của FSA, khử trùng thiết bị là thiết yếu để kiểm soát E. coli O157 và không còn bước kiểm soát nào sau đó. Biện pháp này được gọi là?
+6. Khử trùng thiết bị là thiết yếu để kiểm soát E. Coli O157 và không còn bước kiểm soát nào sau đó. Biện pháp này được gọi là?
   - A) PRP thông thường
   - B) OPRP
   - C) Mức chấp nhận được
@@ -350,7 +350,7 @@
   - D) 4.1
   - đáp: A
   - vì sao: 8.5.2 Hazard analysis; sai B: truy xuất; sai C: xem xét của lãnh đạo; sai D: bối cảnh.
-3. Theo cách tóm của NQA, việc nào làm TRƯỚC hoạt động?
+3. Việc nào làm TRƯỚC hoạt động?
   - A) Giám sát
   - B) Thẩm tra
   - C) Xác nhận giá trị sử dụng (validation)
@@ -507,14 +507,14 @@ Làm không nhìn lại rồi đối chiếu; lịch ôn 1, 3, 7, 21 ngày.
 2. Bốn yếu tố chính của ISO 22000? | từ: CNTP-N16-C1 | đáp: Trao đổi thông tin tương tác, quản lý hệ thống, chương trình tiên quyết, nguyên tắc HACCP.
 3. Xếp điều 4–10 vào vòng PDCA của tổ chức. | từ: CNTP-N16-C2 | đáp: Plan = 4, 5, 6, 7; Do = 8; Check = 9; Act = 10.
 4. Rủi ro trong ISO 22000:2018 được xét ở hai cấp nào? | từ: CNTP-N16-C2 | đáp: Cấp tổ chức (điều 6.1 rủi ro và cơ hội) và cấp vận hành (điều 8.5.2 phân tích mối nguy).
-5. OPRP khác CCP ở hai điểm nào theo bảng FSA? | từ: CNTP-N16-C3 | đáp: Tiêu chí (tiêu chí hành động đo hoặc quan sát được so với giới hạn tới hạn đo được) và xử lý khi mất kiểm soát (CCP xử lý sản phẩm định sẵn; OPRP khắc phục quá trình, sản phẩm xét từng trường hợp).
+5. OPRP khác CCP ở hai điểm nào? | từ: CNTP-N16-C3 | đáp: Tiêu chí (tiêu chí hành động đo hoặc quan sát được so với giới hạn tới hạn đo được) và xử lý khi mất kiểm soát (CCP xử lý sản phẩm định sẵn; OPRP khắc phục quá trình, sản phẩm xét từng trường hợp).
 6. Điều nào phân loại biện pháp kiểm soát thành OPRP hay CCP? | từ: CNTP-N16-C3 | đáp: 8.5.2.4 Lựa chọn và phân loại biện pháp kiểm soát.
 7. Validation, giám sát, thẩm tra lần lượt làm lúc nào? | từ: CNTP-N16-C4 | đáp: Trước, trong và sau hoạt động.
 8. Khắc phục khác hành động khắc phục thế nào? | từ: CNTP-N16-C4 | đáp: Khắc phục loại bỏ sự không phù hợp đã phát hiện; hành động khắc phục loại bỏ nguyên nhân của nó.
 9. Bốn câu của cây quyết định CCP bản 2020 theo Codex? | từ: CNTP-N13-C2 | đáp: PRP kiểm soát được chưa; có biện pháp riêng không; bước sau có xử lý không; chính bước này có kiểm soát riêng được không.
-10. Giám sát CCP nên thế nào theo Codex mục 19.9? | từ: CNTP-N13-C3 | đáp: Liên tục khi có thể; không liên tục thì đủ dày để giới hạn lượng sản phẩm bị ảnh hưởng; người giám sát ký hồ sơ.
-11. Ba chỉ số chất lượng chất béo chiên trong giáo trình Lê Văn Việt Mẫn? | từ: CNTP-N15-C1 | đáp: Chỉ số acid, chỉ số iodine, chỉ số peroxide.
-12. Công thức F₀ theo PNSU trong giáo trình Lê Mỹ Hồng? | từ: CNTP-N14-C2 | đáp: F₀ = D (ở 121,1 °C) nhân tổng số chu kỳ log từ số bào tử ban đầu tới xác suất sống sót chấp nhận được.
+10. Giám sát CCP nên thế nào theo Codex? | từ: CNTP-N13-C3 | đáp: Liên tục khi có thể; không liên tục thì đủ dày để giới hạn lượng sản phẩm bị ảnh hưởng; người giám sát ký hồ sơ.
+11. Ba chỉ số chất lượng chất béo chiên? | từ: CNTP-N15-C1 | đáp: Chỉ số acid, chỉ số iodine, chỉ số peroxide.
+12. Công thức F₀ theo PNSU? | từ: CNTP-N14-C2 | đáp: F₀ = D (ở 121,1 °C) nhân tổng số chu kỳ log từ số bào tử ban đầu tới xác suất sống sót chấp nhận được.
 [/ÔN RẢI]
 
 **Bài sau:** khi Drive có slide QLCL 19/11 hoặc 26/11, hay slide CNCB 24/11, bài kế tiếp sẽ ôn đúng chữ slide và sửa chỗ khác các bài đọc trước (Ngay13, Ngay14, Ngay15, Ngay16).

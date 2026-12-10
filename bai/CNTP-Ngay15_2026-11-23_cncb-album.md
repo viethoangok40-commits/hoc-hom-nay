@@ -23,7 +23,7 @@
 
 ## Chương 1 – Chiên: bản chất, chất béo dùng để chiên và mục đích công nghệ
 
-[HỎI TRƯỚC: Khi chiên khoai tây, dầu chỉ làm nhiệm vụ truyền nhiệt rồi ở lại trong chảo, đúng không? | đáp: Không đúng. | vì sao: Giáo trình nói chất béo vừa là tác nhân gia nhiệt vừa là thành phần của thực phẩm sau khi chiên; đây là câu 26 ngân hàng (Cảnh 1.1).]
+[HỎI TRƯỚC: Khi chiên khoai tây, dầu chỉ làm nhiệm vụ truyền nhiệt rồi ở lại trong chảo, đúng không? | đáp: Không đúng. | vì sao: Chất béo vừa là tác nhân gia nhiệt vừa là thành phần của thực phẩm sau khi chiên; đây là câu 26 ngân hàng (Cảnh 1.1).]
 
 ### Cảnh 1.1 – Chiên là xử lý thực phẩm trong chất béo ở nhiệt độ cao và chất béo vừa là tác nhân gia nhiệt vừa là thành phần của sản phẩm
 
@@ -101,7 +101,7 @@
 
 ## Chương 2 – Biến đổi khi chiên: nguyên liệu và chất béo
 
-[HỎI TRƯỚC: Trong ba phản ứng thủy phân, oxy hóa và polymer hóa của dầu chiên, phản ứng nào được giáo trình coi là giai đoạn đầu của hư hỏng chất béo, và nước đến từ đâu? | đáp: Thủy phân; nước đến từ chính thực phẩm đem chiên. | vì sao: Giáo trình tr.254: nước trong thực phẩm là thành phần cần thiết để thủy phân triglyceride, và thủy phân có thể xem là giai đoạn đầu của hư hỏng (Cảnh 2.2).]
+[HỎI TRƯỚC: Trong ba phản ứng thủy phân, oxy hóa và polymer hóa của dầu chiên, phản ứng nào là giai đoạn đầu của hư hỏng chất béo, và nước đến từ đâu? | đáp: Thủy phân; nước đến từ chính thực phẩm đem chiên. | vì sao: Nước trong thực phẩm là thành phần cần thiết để thủy phân triglyceride, và thủy phân có thể xem là giai đoạn đầu của hư hỏng (Cảnh 2.2).]
 
 ### Cảnh 2.1 – Khi chiên nguyên liệu biến đổi đủ bốn mặt vật lý, hóa học, hóa lý và sinh học với Maillard và caramel hóa làm sậm màu
 
@@ -213,7 +213,7 @@
 
 ## Chương 3 – Phương pháp và thiết bị chiên
 
-[HỎI TRƯỚC: Chiên bề mặt và chiên bề sâu, cách nào làm sản phẩm ngậm ít dầu hơn và cách nào dùng phổ biến trong nhà máy? | đáp: Chiên bề mặt ít dầu hơn; chiên bề sâu phổ biến trong công nghiệp. | vì sao: Giáo trình tr.259: chiên bề mặt tiêu hao dầu và hàm lượng dầu trong sản phẩm thấp, dùng ở gia đình và nhà hàng; chiên bề sâu dùng phổ biến trong công nghiệp (Cảnh 3.1).]
+[HỎI TRƯỚC: Chiên bề mặt và chiên bề sâu, cách nào làm sản phẩm ngậm ít dầu hơn và cách nào dùng phổ biến trong nhà máy? | đáp: Chiên bề mặt ít dầu hơn; chiên bề sâu phổ biến trong công nghiệp. | vì sao: Chiên bề mặt tiêu hao dầu và hàm lượng dầu trong sản phẩm thấp, dùng ở gia đình và nhà hàng; chiên bề sâu dùng phổ biến trong công nghiệp (Cảnh 3.1).]
 
 ### Cảnh 3.1 – Chiên bề mặt tốn ít dầu và hệ số truyền nhiệt thấp còn chiên bề sâu ngập hoàn toàn trong dầu với hệ số truyền nhiệt cao và dùng phổ biến trong công nghiệp
 
@@ -250,7 +250,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao thiết bị chiên liên tục phải tháo dầu ra liên tục qua thiết bị trao đổi nhiệt rồi mới bơm lại, thay vì chỉ đun ở đáy chảo. | đáp: Nguyên liệu nguội đi vào chảo làm nhiệt độ dầu giảm; giáo trình nói đốt gas dưới đáy làm nhiệt độ dầu không ổn định nên ít dùng. Tháo dầu ra, lọc tạp chất cơ học rồi hiệu chỉnh nhiệt độ ở thiết bị trao đổi nhiệt giúp giữ nhiệt độ dầu ổn định và loại cặn khỏi dầu.]
 
 [QUIZ]
-1. Hệ số truyền nhiệt của chiên bề sâu theo giáo trình có thể lên tới khoảng?
+1. Hệ số truyền nhiệt của chiên bề sâu có thể lên tới khoảng?
   - A) 20–45 W/m²·K
   - B) 200–450 W/m²·K
   - C) 800–1.000 W/m²·K
@@ -294,7 +294,7 @@
 
 ## Chương 4 – Nướng, rang, sao: thuật ngữ, truyền nhiệt và truyền khối, mục đích và biến đổi
 
-[HỎI TRƯỚC: Bánh mì trong lò 200 °C: tâm ổ bánh có thể nóng tới 150 °C không? | đáp: Không, tâm không vượt quá 100 °C. | vì sao: Giáo trình tr.263: nướng diễn ra ở áp suất khí quyển nên nhiệt độ tại tâm mẫu không thể vượt 100 °C, dù bề mặt gần bằng nhiệt độ không khí 110–240 °C (Cảnh 4.2).]
+[HỎI TRƯỚC: Bánh mì trong lò 200 °C: tâm ổ bánh có thể nóng tới 150 °C không? | đáp: Không, tâm không vượt quá 100 °C. | vì sao: Nướng diễn ra ở áp suất khí quyển nên nhiệt độ tại tâm mẫu không thể vượt 100 °C, dù bề mặt gần bằng nhiệt độ không khí 110–240 °C (Cảnh 4.2).]
 
 ### Cảnh 4.1 – Ở nước ta nướng dùng cho bánh, thịt, thủy sản còn rang dùng cho dạng hạt và sao dùng cho dạng sợi như trà
 
@@ -386,7 +386,7 @@
 
 ## Chương 5 – Yếu tố ảnh hưởng đến nướng và các thiết bị nướng
 
-[HỎI TRƯỚC: Cùng nướng biscuit 170 °C trong 8 phút, làm bánh mỏng hơn thì tổn thất acid amin tăng hay giảm? | đáp: Tăng mạnh. | vì sao: Giáo trình trích Fellows (2000): bánh dày 4,9 mm giảm còn 3,8 mm thì tổn thất tryptophan tăng từ 8% lên 44% (Cảnh 5.1).]
+[HỎI TRƯỚC: Cùng nướng biscuit 170 °C trong 8 phút, làm bánh mỏng hơn thì tổn thất acid amin tăng hay giảm? | đáp: Tăng mạnh. | vì sao: Bánh dày 4,9 mm giảm còn 3,8 mm thì tổn thất tryptophan tăng từ 8% lên 44% (Cảnh 5.1).]
 
 ### Cảnh 5.1 – Nhiệt độ và thời gian là hai thông số quan trọng nhất khi nướng và nhiệt độ càng cao thì tổn thất vitamin càng lớn
 
@@ -427,7 +427,7 @@
   - D) Tốc độ quạt và độ ẩm
   - đáp: B
   - vì sao: Giáo trình tr.265; sai C, D: là yếu tố khác (bản chất nguyên liệu, độ ẩm không khí) được nêu thêm.
-2. Theo bảng 2.1.19.1, thiamin của thịt bò mất bao nhiêu khi nướng ở lò 205 °C?
+2. Thiamin của thịt bò mất bao nhiêu khi nướng ở lò 205 °C?
   - A) 24%
   - B) 39%
   - C) 46%
@@ -441,7 +441,7 @@
   - D) Lò gián đoạn nhiều khay
   - đáp: C
   - vì sao: Giáo trình tr.271; sai A, B: chỉ có một cửa vừa nạp vừa tháo; sai D: là thiết bị gián đoạn.
-4. Nhược điểm của lò nướng cuộn tròn theo giáo trình là?
+4. Nhược điểm của lò nướng cuộn tròn là?
   - A) Nhiệt phân bố không đều
   - B) Không tiền gia nhiệt được và khó tự động hóa nạp tháo
   - C) Chiếm quá nhiều mặt bằng
@@ -575,7 +575,7 @@ Làm không nhìn lại rồi đối chiếu; lịch ôn 1, 3, 7, 21 ngày.
 8. Vì sao tâm bánh nướng không vượt 100 °C? | từ: CNTP-N15-C4 | đáp: Nướng ở áp suất khí quyển.
 9. Biscuit nướng hai giai đoạn thế nào? | từ: CNTP-N15-C5 | đáp: Truyền thống tới 10% ẩm rồi vi sóng 15–20 giây tới khoảng 2% để giữ màu.
 10. Bốn nguyên nhân hư hỏng đồ hộp do vi sinh vật? | từ: CNTP-N14-C3 | đáp: Thanh trùng không đủ chế độ; làm nguội không thích hợp (49–71 °C); mối ghép hở; nhiễm trước khi thanh trùng.
-11. Mốc pH để thi chia nhóm đồ hộp theo slide 17/11? | từ: CNTP-N12-C5 | đáp: 4,2 (giáo trình Lê Mỹ Hồng dùng 4,6).
+11. Mốc pH để thi chia nhóm đồ hộp? | từ: CNTP-N12-C5 | đáp: 4,2 (giáo trình Lê Mỹ Hồng dùng 4,6).
 12. Overview của bài Task 1 quy trình cần những gì? | từ: CNTP-N15-C6 | đáp: Số bước, điểm bắt đầu, điểm kết thúc, kiểu quy trình (tuyến tính hay chu trình), không chi tiết, không ý kiến.
 [/ÔN RẢI]
 

@@ -80,7 +80,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao cánh đập phải lắp nghiêng 1,5–2° so với đường sinh của trục. | đáp: Nhờ góc nghiêng, nguyên liệu đi theo đường xoắn ốc dọc máy và bã được đùn ra ở cuối máy (slide), nên máy chà liên tục tách bột chà qua rây và thải bã.]
 
 [QUIZ]
-1. Ba nguyên tắc phân chia nguyên liệu theo slide cô là?
+1. Ba nguyên tắc phân chia nguyên liệu là?
   - A) Cơ học, ly tâm, trọng lực
   - B) Nhiệt, hóa học, sinh học
   - C) Cơ học, nhiệt, áp suất
@@ -101,21 +101,21 @@
   - D) 3–5 mm
   - đáp: C
   - vì sao: Slide: cà chua cô đặc, mứt chuối, mứt dứa dùng lỗ 1,0–1,5 mm; sai B: 0,5–0,75 mm dùng cho nước quả đục.
-4. Trong công thức năng suất chà của slide, đại lượng nào nằm ở mẫu số?
+4. Trong công thức năng suất chà, đại lượng nào nằm ở mẫu số?
   - A) n
   - B) φ
   - C) tgα
   - D) D
   - đáp: C
   - vì sao: Q = 0,07 × (D × L²) / tgα × n × φ; sai A, B, D: nằm ở tử số.
-5. Làm nectar mận (quả hạch) nên dùng máy chà kiểu nào theo Lê Mỹ Hồng (2005)?
+5. Làm nectar mận (quả hạch) nên dùng máy chà kiểu nào?
   - A) Cánh đập gỗ
   - B) Roi thép
   - C) Ép thủy lực
   - D) Ép trục vít
   - đáp: B
   - vì sao: Quả hạch như mơ, mận, đào dùng máy chà roi thép; sai A: kiểu cánh đập dành cho quả mềm như chuối, đu đủ, ổi; sai C, D: là máy ép, không phải máy chà.
-6. [TỰ LUẬN] Mô tả cách máy chà tách bột chà khỏi bã, kể ít nhất ba thông số của slide. | mẫu: Trục quay khoảng 700 v/ph mang cánh đập nghiêng 1,5–2°; cánh văng và ép nguyên liệu vào rây cố định lỗ 0,5–1,5 mm; phần mềm lọt qua rây là bột chà, phần còn lại đi xoắn ốc và được đùn ra cuối máy làm bã chà.
+6. [TỰ LUẬN] Mô tả cách máy chà tách bột chà khỏi bã, kể ít nhất ba thông số. | mẫu: Trục quay khoảng 700 v/ph mang cánh đập nghiêng 1,5–2°; cánh văng và ép nguyên liệu vào rây cố định lỗ 0,5–1,5 mm; phần mềm lọt qua rây là bột chà, phần còn lại đi xoắn ốc và được đùn ra cuối máy làm bã chà.
 [/QUIZ]
 
 [TÓM: Phân chia nguyên liệu gồm chà ép lọc lắng ly tâm theo ba nguyên tắc cơ học ly tâm trọng lực và chỉ cần cho sản phẩm lỏng hay đặc | Chà đẩy rau quả mềm qua rây thành bột chà và bã chà với hiệu suất phụ thuộc độ mềm cỡ lỗ và lực cánh | Máy chà có cánh nghiêng 1,5–2° quay khoảng 700 v/ph rây lỗ 0,5–1,5 mm và Q có tgα ở mẫu số]
@@ -227,7 +227,7 @@
   - D) Làm nhỏ kích thước
   - đáp: D
   - vì sao: Sơ đồ chế biến quả cô giảng 27/10 đi nghiền, xé rồi mới ép (giữa hai bước có enzyme hoặc nhiệt), và giáo trình nêu ép thường có nghiền hỗ trợ (tr.171–172); sai A, B, C: không nằm trước ép trong sơ đồ.
-8. [TỰ LUẬN] Giải thích vì sao ép quá mạnh lại làm giảm hiệu suất ép, dùng công thức của slide. | mẫu: Trong B = a·(φ₁ + φ₂)·k·b, k đặc trưng sự bảo toàn ống mao dẫn; áp suất ép quá cao làm mao dẫn tắc nên k về 0 và B giảm, vì vậy phải tăng áp từ từ và sơ chế để tăng φ₁ thay vì chỉ tăng lực.
+8. [TỰ LUẬN] Giải thích vì sao ép quá mạnh lại làm giảm hiệu suất ép, dùng công thức. | mẫu: Trong B = a·(φ₁ + φ₂)·k·b, k đặc trưng sự bảo toàn ống mao dẫn; áp suất ép quá cao làm mao dẫn tắc nên k về 0 và B giảm, vì vậy phải tăng áp từ từ và sơ chế để tăng φ₁ thay vì chỉ tăng lực.
 [/QUIZ]
 
 [TÓM: Ép dùng áp lực phá cấu trúc để tách dịch bào và hiệu suất ép phụ thuộc năm yếu tố | B bằng a nhân φ₁ cộng φ₂ nhân k nhân b nên ép quá mạnh làm k về 0 và B giảm còn φ₂ chỉ 0,1–0,2 nên phải sơ chế | Sơ chế gồm xé nghiền đun nóng lạnh đông chậm enzyme dòng điện cao tần siêu âm và siêu âm không thay được enzyme cho lý chua đen]
@@ -236,7 +236,7 @@
 
 ## Chương 3 – Kỹ thuật ép và các thiết bị ép
 
-[HỎI TRƯỚC: Theo slide 13, máy ép liên tục gồm những loại nào? | đáp: Máy ép xoắn ốc (trục vít) và máy ép tang trống. | vì sao: Slide 13 liệt kê đúng hai loại này; nhóm gián đoạn slide để trống nên phải bổ sung từ giáo trình (Cảnh 3.2).]
+[HỎI TRƯỚC: Máy ép liên tục gồm những loại nào? | đáp: Máy ép xoắn ốc (trục vít) và máy ép tang trống. | vì sao: Hai máy này nạp liệu và tháo bã liên tục không cần dừng máy, nên thuộc nhóm liên tục; các máy ép khung bản, thủy lực phải dừng để nạp và tháo nên là gián đoạn (Cảnh 3.2).]
 
 ### Cảnh 3.1 – Kỹ thuật ép đi qua bốn giai đoạn từ tăng nhẹ đến 150–200 at rồi hạ về áp suất khí quyển để phục hồi độ xốp
 
@@ -311,7 +311,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao máy ép thủy lực chỉ cần tác dụng lực nhỏ lên pittông nhỏ mà vẫn ép được gói nguyên liệu. | đáp: Theo định luật Pascal áp suất truyền nguyên vẹn trong chất lỏng, nên F₁/A₁ = F₂/A₂ và pittông có diện tích lớn hơn sinh lực lớn gấp A₂/A₁ lần.]
 
 [QUIZ]
-1. Theo slide 13, máy ép liên tục gồm?
+1. Máy ép liên tục gồm?
   - A) Ép khung bản, ép thủy lực
   - B) Ép xoắn ốc, ép tang trống
   - C) Ép tank, ép hình trụ
@@ -339,7 +339,7 @@
   - D) Tăng số túi lọc
   - đáp: A
   - vì sao: Giáo trình tr.178 nêu chỉnh cỡ lỗ tháo bã hoặc tốc độ vít; sai B, C, D: không liên quan áp lực ép.
-5. Áp suất cao nhất trong kỹ thuật ép theo slide 12 là?
+5. Áp suất cao nhất trong kỹ thuật ép là?
   - A) 1–2 at
   - B) 15–20 at
   - C) 150–200 at
@@ -353,7 +353,7 @@
   - D) Để tháo bã ngay
   - đáp: B
   - vì sao: Slide 12: hạ áp suất nhằm phục hồi độ xốp của khối nguyên liệu, sau đó lại tăng dần; sai A, C, D: slide không nêu.
-7. [TỰ LUẬN] Nêu bốn giai đoạn của kỹ thuật ép theo slide 12 và một lý do nên tăng áp suất từ từ. | mẫu: (1) tăng nhẹ để dịch tự chảy; (2) tăng dần khi dịch tự chảy gần hết; (3) tăng tới cao nhất 150–200 at để ép nốt; (4) hạ về áp suất khí quyển để phục hồi độ xốp rồi tăng lại. Lý do: tăng áp quá nhanh hoặc quá cao làm mao dẫn tắc, k về 0 và hiệu suất ép giảm (suy luận từ công thức).
+7. [TỰ LUẬN] Nêu bốn giai đoạn của kỹ thuật ép và một lý do nên tăng áp suất từ từ. | mẫu: (1) tăng nhẹ để dịch tự chảy; (2) tăng dần khi dịch tự chảy gần hết; (3) tăng tới cao nhất 150–200 at để ép nốt; (4) hạ về áp suất khí quyển để phục hồi độ xốp rồi tăng lại. Lý do: tăng áp quá nhanh hoặc quá cao làm mao dẫn tắc, k về 0 và hiệu suất ép giảm (suy luận từ công thức).
 [/QUIZ]
 
 [TÓM: Kỹ thuật ép có bốn giai đoạn tăng nhẹ tăng dần tới 150–200 at rồi hạ về khí quyển để phục hồi độ xốp | Máy ép liên tục theo slide gồm xoắn ốc và tang trống còn nhóm gián đoạn lấy từ giáo trình | Thủy lực dùng định luật Pascal còn trục vít nén dần vì ren thấp dần và khoảng chứa hẹp dần]
@@ -431,7 +431,7 @@
   - D) Lực ly tâm
   - đáp: B
   - vì sao: Lắng dùng trọng lực và khác biệt khối lượng riêng (slide, LVVM tr.70); sai A: là động lực của lọc; sai D: là của ly tâm.
-3. Hạt keo trong dịch quả có kích thước theo Lê Mỹ Hồng (2005)?
+3. Hạt keo trong dịch quả có kích thước?
   - A) Lớn hơn 10⁻² cm
   - B) 10⁻² đến 5·10⁻⁵ cm
   - C) 10⁻⁵ đến 10⁻⁷ cm
@@ -707,7 +707,7 @@ Lọc --chỉ dùng cho--> huyền phù và bụi
 Làm không nhìn lại rồi đối chiếu; lịch ôn 1, 3, 7, 21 ngày.
 
 [ÔN RẢI: lịch: 1,3,7,21]
-1. Nêu năm quá trình phân chia nguyên liệu và ba nguyên tắc theo slide cô. | từ: CNTP-N03-C1 | đáp: Chà, ép, lọc, lắng, ly tâm; nguyên tắc lực cơ học (chà, ép, lọc), lực ly tâm (ly tâm), trọng lực (lắng).
+1. Nêu năm quá trình phân chia nguyên liệu và ba nguyên tắc. | từ: CNTP-N03-C1 | đáp: Chà, ép, lọc, lắng, ly tâm; nguyên tắc lực cơ học (chà, ép, lọc), lực ly tâm (ly tâm), trọng lực (lắng).
 2. Nêu góc nghiêng cánh, tốc độ trục và cỡ lỗ rây của máy chà. | từ: CNTP-N03-C1 | đáp: Cánh nghiêng 1,5–2°; khoảng 700 v/ph; lỗ rây 0,5–1,5 mm (cà chua cô đặc, mứt: 1,0–1,5 mm).
 3. Viết công thức hiệu suất ép và nêu k = 0 khi nào. | từ: CNTP-N03-C2 | đáp: B = a·(φ₁ + φ₂)·k·b; k = 0 khi mao dẫn tắc hoàn toàn do áp ép quá cao.
 4. Vì sao φ₂ chỉ 0,1–0,2 thì phải sơ chế? | từ: CNTP-N03-C2 | đáp: Lực ép phá được ít màng; sơ chế làm biến tính chất nguyên sinh (tăng φ₁) nên tăng B.

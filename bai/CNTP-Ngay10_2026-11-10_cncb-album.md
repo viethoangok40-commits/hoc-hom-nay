@@ -14,16 +14,16 @@
 3. Chỉ đúng 20 chú thích của nồi cô đặc chân không gián đoạn một nồi và 7 bộ phận của sơ đồ cô đặc liên tục.
 
 [NHỚ LẠI]
-1. Hai cách chần bằng nước nóng trên slide là gì và cách nào tiếp xúc nhiều nước hơn? | từ: CNTP-N09-C3 | đáp: Ngâm và phun; ngâm tiếp xúc nhiều nước hơn nên mất nhiều chất hòa tan hơn.
+1. Hai cách chần bằng nước nóng là gì và cách nào tiếp xúc nhiều nước hơn? | từ: CNTP-N09-C3 | đáp: Ngâm và phun; ngâm tiếp xúc nhiều nước hơn nên mất nhiều chất hòa tan hơn.
 2. Chlorophyll biến thành gì trong môi trường acid hoặc có oxy? | từ: CNTP-N09-C4 | đáp: Pheophytin màu vàng xanh hoặc nâu.
-3. Chế độ chần – hấp trên slide là gì? | từ: CNTP-N09-C1 | đáp: 75–100 °C, 3–15 phút.
+3. Chế độ chần – hấp là gì? | từ: CNTP-N09-C1 | đáp: 75–100 °C, 3–15 phút.
 [/NHỚ LẠI]
 
 ---
 
 ## Chương 1 – Cô đặc bằng nhiệt: khái niệm, lợi ích, ba phương pháp và ưu nhược điểm (câu hỏi 1 của cô)
 
-[HỎI TRƯỚC: Cô đặc nước quả có nhất thiết phải đun sôi không? | đáp: Không, còn có kết tinh dung môi và thẩm thấu nghịch. | vì sao: Slide nêu ba phương pháp: bốc hơi nước, kết tinh dung môi (cô đặc lạnh) và thẩm thấu nghịch (Cảnh 1.2).]
+[HỎI TRƯỚC: Cô đặc nước quả có nhất thiết phải đun sôi không? | đáp: Không, còn có kết tinh dung môi và thẩm thấu nghịch. | vì sao: Ba phương pháp: bốc hơi nước, kết tinh dung môi (cô đặc lạnh) và thẩm thấu nghịch (Cảnh 1.2).]
 
 ### Cảnh 1.1 – Cô đặc bằng nhiệt làm bay hơi nước để tăng nồng độ chất khô và có bốn lợi ích
 
@@ -65,7 +65,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao cặn bám trên bề mặt trao đổi nhiệt làm sản phẩm cháy và vì sao cô đặc lạnh giữ chất thơm tốt hơn cô đặc bốc hơi. | đáp: Cặn là lớp cách nhiệt cục bộ làm chỗ đó nóng quá mức nên sản phẩm cháy. Kết tinh dung môi tách nước bằng đá ở nhiệt độ thấp, không đun sôi nên chất thơm và chất hoạt tính sinh học ít bị nhiệt phá hủy (slide ghi giữ gần như nguyên vẹn).]
 
 [QUIZ]
-1. Phương pháp cô đặc nào phổ biến và kinh tế nhất trong công nghiệp theo slide?
+1. Phương pháp cô đặc nào phổ biến và kinh tế nhất trong công nghiệp?
   - A) Bốc hơi nước
   - B) Kết tinh dung môi
   - C) Thẩm thấu nghịch
@@ -93,7 +93,7 @@
   - D) Làm dịch loãng ra
   - đáp: A
   - vì sao: Slide nêu gia nhiệt cục bộ và cháy; sai B, C, D: không nêu.
-5. Lợi ích nào KHÔNG có trong slide về lợi ích cô đặc?
+5. Lợi ích nào KHÔNG có về lợi ích cô đặc?
   - A) Kéo dài thời hạn bảo quản
   - B) Giảm chi phí vận chuyển, bao gói
   - C) Tăng thể tích sản phẩm
@@ -109,7 +109,7 @@
 
 ## Chương 2 – Ba thông số cô đặc: nhiệt độ sôi, cường độ bốc hơi và thời gian (câu hỏi 2 của cô)
 
-[HỎI TRƯỚC: Vì sao cô đặc thường tạo chân không? | đáp: Để hạ nhiệt độ sôi nên cô ở nhiệt độ thấp. | vì sao: Slide: áp suất hơi trên bề mặt càng thấp thì nhiệt độ sôi càng giảm nên tạo chân không (Cảnh 2.2).]
+[HỎI TRƯỚC: Vì sao cô đặc thường tạo chân không? | đáp: Để hạ nhiệt độ sôi nên cô ở nhiệt độ thấp. | vì sao: Áp suất hơi trên bề mặt càng thấp thì nhiệt độ sôi càng giảm nên tạo chân không (Cảnh 2.2).]
 
 ### Cảnh 2.1 – Nhiệt độ sôi của dung dịch phụ thuộc áp suất hơi trên bề mặt, nồng độ chất khô và tính chất sản phẩm
 
@@ -168,7 +168,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao dịch càng đặc thì cường độ bốc hơi càng giảm và vì sao đun nóng nguyên liệu trước khi cô đặc lại có lợi. | đáp: Dịch đặc nhớt hơn nên đối lưu và truyền nhiệt kém đi, nồng độ cao còn làm nhiệt độ sôi tăng. Đun nóng trước làm giảm độ nhớt và tránh làm hạ nhiệt độ đang sôi của dịch trong thiết bị (slide).]
 
 [QUIZ]
-1. Ba thông số cơ bản của cô đặc bằng nhiệt theo slide là?
+1. Ba thông số cơ bản của cô đặc bằng nhiệt là?
   - A) Nhiệt độ sôi, cường độ bốc hơi, thời gian cô đặc
   - B) pH, màu, mùi
   - C) Áp suất, thể tích, khối lượng
@@ -196,7 +196,7 @@
   - D) 90 kg
   - đáp: A
   - vì sao: Dịch sau cô 10 ÷ 0,40 = 25 kg nên bay 100 − 25 = 75 kg; sai B: 25 kg là dịch còn lại; sai C, D: không khớp phép tính.
-5. Yếu tố nào làm cường độ bốc hơi TĂNG theo slide?
+5. Yếu tố nào làm cường độ bốc hơi TĂNG?
   - A) Tốc độ tuần hoàn của sản phẩm
   - B) Độ nhớt cao
   - C) Nhiều khí trơ trong hơi
@@ -212,7 +212,7 @@
 
 ## Chương 3 – Biến đổi của thực phẩm khi cô đặc (câu hỏi 3 của cô)
 
-[HỎI TRƯỚC: Khi cô đặc, nhiệt độ sôi và độ nhớt của dịch tăng hay giảm? | đáp: Cả hai đều tăng. | vì sao: Slide biến đổi vật lý ghi nồng độ chất tan tăng dần, nhiệt độ sôi, độ nhớt và khối lượng riêng tăng (Cảnh 3.1).]
+[HỎI TRƯỚC: Khi cô đặc, nhiệt độ sôi và độ nhớt của dịch tăng hay giảm? | đáp: Cả hai đều tăng. | vì sao: Nồng độ chất tan tăng dần, nhiệt độ sôi, độ nhớt và khối lượng riêng tăng (Cảnh 3.1).]
 
 ### Cảnh 3.1 – Biến đổi vật lý khi cô đặc là chất tan, nhiệt độ sôi, độ nhớt tăng còn hệ số truyền nhiệt và không khí giảm
 
@@ -258,7 +258,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao cô đặc ở nhiệt độ thấp và thời gian ngắn lại làm giảm caramel hóa và Maillard. | đáp: Cả hai phản ứng tăng theo nhiệt độ và thời gian tiếp xúc nhiệt; chân không hạ nhiệt độ sôi và thời gian ngắn làm phản ứng tạo sản phẩm sẫm màu có ít cơ hội xảy ra (giải thích của album; slide ghi các cách tránh).]
 
 [QUIZ]
-1. Caramel hóa tạo ra sản phẩm có đặc điểm gì theo slide?
+1. Caramel hóa tạo ra sản phẩm có đặc điểm gì?
   - A) Màu đen, vị đắng
   - B) Màu trắng, vị ngọt
   - C) Màu xanh
@@ -272,21 +272,21 @@
   - D) Muối và acid
   - đáp: A
   - vì sao: Slide ghi đúng cặp này, tạo melanoidin; sai B, C, D: không phải Maillard.
-3. Cách nào KHÔNG nằm trong bốn cách tránh biến đổi bất lợi trên slide?
+3. Cách nào KHÔNG nằm trong bốn cách tránh biến đổi bất lợi?
   - A) Cô đặc ở áp suất khí quyển với nhiệt độ cao nhất
   - B) Khuấy trộn khi cô đặc
   - C) Cô ở áp suất chân không
   - D) Làm nguội nhanh sau cô
   - đáp: A
   - vì sao: Slide dạy cô nhiệt độ thấp; sai B, C, D: là cách tránh trên slide (cùng rút ngắn thời gian).
-4. Khi nào nên cho pectin vào theo slide?
+4. Khi nào nên cho pectin vào?
   - A) Gần cuối cô đặc
   - B) Đầu cô đặc
   - C) Trước khi nạp liệu
   - D) Không bao giờ
   - đáp: A
   - vì sao: Pectin bị phân hủy khi cô nên chỉ cho vào gần cuối; sai B, C: bị phân hủy sớm; sai D: slide không cấm.
-5. Tanin gặp sắt cho màu gì theo slide?
+5. Tanin gặp sắt cho màu gì?
   - A) Đen
   - B) Xám xanh
   - C) Đỏ
@@ -302,7 +302,7 @@
 
 ## Chương 4 – Phân loại thiết bị cô đặc và nồi cô đặc chân không gián đoạn một nồi (20 chú thích)
 
-[HỎI TRƯỚC: Nồi cô đặc chân không cần những thiết bị phụ nào để giữ được chân không? | đáp: Tháp ngưng tụ, bơm chân không và nước lạnh. | vì sao: Chú thích slide có 17 tháp ngưng tụ, 19 bơm chân không và 20 nước lạnh (Cảnh 4.2).]
+[HỎI TRƯỚC: Nồi cô đặc chân không cần những thiết bị phụ nào để giữ được chân không? | đáp: Tháp ngưng tụ, bơm chân không và nước lạnh. | vì sao: Hơi bốc ra phải được ngưng tụ bằng nước lạnh thì áp suất mới giữ thấp, còn bơm chân không hút khí không ngưng ra ngoài; thiếu một trong ba thứ thì chân không mất dần (Cảnh 4.2).]
 
 ### Cảnh 4.1 – Thiết bị cô đặc phân loại theo số nồi, áp suất, chất tải nhiệt, bộ phận truyền nhiệt và tính chất hoạt động
 
@@ -364,7 +364,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao nồi cô đặc chân không cần tháp ngưng tụ và bơm chân không chứ không chỉ cần áo hơi. | đáp: Áo hơi chỉ đun dịch. Muốn nhiệt độ sôi thấp phải có áp suất thấp: tháp ngưng tụ ngưng hơi bốc ra, bơm chân không hút khí không ngưng nên giữ được chân không (suy luận từ chú thích và nguyên lý chung).]
 
 [QUIZ]
-1. Trong nồi cô đặc chân không gián đoạn trên slide, bộ phận số 19 là?
+1. Trong nồi cô đặc chân không gián đoạn, bộ phận số 19 là?
   - A) Bơm chân không
   - B) Bơm ly tâm
   - C) Nhiệt kế
@@ -408,7 +408,7 @@
 
 ## Chương 5 – Cô đặc liên tục dưới áp suất khí quyển: sơ đồ bảy bộ phận
 
-[HỎI TRƯỚC: Cô đặc liên tục khác gián đoạn ở điểm nào? | đáp: Dịch vào và ra liên tục, không làm từng mẻ. | vì sao: Slide phân loại theo tính chất hoạt động: gián đoạn, liên tục, bán liên tục; thiết bị liên tục thì thời gian cô ngắn (Cảnh 5.2).]
+[HỎI TRƯỚC: Cô đặc liên tục khác gián đoạn ở điểm nào? | đáp: Dịch vào và ra liên tục, không làm từng mẻ. | vì sao: Gián đoạn, liên tục, bán liên tục; thiết bị liên tục thì thời gian cô ngắn (Cảnh 5.2).]
 
 ### Cảnh 5.1 – Sơ đồ cô đặc liên tục dưới áp suất khí quyển có bảy bộ phận từ thùng chứa đến thiết bị ngưng tụ
 
@@ -463,7 +463,7 @@
   - D) 7
   - đáp: A
   - vì sao: Chú thích: 3 thiết bị gia nhiệt dạng tấm bản; sai B: 4 thiết bị đun nóng; sai C, D: chưng cất và ngưng tụ.
-3. Theo slide, thiết bị liên tục và cường độ bốc hơi lớn thì thời gian cô đặc?
+3. Thiết bị liên tục và cường độ bốc hơi lớn thì thời gian cô đặc?
   - A) Ngắn
   - B) Dài
   - C) Không đổi
@@ -477,7 +477,7 @@
   - D) Bơm
   - đáp: A
   - vì sao: Chú thích 6 đã đối chiếu ảnh slide, đọc rõ "thiết bị chưng cất"; sai B: số 5; sai C: số 1; sai D: số 2.
-5. Sơ đồ cô đặc liên tục trên slide làm việc ở áp suất nào?
+5. Sơ đồ cô đặc liên tục làm việc ở áp suất nào?
   - A) Áp suất khí quyển
   - B) Chân không cao
   - C) Áp suất rất cao
@@ -513,7 +513,7 @@ Cô đặc liên tục khí quyển --có--> 7 bộ phận
 Làm không nhìn lại rồi đối chiếu; lịch ôn 1, 3, 7, 21 ngày.
 
 [ÔN RẢI: lịch: 1,3,7,21]
-1. Định nghĩa cô đặc bằng nhiệt trên slide? | từ: CNTP-N10-C1 | đáp: Làm bay hơi nước trong thực phẩm bằng nhiệt để tăng nồng độ chất khô.
+1. Định nghĩa cô đặc bằng nhiệt? | từ: CNTP-N10-C1 | đáp: Làm bay hơi nước trong thực phẩm bằng nhiệt để tăng nồng độ chất khô.
 2. Ba phương pháp cô đặc? | từ: CNTP-N10-C1 | đáp: Bốc hơi nước, kết tinh dung môi (cô đặc lạnh), thẩm thấu nghịch.
 3. Ưu nhược điểm của bốc hơi nước? | từ: CNTP-N10-C1 | đáp: Ưu phổ biến, rẻ, vận hành dễ, nồng độ cao; nhược phá chất hoạt tính sinh học nhạy nhiệt, màu mùi kém.
 4. Ba thông số cô đặc? | từ: CNTP-N10-C2 | đáp: Nhiệt độ sôi, cường độ bốc hơi, thời gian cô đặc.
@@ -524,7 +524,7 @@ Làm không nhìn lại rồi đối chiếu; lịch ôn 1, 3, 7, 21 ngày.
 9. Năm tiêu chí phân loại thiết bị cô đặc? | từ: CNTP-N10-C4 | đáp: Số nồi, áp suất, chất tải nhiệt, bộ phận truyền nhiệt, tính chất hoạt động.
 10. Bộ phận 17, 19, 20 của nồi chân không? | từ: CNTP-N10-C4 | đáp: Tháp ngưng tụ (Cần kiểm tra chữ), bơm chân không, nước lạnh.
 11. Bộ phận 3 và 5 của sơ đồ cô đặc liên tục? | từ: CNTP-N10-C5 | đáp: 3 thiết bị gia nhiệt dạng tấm bản, 5 thiết bị bốc hơi.
-12. Chế độ chần – hấp trên slide? | từ: CNTP-N09-C1 | đáp: 75–100 °C, 3–15 phút.
+12. Chế độ chần – hấp? | từ: CNTP-N09-C1 | đáp: 75–100 °C, 3–15 phút.
 [/ÔN RẢI]
 
 **Bài sau:** chờ slide buổi CNCB 17/11/2026 (Hoàng sẽ tải lên Drive).

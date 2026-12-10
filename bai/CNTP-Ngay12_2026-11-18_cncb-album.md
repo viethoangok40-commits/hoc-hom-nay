@@ -16,14 +16,14 @@
 [NHỚ LẠI]
 1. Trong nồi cô đặc chân không gián đoạn, thùng ngưng tụ và bơm chân không làm gì? | từ: CNTP-N10-C4 | đáp: Ngưng hơi và giữ chân không để dịch sôi ở nhiệt độ thấp; chúng không đun dịch.
 2. Một tế bào vi khuẩn cứ 20 phút phân chia một lần thì sau 120 phút có bao nhiêu tế bào (mô hình giả định)? | từ: CNTP-N11-C3 | đáp: 64 tế bào (6 lần phân chia, 2^6).
-3. Công thức rủi ro trên slide QLCL là gì? | từ: CNTP-N11-C2 | đáp: Rủi ro = khả năng xảy ra × hậu quả, mỗi yếu tố chấm 1 đến 5.
+3. Công thức rủi ro QLCL là gì? | từ: CNTP-N11-C2 | đáp: Rủi ro = khả năng xảy ra × hậu quả, mỗi yếu tố chấm 1 đến 5.
 [/NHỚ LẠI]
 
 ---
 
 ## Chương 1 – Vào bao bì: yêu cầu bao bì, bốn loại bao bì, chuẩn bị và khối lượng tịnh
 
-[HỎI TRƯỚC: Một hộp nhãn nước đường ghi 500 g. Theo slide, khối lượng tịnh thực tế được phép nằm trong khoảng nào? | đáp: 475 đến 525 g. | vì sao: Hộp dưới 1 kg được phép sai số ±5%, và 5% của 500 g là 25 g (Cảnh 1.4).]
+[HỎI TRƯỚC: Một hộp nhãn nước đường ghi 500 g. Khối lượng tịnh thực tế được phép nằm trong khoảng nào? | đáp: 475 đến 525 g. | vì sao: Hộp dưới 1 kg được phép sai số ±5%, và 5% của 500 g là 25 g (Cảnh 1.4).]
 
 ### Cảnh 1.1 – Bao bì đồ hộp phải an toàn với thực phẩm, chịu được nhiệt độ và áp suất cao và truyền nhiệt tốt
 
@@ -61,24 +61,24 @@
 [/VÍ DỤ GIẢI]
 - Nhớ: Trên 1 kg: ±3% · dưới 1 kg: ±5% · xếp cái trước, rót nước sau.
 
-[TỰ GIẢI THÍCH: Hãy tự nói vì sao slide đặt "đảm bảo hệ số truyền nhiệt và điều kiện thuận lợi để thanh trùng" thành một yêu cầu khi vào hộp. | đáp: Cách xếp và tỉ lệ cái nước quyết định nhiệt đi vào tâm hộp nhanh hay chậm; xếp quá chặt hoặc thiếu nước thì tâm hộp khó đạt nhiệt độ thanh trùng, nên vào hộp sai có thể làm hỏng cả chế độ thanh trùng đã tính (suy luận nối với Chương 5, cần đối chiếu bài giảng).]
+[TỰ GIẢI THÍCH: Hãy tự nói vì sao "đảm bảo hệ số truyền nhiệt và điều kiện thuận lợi để thanh trùng" thành một yêu cầu khi vào hộp. | đáp: Cách xếp và tỉ lệ cái nước quyết định nhiệt đi vào tâm hộp nhanh hay chậm; xếp quá chặt hoặc thiếu nước thì tâm hộp khó đạt nhiệt độ thanh trùng, nên vào hộp sai có thể làm hỏng cả chế độ thanh trùng đã tính (suy luận nối với Chương 5, cần đối chiếu bài giảng).]
 
 [QUIZ]
-1. Yêu cầu nào KHÔNG có trong danh sách yêu cầu của bao bì đồ hộp trên slide?
+1. Yêu cầu nào KHÔNG có trong danh sách yêu cầu của bao bì đồ hộp?
   - A) Chịu được nhiệt độ và áp suất cao
   - B) Truyền nhiệt tốt
   - C) Không gây mùi vị, màu sắc lạ
   - D) Phải trong suốt để nhìn thấy sản phẩm
   - đáp: D
   - vì sao: Slide không đòi bao bì trong suốt; sai A, B, C: đều có trên slide.
-2. Nhược điểm của bao bì thủy tinh theo slide là?
+2. Nhược điểm của bao bì thủy tinh là?
   - A) Ăn mòn, han gỉ
   - B) Dễ vỡ, truyền nhiệt kém, nặng
   - C) Kém bền hóa học
   - D) Dễ móp méo
   - đáp: B
   - vì sao: Slide ghi thủy tinh dễ vỡ, truyền nhiệt kém, nặng; sai A: của kim loại; sai C: thủy tinh bền vững hóa học; sai D: của giấy nhiều lớp.
-3. Hỗn hợp rửa bao bì thủy tinh không làm mờ thủy tinh trên slide là?
+3. Hỗn hợp rửa bao bì thủy tinh không làm mờ thủy tinh là?
   - A) 3% NaOH, 1% Na₃PO₄, 2% Na₂SiO₃
   - B) 10% HCl
   - C) Nước lã lạnh
@@ -99,7 +99,7 @@
   - D) Không quan trọng
   - đáp: B
   - vì sao: Slide ghi chỉ rót dung dịch sau khi xếp nguyên liệu chính; sai A, C, D: ngược hoặc không theo slide.
-6. [TỰ LUẬN] Kể bốn loại bao bì đồ hộp cùng một ưu điểm và một nhược điểm của mỗi loại theo slide. | mẫu: Kim loại: truyền nhiệt tốt nhưng ăn mòn, han gỉ; thủy tinh: bền hóa học, cảm quan tốt nhưng dễ vỡ, nặng, truyền nhiệt kém; chất trùng hợp: nhẹ, rẻ nhưng kém bền nhiệt; giấy nhiều lớp: nhẹ, bền nhưng dễ móp méo và cần thiết bị vào hộp riêng.
+6. [TỰ LUẬN] Kể bốn loại bao bì đồ hộp cùng một ưu điểm và một nhược điểm của mỗi loại. | mẫu: Kim loại: truyền nhiệt tốt nhưng ăn mòn, han gỉ; thủy tinh: bền hóa học, cảm quan tốt nhưng dễ vỡ, nặng, truyền nhiệt kém; chất trùng hợp: nhẹ, rẻ nhưng kém bền nhiệt; giấy nhiều lớp: nhẹ, bền nhưng dễ móp méo và cần thiết bị vào hộp riêng.
 [/QUIZ]
 
 [TÓM: Bao bì đồ hộp phải an toàn và chịu được nhiệt độ áp suất cao và truyền nhiệt tốt | Kim loại truyền nhiệt tốt nhưng han gỉ còn thủy tinh bền hóa học nhưng vỡ nặng và truyền nhiệt kém | Khối lượng tịnh sai số 3 phần trăm với hộp trên 1 kg và 5 phần trăm với hộp dưới 1 kg và xếp cái trước rót nước sau]
@@ -108,7 +108,7 @@
 
 ## Chương 2 – Bài khí: định nghĩa, năm mục đích, năm phương pháp và độ chân không khi làm nguội
 
-[HỎI TRƯỚC: Ghép nắp lúc sản phẩm 90 °C hay 50 °C thì sau làm nguội hộp có độ chân không lớn hơn? | đáp: 90 °C. | vì sao: Bảng slide 13 cho 90 °C → 482,6 mmHg, còn 50 °C → 220 mmHg (Cảnh 2.3).]
+[HỎI TRƯỚC: Ghép nắp lúc sản phẩm 90 °C hay 50 °C thì sau làm nguội hộp có độ chân không lớn hơn? | đáp: 90 °C. | vì sao: 90 °C → 482,6 mmHg, còn 50 °C → 220 mmHg (Cảnh 2.3).]
 
 ### Cảnh 2.1 – Bài khí là loại bớt không khí chứa oxy trong hộp trước khi ghép kín để hộp không biến dạng khi thanh trùng
 
@@ -150,42 +150,42 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao không bài khí thì hộp sắt dễ phồng hoặc bật nắp khi thanh trùng và dễ gỉ khi bảo quản. | đáp: Khí trong hộp nở ra khi nóng làm áp suất trong hộp tăng, có thể làm biến dạng, bật nắp, nứt mối hàn; còn oxy còn lại thúc đẩy oxy hóa và ăn mòn, han gỉ hộp sắt, nên slide đặt hai ý này trong mục đích bài khí.]
 
 [QUIZ]
-1. Bài khí theo slide là?
+1. Bài khí là?
   - A) Loại bỏ bớt không khí có chứa oxy trong đồ hộp trước khi ghép kín
   - B) Bơm thêm oxy vào hộp
   - C) Làm nguội hộp sau thanh trùng
   - D) Rửa bao bì bằng kiềm
   - đáp: A
   - vì sao: Slide 17 định nghĩa đúng như A; sai B: ngược mục đích; sai C, D: là khâu khác.
-2. Mục đích nào KHÔNG thuộc năm mục đích bài khí trên slide?
+2. Mục đích nào KHÔNG thuộc năm mục đích bài khí?
   - A) Tránh hộp biến dạng, bật nắp khi thanh trùng
   - B) Hạn chế oxy hóa
   - C) Tăng hàm lượng đường
   - D) Tạo độ chân không sau khi làm nguội
   - đáp: C
   - vì sao: Slide không nói bài khí tăng đường; sai A, B, D: đều có trên slide.
-3. Phương pháp nào có trong danh sách phương pháp bài khí của slide?
+3. Phương pháp nào có trong danh sách phương pháp bài khí?
   - A) Bài khí bằng enzyme, chất hấp thụ khí
   - B) Bài khí bằng chiếu xạ
   - C) Bài khí bằng ly tâm
   - D) Bài khí bằng lọc màng
   - đáp: A
   - vì sao: Slide kể nhiệt, cơ học, enzyme hay chất hấp thụ khí, trao đổi khí, hỗn hợp; sai B, C, D: không có.
-4. Theo bảng slide 13, ghép nắp ở 80 °C thì độ chân không sau làm nguội là?
+4. Ghép nắp ở 80 °C thì độ chân không trong hộp sau khi làm nguội khoảng bao nhiêu?
   - A) 220 mmHg
   - B) 299 mmHg
   - C) 352 mmHg
   - D) 482,6 mmHg
   - đáp: C
   - vì sao: Dòng 80 °C ghi 352 mmHg; sai A: 50 °C; sai B: 70 °C; sai D: 90 °C.
-5. Bài khí hạn chế loại vi khuẩn nào còn tồn tại sau thanh trùng theo slide?
+5. Bài khí hạn chế loại vi khuẩn nào còn tồn tại sau thanh trùng?
   - A) Kỵ khí
   - B) Hiếu khí
   - C) Virus
   - D) Nấm men
   - đáp: B
   - vì sao: Slide ghi hạn chế sự phát triển của vi khuẩn hiếu khí, vì chúng cần oxy; sai A: kỵ khí không cần oxy nên bài khí không hạn chế được.
-6. [TỰ LUẬN] Định nghĩa bài khí, kể năm mục đích và năm phương pháp theo slide. | mẫu: Bài khí là loại bỏ bớt không khí chứa oxy trong đồ hộp trước khi ghép kín. Mục đích: giảm áp suất trong hộp khi thanh trùng để tránh biến dạng, bật nắp, nứt mối hàn; hạn chế oxy hóa; hạn chế vi khuẩn hiếu khí; hạn chế ăn mòn han gỉ hộp sắt; tạo độ chân không sau làm nguội. Phương pháp: nhiệt, cơ học, enzyme hay chất hấp thụ khí, trao đổi khí, hỗn hợp.
+6. [TỰ LUẬN] Định nghĩa bài khí, kể năm mục đích và năm phương pháp. | mẫu: Bài khí là loại bỏ bớt không khí chứa oxy trong đồ hộp trước khi ghép kín. Mục đích: giảm áp suất trong hộp khi thanh trùng để tránh biến dạng, bật nắp, nứt mối hàn; hạn chế oxy hóa; hạn chế vi khuẩn hiếu khí; hạn chế ăn mòn han gỉ hộp sắt; tạo độ chân không sau làm nguội. Phương pháp: nhiệt, cơ học, enzyme hay chất hấp thụ khí, trao đổi khí, hỗn hợp.
 [/QUIZ]
 
 [TÓM: Bài khí là loại bớt không khí chứa oxy trong hộp trước khi ghép kín | Năm mục đích là chống biến dạng chống oxy hóa hạn chế vi khuẩn hiếu khí chống gỉ và tạo chân không | Ghép nắp càng nóng thì sau làm nguội chân không càng lớn từ 220 mmHg ở 50 độ C tới 482,6 mmHg ở 90 độ C]
@@ -194,7 +194,7 @@
 
 ## Chương 3 – Ghép kín: ba công đoạn ghép mí, ba lỗi mối ghép và hai cách kiểm tra độ kín
 
-[HỎI TRƯỚC: Khi kiểm tra độ kín bằng hút chân không, thấy vài bọt khí lẻ tẻ trên một hộp. Hộp đó có bị hở không? | đáp: Không kết luận hở. | vì sao: Slide 27 nói chỉ khi bọt phun ra hàng loạt hoặc đều đặn ở cùng một chỗ mới là hở; bọt lẻ tẻ không phải dấu hiệu hộp hở (Cảnh 3.4).]
+[HỎI TRƯỚC: Khi kiểm tra độ kín bằng hút chân không, thấy vài bọt khí lẻ tẻ trên một hộp. Hộp đó có bị hở không? | đáp: Không kết luận hở. | vì sao: Chỉ khi bọt phun ra hàng loạt hoặc đều đặn ở cùng một chỗ mới là hở; bọt lẻ tẻ không phải dấu hiệu hộp hở (Cảnh 3.4).]
 
 ### Cảnh 3.1 – Ghép kín cách li hoàn toàn thực phẩm với không khí và vi sinh vật bên ngoài và lọ thủy tinh có bốn kiểu miệng
 
@@ -241,49 +241,49 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao phải dùng nước đã đun sôi rồi để nguội khi kiểm tra độ kín bằng hút chân không. | đáp: Nước chưa sôi còn nhiều khí hòa tan; khi hút chân không khí này thoát ra thành bọt bám đầy hộp ở nhiều chỗ, ta không phân biệt được bọt từ chỗ hở với bọt của nước, nên slide cấm dùng nước chưa sôi.]
 
 [QUIZ]
-1. Ghép kín theo slide là quá trình?
+1. Ghép kín là quá trình?
   - A) Làm thực phẩm cách li hoàn toàn với không khí và vi sinh vật bên ngoài
   - B) Rót dung dịch vào hộp
   - C) Hút bớt không khí trong hộp
   - D) Dán nhãn lên hộp
   - đáp: A
   - vì sao: Slide định nghĩa như A; sai C: đó là bài khí.
-2. Công đoạn thứ hai trong ba công đoạn ghép mí trên slide là?
+2. Công đoạn thứ hai trong ba công đoạn ghép mí là?
   - A) Cho vào máy ghép
   - B) Ghép với con lăn cuộn 1
   - C) Ghép với con lăn cuộn 2
   - D) Bơm chân không
   - đáp: B
   - vì sao: Slide 24 ghi 1 vào máy ghép, 2 con lăn cuộn 1, 3 con lăn cuộn 2; sai D: không phải công đoạn ghép mí.
-3. Le mí xảy ra do đâu theo slide?
+3. Le mí xảy ra do đâu?
   - A) Rãnh con lăn bị rỗ
   - B) Sức ép của hai mâm hoặc của con lăn quá lớn
   - C) Vành nắp quá ngắn
   - D) Nước kiểm tra chưa sôi
   - đáp: B
   - vì sao: Slide ghi le mí do sức ép quá lớn, sửa bằng giảm mức ép; sai A: gây xước; sai C: gây không móc.
-4. Phương pháp kiểm tra độ kín nào được slide gọi là phương pháp trọng tài?
+4. Phương pháp kiểm tra độ kín nào được gọi là phương pháp trọng tài?
   - A) Ngâm trong nước nóng
   - B) Hút chân không
   - C) Gõ nghe tiếng
   - D) Cân hộp
   - đáp: B
   - vì sao: Slide 27 ghi phương pháp hút chân không (phương pháp trọng tài); sai A: là phương pháp thứ hai, dùng cho hộp sắt.
-5. Khi ngâm nước nóng, nhiệt độ nước và mực nước trên mặt hộp theo slide là?
+5. Khi ngâm nước nóng, nhiệt độ nước và mực nước trên mặt hộp là?
   - A) Không dưới 85 °C, mực nước 25–30 mm
   - B) 40–45 °C, mực nước 5 mm
   - C) 100 °C, mực nước 100 mm
   - D) 60 °C, ngập nửa hộp
   - đáp: A
   - vì sao: Slide ghi không dưới 85 °C và trên mặt hộp 25–30 mm; sai B: 40–45 °C là nhiệt độ nước trong phương pháp hút chân không.
-6. Số lần lấy mẫu kiểm tra độ kín trong một ca theo slide là?
+6. Số lần lấy mẫu kiểm tra độ kín trong một ca là?
   - A) 1 lần
   - B) 2–3 lần
   - C) 5–7 lần
   - D) Mỗi hộp
   - đáp: B
   - vì sao: Slide ghi 2–3 lần trong một ca sản xuất; sai C: 5–7 là số phút ngâm.
-7. [TỰ LUẬN] Trình bày hai phương pháp kiểm tra độ kín của đồ hộp theo slide và cách kết luận hộp hở. | mẫu: Lấy mẫu 2–3 lần mỗi ca. Hút chân không (trọng tài, hộp sắt và thủy tinh): chùi hộp bằng khăn tẩm xăng, cho 1–3 hộp vào bình, rót nước vừa sôi 15 phút đã nguội 40–45 °C ngập hộp, hút tới 500 torr; bọt phun hàng loạt hoặc đều đặn ở một chỗ là hở, bọt lẻ tẻ không phải. Ngâm nước nóng (hộp sắt): nước không dưới 85 °C, gấp 4 lần thể tích hộp, ngập 25–30 mm, 5–7 phút, đáy xuống rồi lật nắp xuống, quan sát bọt như trên.
+7. [TỰ LUẬN] Trình bày hai phương pháp kiểm tra độ kín của đồ hộp và cách kết luận hộp hở. | mẫu: Lấy mẫu 2–3 lần mỗi ca. Hút chân không (trọng tài, hộp sắt và thủy tinh): chùi hộp bằng khăn tẩm xăng, cho 1–3 hộp vào bình, rót nước vừa sôi 15 phút đã nguội 40–45 °C ngập hộp, hút tới 500 torr; bọt phun hàng loạt hoặc đều đặn ở một chỗ là hở, bọt lẻ tẻ không phải. Ngâm nước nóng (hộp sắt): nước không dưới 85 °C, gấp 4 lần thể tích hộp, ngập 25–30 mm, 5–7 phút, đáy xuống rồi lật nắp xuống, quan sát bọt như trên.
 [/QUIZ]
 
 [TÓM: Ghép kín cách li hoàn toàn thực phẩm với không khí và vi sinh vật và ghép mí đi qua máy ghép rồi con lăn cuộn 1 và con lăn cuộn 2 | Ba lỗi là xước do con lăn rỗ và le mí do ép quá lớn và không móc do vành nắp ngắn hay vành thân rộng | Kiểm tra độ kín 2 đến 3 lần mỗi ca bằng hút chân không 500 torr hoặc ngâm nước không dưới 85 độ C và bọt hàng loạt hay ở một chỗ là hở]
@@ -292,7 +292,7 @@
 
 ## Chương 4 – Thanh trùng: định nghĩa theo slide, mục đích, phân loại và hệ vi sinh vật trong đồ hộp
 
-[HỎI TRƯỚC: Theo slide, Clostridium botulinum cần bao lâu để bị tiêu diệt ở 120 °C? | đáp: 4 phút (ở 115 °C là 10 phút). | vì sao: Slide về loại gây bệnh ghi khả năng đề kháng mạnh: 115 °C là 10 phút, 120 °C là 4 phút (Cảnh 4.3).]
+[HỎI TRƯỚC: Clostridium botulinum cần bao lâu để bị tiêu diệt ở 120 °C? | đáp: 4 phút (ở 115 °C là 10 phút). | vì sao: Khả năng đề kháng mạnh: 115 °C là 10 phút, 120 °C là 4 phút (Cảnh 4.3).]
 
 ### Cảnh 4.1 – Slide định nghĩa thanh trùng là xử lý nhiệt nhẹ dưới 100 °C và thanh trùng đồ hộp diệt tế bào sinh dưỡng đồng thời làm chín sản phẩm
 
@@ -330,38 +330,38 @@
 - Hiểu sai thứ hai: "nấm men nấm mốc là nhóm khó diệt nhất". Slide nói men mốc dễ bị tiêu diệt ở nhiệt độ thấp, bào tử nấm men chết nhanh ở 60 °C; nhóm khó là vi khuẩn sinh nha bào chịu nhiệt như Cl. sporogenes và B. stearothermophilus.
 - Nhớ: Độc tố: 80 °C 30' · vi khuẩn: 115 °C 10' hay 120 °C 4' · men mốc dễ diệt, khó nhất là vi khuẩn chịu nhiệt sinh nha bào.
 
-[TỰ GIẢI THÍCH: Hãy tự nói vì sao slide nhắc Cl. botulinum ngay trong câu "trong đồ hộp không cho phép…" chứ không chỉ nói vi sinh vật gây bệnh chung chung. | đáp: Đồ hộp kín, đã bài khí nên thiếu oxy, đúng điều kiện cho vi khuẩn kỵ khí; Cl. botulinum đề kháng nhiệt mạnh và độc tố nguy hiểm nhất, nên nó là đối tượng chính để chọn chế độ thanh trùng (Chương 5 và câu 18 ngân hàng).]
+[TỰ GIẢI THÍCH: Hãy tự nói vì sao yêu cầu thanh trùng nhắc riêng Cl. botulinum trong câu "trong đồ hộp không cho phép…" chứ không chỉ nói vi sinh vật gây bệnh chung chung. | đáp: Đồ hộp kín, đã bài khí nên thiếu oxy, đúng điều kiện cho vi khuẩn kỵ khí; Cl. botulinum đề kháng nhiệt mạnh và độc tố nguy hiểm nhất, nên nó là đối tượng chính để chọn chế độ thanh trùng (Chương 5 và câu 18 ngân hàng).]
 
 [QUIZ]
-1. Theo slide buổi 17/11, thanh trùng là xử lý nhiệt ở mức nào?
+1. Thanh trùng là xử lý nhiệt ở mức nào?
   - A) Nhẹ, dưới 100 °C
   - B) Trên 121 °C
   - C) Dưới 0 °C
   - D) Đúng 100 °C trong 1 giờ
   - đáp: A
   - vì sao: Slide ghi xử lý nhiệt nhẹ (< 100 °C); sai B: là vùng tiệt trùng.
-2. Thanh trùng đồ hộp theo slide nhằm tiêu diệt?
+2. Thanh trùng đồ hộp nhằm tiêu diệt?
   - A) Toàn bộ bào tử
   - B) Các tế bào sinh dưỡng (không tạo bào tử), đồng thời làm chín sản phẩm
   - C) Chỉ nấm mốc
   - D) Chỉ enzyme
   - đáp: B
   - vì sao: Slide định nghĩa như B; sai A: diệt toàn bộ bào tử là ý của tiệt trùng.
-3. Tác nhân nào KHÔNG có trong phân loại thanh trùng theo tác nhân trên slide?
+3. Tác nhân nào KHÔNG có trong phân loại thanh trùng theo tác nhân?
   - A) Áp suất cao
   - B) Tia ion hóa
   - C) Xung điện từ
   - D) Siêu âm
   - đáp: D
   - vì sao: Slide kể nhiệt, áp suất cao, tia ion hóa, lọc, xung điện từ; sai A, B, C: đều có.
-4. Cl. sporogenes thuộc nhóm nào và có đặc điểm gì theo slide?
+4. Cl. Sporogenes thuộc nhóm nào và có đặc điểm gì?
   - A) Kỵ khí, chịu được nước sôi trên 1 giờ
   - B) Hiếu khí, chết ở 60 °C
   - C) Nấm men, có trong đồ hộp đường
   - D) Gây bệnh, độc tố phá ở 80 °C
   - đáp: A
   - vì sao: Slide xếp Cl. sporogenes vào loại kỵ khí, chịu được nước sôi trên 1 giờ; sai D: đó là Cl. botulinum.
-5. Độc tố của Cl. botulinum bị phá hủy hoàn toàn khi nào theo slide?
+5. Độc tố của Cl. Botulinum bị phá hủy hoàn toàn khi nào?
   - A) 60 °C trong 5 phút
   - B) 80 °C trong 30 phút
   - C) 100 °C trong 1 phút
@@ -375,7 +375,7 @@
   - D) Cl. perfringens
   - đáp: B
   - vì sao: Slide đánh giá độ acid theo phản ứng của Cl. botulinum với pH và nói nó nguy hiểm nhất trong đồ hộp ít chua; sai A, C, D: là vi khuẩn gây hỏng, không độc như Cl. botulinum (đáp án chưa có xác nhận của cô).
-7. [TỰ LUẬN] Kể các nhóm vi sinh vật trong đồ hộp theo slide, mỗi nhóm một ví dụ kèm một con số. | mẫu: Kỵ khí: Cl. sporogenes chịu nước sôi trên 1 giờ, phát triển mạnh 27–58 °C; vừa hiếu vừa kỵ khí: Bacillus thermophilus tối thích 60–70 °C, Staphylococcus aureus bị phá ở 60–70 °C; gây bệnh: Cl. botulinum cần 115 °C 10 phút hay 120 °C 4 phút, độc tố phá ở 80 °C 30 phút, Salmonella có độc tố nhưng không nha bào; nấm men Saccharomyces ellipsoides chết nhanh ở 60 °C; nấm mốc ít gặp.
+7. [TỰ LUẬN] Kể các nhóm vi sinh vật trong đồ hộp, mỗi nhóm một ví dụ kèm một con số. | mẫu: Kỵ khí: Cl. sporogenes chịu nước sôi trên 1 giờ, phát triển mạnh 27–58 °C; vừa hiếu vừa kỵ khí: Bacillus thermophilus tối thích 60–70 °C, Staphylococcus aureus bị phá ở 60–70 °C; gây bệnh: Cl. botulinum cần 115 °C 10 phút hay 120 °C 4 phút, độc tố phá ở 80 °C 30 phút, Salmonella có độc tố nhưng không nha bào; nấm men Saccharomyces ellipsoides chết nhanh ở 60 °C; nấm mốc ít gặp.
 [/QUIZ]
 
 [TÓM: Theo slide thanh trùng là xử lý nhiệt nhẹ dưới 100 độ C và thanh trùng đồ hộp diệt tế bào sinh dưỡng đồng thời làm chín | Đồ hộp có vi khuẩn hiếu khí kỵ khí vừa hiếu vừa kỵ khí loại gây bệnh và nấm men nấm mốc | Cl. botulinum cần 10 phút ở 115 độ C hay 4 phút ở 120 độ C còn độc tố phá ở 80 độ C trong 30 phút]
@@ -428,7 +428,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao nhiệt độ thanh trùng phải lấy ở điểm nâng nhiệt chậm nhất chứ không lấy nhiệt độ của thiết bị. | đáp: Đồ thị slide 50 cho thấy tâm hộp nóng chậm hơn thiết bị; nếu chỉ thiết bị đạt nhiệt độ mà điểm chậm nhất chưa đạt thì vi sinh vật ở đó còn sống. Slide yêu cầu nhiệt độ của cả khối sản phẩm, tức ở điểm nâng nhiệt chậm nhất: 2/3 chiều cao từ nắp với hộp lỏng, giữa hộp với hộp đặc.]
 
 [QUIZ]
-1. Ba thông số của chế độ thanh trùng hợp lý trên slide là?
+1. Ba thông số của chế độ thanh trùng hợp lý là?
   - A) Nhiệt độ, thời gian, áp suất đối kháng
   - B) pH, độ ẩm, màu sắc
   - C) Nhiệt độ, độ chân không, khối lượng tịnh
@@ -455,21 +455,21 @@
   - D) 80–100 °C
   - đáp: B
   - vì sao: Slide ghi nhóm pH > 4,2 thanh trùng > 100 °C, thường 105–121,1 °C, nên B gần nhất; sai A: 125–130 °C chỉ "đôi khi"; sai C, D: là vùng của nhóm chua (đáp án chưa có xác nhận của cô).
-5. Nhóm đồ hộp chua thanh trùng ở nhiệt độ nào theo slide?
+5. Nhóm đồ hộp chua thanh trùng ở nhiệt độ nào?
   - A) ≤ 100 °C nhưng không thấp hơn 75–80 °C
   - B) 121,1 °C
   - C) Dưới 60 °C
   - D) 125–130 °C
   - đáp: A
   - vì sao: Slide ghi đúng như A; sai B, D: là vùng tiệt trùng của nhóm ít chua.
-6. Trường hợp đặc biệt nào đúng theo slide?
+6. Trường hợp đặc biệt nào đúng?
   - A) Mơ đóng hộp pH 3,8–3,9 thanh trùng ở 110 °C
   - B) Cà chua cô đặc pH > 4,2 phải tiệt trùng 130 °C
   - C) Nước cà chua giải khát thanh trùng ở 80 °C
   - D) Salad dầu giấm thanh trùng ở 70 °C
   - đáp: A
   - vì sao: Slide ghi mơ pH 3,8–3,9 ở 110 °C; sai B: cà chua cô đặc chỉ ở 100 °C; sai C: nước cà chua 120 °C; sai D: salad 112–120 °C.
-7. (Câu 22 trong ảnh đề) Hầu hết sản phẩm quả nước đường thanh trùng ≤ 100 °C vì sao?
+7. Hầu hết sản phẩm quả nước đường thanh trùng ≤ 100 °C vì sao?
   - A) Có hàm lượng đường cao
   - B) Có pH nhỏ hơn 4,2 (nhóm chua)
   - C) Để đảm bảo cảm quan
@@ -590,11 +590,11 @@ Làm không nhìn lại rồi đối chiếu; lịch ôn 1, 3, 7, 21 ngày.
 5. Ba công đoạn ghép mí? | từ: CNTP-N12-C3 | đáp: Cho vào máy ghép; ghép với con lăn cuộn 1; ghép với con lăn cuộn 2.
 6. Nguyên nhân le mí và cách sửa? | từ: CNTP-N12-C3 | đáp: Sức ép của hai mâm hoặc con lăn quá lớn; giảm mức ép.
 7. Kết luận hộp hở khi hút chân không thế nào? | từ: CNTP-N12-C3 | đáp: Bọt phun ra hàng loạt hoặc đều đặn ở cùng một chỗ; bọt lẻ tẻ không phải dấu hiệu hở.
-8. Định nghĩa thanh trùng theo slide 17/11? | từ: CNTP-N12-C4 | đáp: Xử lý nhiệt nhẹ dưới 100 °C nhằm tiêu diệt vi sinh vật gây hại và bất hoạt enzyme.
+8. Định nghĩa thanh trùng? | từ: CNTP-N12-C4 | đáp: Xử lý nhiệt nhẹ dưới 100 °C nhằm tiêu diệt vi sinh vật gây hại và bất hoạt enzyme.
 9. Cl. botulinum ở 115 °C và 120 °C cần bao lâu, độc tố phá ở đâu? | từ: CNTP-N12-C4 | đáp: 10 phút và 4 phút; độc tố phá hoàn toàn ở 80 °C trong 30 phút.
 10. Phát biểu công thức thanh trùng. | từ: CNTP-N12-C5 | đáp: (A − B − C)/T kèm P: A nâng nhiệt, B giữ, C hạ nhiệt (phút), T nhiệt độ thanh trùng, P áp suất đối kháng; dấu gạch không phải dấu trừ.
 11. Nhóm pH > 4,2 thanh trùng ở nhiệt độ nào và gọi là gì? | từ: CNTP-N12-C5 | đáp: > 100 °C, thường 105–121,1 °C, đôi khi 125–130 °C; gọi là tiệt trùng.
-12. Áp suất đối kháng thường bao nhiêu atm theo giáo trình? | từ: CNTP-N05 | đáp: 0,4–1,4 atm.
+12. Áp suất đối kháng thường bao nhiêu atm? | từ: CNTP-N05 | đáp: 0,4–1,4 atm.
 [/ÔN RẢI]
 
 **Bài sau:** buổi QLCL 19/11/2026 (Chương 4 HACCP nếu cô giảng tiếp CCP, giới hạn tới hạn, giám sát); khi có slide mới trên Drive sẽ chép trước rồi soạn.

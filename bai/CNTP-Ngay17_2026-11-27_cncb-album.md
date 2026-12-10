@@ -23,7 +23,7 @@
 
 ## Chương 1 – Làm lạnh: định nghĩa, phân loại và mục đích
 
-[HỎI TRƯỚC: Làm lạnh có phải là hạ nhiệt độ sản phẩm xuống dưới điểm đóng băng không? | đáp: Không. | vì sao: Giáo trình định nghĩa làm lạnh là hạ nhiệt độ sản phẩm tới −1 đến 8 °C, tức quanh và trên điểm đóng băng; hạ xuống dưới mức nước kết tinh là lạnh đông (Cảnh 1.1, Chương 4).]
+[HỎI TRƯỚC: Làm lạnh có phải là hạ nhiệt độ sản phẩm xuống dưới điểm đóng băng không? | đáp: Không. | vì sao: Làm lạnh là hạ nhiệt độ sản phẩm tới −1 đến 8 °C, tức quanh và trên điểm đóng băng; hạ xuống dưới mức nước kết tinh là lạnh đông (Cảnh 1.1, Chương 4).]
 
 ### Cảnh 1.1 – Làm lạnh là hạ nhiệt độ sản phẩm xuống khoảng −1 đến 8 °C để làm chậm các biến đổi hóa học, hóa sinh và sinh học
 
@@ -65,7 +65,7 @@
   - C) Làm lạnh là hạ nhiệt độ xuống dưới nhiệt độ đóng băng của sản phẩm
   - đáp: A
   - vì sao: Giáo trình tr.272: làm lạnh tới −1 đến 8 °C, quanh và trên điểm đóng băng, nước chưa kết tinh; sai C: dưới điểm đóng băng là lạnh đông; sai B: giáo trình không định nghĩa bằng đúng điểm đóng băng (đáp án chưa có xác nhận của cô).
-2. Theo giáo trình, sữa, yoghurt và thịt thanh trùng đã bao gói thường được làm lạnh trong khoảng?
+2. Sữa, yoghurt và thịt thanh trùng đã bao gói thường được làm lạnh trong khoảng?
   - A) −1 đến +1 °C
   - B) 0 đến +5 °C
   - C) 0 đến +8 °C
@@ -95,7 +95,7 @@
 
 ## Chương 2 – Biến đổi của nguyên liệu và yếu tố ảnh hưởng khi làm lạnh
 
-[HỎI TRƯỚC: Bánh mì để tủ lạnh một đêm thì cứng và khô hơn để ngoài. Đó là do mất nước hay do tinh bột? | đáp: Chủ yếu do tinh bột thoái hóa. | vì sao: Giáo trình tr.274: với sản phẩm chứa tinh bột đã chế biến như bánh mì, sandwich, làm lạnh gây thoái hóa tinh bột đã hồ hóa, làm sản phẩm cứng và khô (Cảnh 2.1).]
+[HỎI TRƯỚC: Bánh mì để tủ lạnh một đêm thì cứng và khô hơn để ngoài. Đó là do mất nước hay do tinh bột? | đáp: Chủ yếu do tinh bột thoái hóa. | vì sao: Với sản phẩm chứa tinh bột đã chế biến như bánh mì, sandwich, làm lạnh gây thoái hóa tinh bột đã hồ hóa, làm sản phẩm cứng và khô (Cảnh 2.1).]
 
 ### Cảnh 2.1 – Về vật lý và hóa lý, làm lạnh làm tinh bột đã hồ hóa bị thoái hóa, chất lỏng tăng độ nhớt và chất béo kết tinh có thể gây nở hoa chất béo
 
@@ -182,7 +182,7 @@
 
 ## Chương 3 – Thiết bị làm lạnh
 
-[HỎI TRƯỚC: Trong tủ lạnh, bộ phận nào làm "lạnh" thực phẩm: máy nén hay bộ phận bốc hơi? | đáp: Bộ phận bốc hơi. | vì sao: Giáo trình tr.276: môi chất lạnh lỏng chuyển thành hơi ở áp suất thấp trong bộ phận bốc hơi và làm giảm nhiệt độ chất làm lạnh; máy nén chỉ tăng áp suất hơi (Cảnh 3.1).]
+[HỎI TRƯỚC: Trong tủ lạnh, bộ phận nào làm "lạnh" thực phẩm: máy nén hay bộ phận bốc hơi? | đáp: Bộ phận bốc hơi. | vì sao: Môi chất lạnh lỏng chuyển thành hơi ở áp suất thấp trong bộ phận bốc hơi và làm giảm nhiệt độ chất làm lạnh; máy nén chỉ tăng áp suất hơi (Cảnh 3.1).]
 
 ### Cảnh 3.1 – Tủ lạnh cơ có bốn bộ phận là bộ phận bốc hơi, máy nén, bộ phận ngưng tụ và van giãn nở, trong đó môi chất lạnh tuần hoàn từ lỏng sang hơi rồi trở lại lỏng
 
@@ -249,7 +249,7 @@
   - D) Tăng nhiệt độ
   - đáp: A
   - vì sao: Máy nén nén hơi môi chất vào thể tích nhỏ hơn nên áp suất tăng (kiến thức thêm theo định luật khí, giáo trình chỉ nói máy nén tăng áp suất, cần đối chiếu bài giảng); sai C: tăng thể tích làm giảm áp; sai B: giảm nhiệt độ làm giảm áp ở thể tích không đổi.
-5. Thiết bị nào giáo trình dùng để làm lạnh nguyên liệu dạng dung dịch hoặc huyền phù?
+5. Thiết bị nào dùng để làm lạnh nguyên liệu dạng dung dịch hoặc huyền phù?
   - A) Tủ lạnh cơ
   - B) Thiết bị trao đổi nhiệt dạng bản mỏng, ống lồng ống
   - C) Thùng quay cryogenic
@@ -265,7 +265,7 @@
 
 ## Chương 4 – Lạnh đông: định nghĩa, sáu giai đoạn và sự tạo thành tinh thể đá
 
-[HỎI TRƯỚC: Khi cấp đông, nhiệt độ tâm miếng cá có giảm đều liên tục từ lúc bắt đầu tới lúc kết thúc không? | đáp: Không. | vì sao: Giáo trình tr.278–279: nhiệt độ tâm đầu tiên xuống thấp hơn điểm lạnh đông (quá lạnh) rồi tăng nhanh lên điểm lạnh đông khi đá bắt đầu hình thành và giải phóng nhiệt, sau đó mới giảm dần; có một đoạn còn tăng lên tới điểm eutectic (Cảnh 4.2).]
+[HỎI TRƯỚC: Khi cấp đông, nhiệt độ tâm miếng cá có giảm đều liên tục từ lúc bắt đầu tới lúc kết thúc không? | đáp: Không. | vì sao: Nhiệt độ tâm đầu tiên xuống thấp hơn điểm lạnh đông (quá lạnh) rồi tăng nhanh lên điểm lạnh đông khi đá bắt đầu hình thành và giải phóng nhiệt, sau đó mới giảm dần; có một đoạn còn tăng lên tới điểm eutectic (Cảnh 4.2).]
 
 ### Cảnh 4.1 – Lạnh đông là hạ nhiệt độ sản phẩm xuống dưới nhiệt độ nước kết tinh, ở −10 đến −20 °C hầu hết phản ứng và vi sinh vật bị đình chỉ nhưng cấu trúc thay đổi không thuận nghịch và tốn nhiều năng lượng
 
@@ -328,7 +328,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao ở giai đoạn SB nhiệt độ tâm lại tăng lên dù sản phẩm vẫn đang ở trong tủ đông. | đáp: Giáo trình tr.278: ở SB tinh thể đá bắt đầu hình thành và năng lượng được giải phóng; nước chuyển từ lỏng sang rắn tỏa nhiệt (nhiệt ẩn kết tinh, kiến thức thêm), nên sau giai đoạn quá lạnh nhiệt độ bật lên điểm lạnh đông rồi mới giảm tiếp.]
 
 [QUIZ]
-1. Theo giáo trình, lạnh đông là?
+1. Lạnh đông là?
   - A) Hạ nhiệt độ sản phẩm về −1 đến 8 °C
   - B) Hạ nhiệt độ sản phẩm xuống thấp hơn nhiệt độ mà nước trong sản phẩm kết tinh
   - C) Hạ nhiệt độ về đúng 0 °C
@@ -362,7 +362,7 @@
   - D) Chỉ tạo mầm đồng thể
   - đáp: B
   - vì sao: Tốc độ càng nhanh thì mầm càng nhiều, tinh thể càng nhiều và nhỏ (tr.279); sai A: là lạnh đông chậm; sai D: trong thực phẩm đa số là mầm dị thể.
-6. Ở −20 °C, cá có bao nhiêu phần trăm nước kết tinh theo giáo trình?
+6. Ở −20 °C, cá có bao nhiêu phần trăm nước kết tinh?
   - A) 88%
   - B) 91%
   - C) 93%

@@ -77,7 +77,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao dâu nguyên quả nở ít hơn dâu đã chà dù cùng hàm ẩm. | đáp: Hai mẫu có cùng lượng nước nên lượng đá tạo thành gần như nhau. Nhưng dâu nguyên còn gian bào chứa khí, nên phần thể tích đá nở thêm lấp vào các khoảng khí đó trước. Vì vậy vỏ quả bị đẩy ra rất ít và tổng thể tích chỉ tăng khoảng 3%. Ở dâu chà, gian bào đã bị phá vỡ và khí thoát ra, nên phần nở thể hiện ra ngoài gần đủ, khoảng 8,2% (giáo trình tr.281).]
 
 [QUIZ]
-1. Theo giáo trình, nước tinh khiết khi chuyển từ lỏng sang rắn có thể tích thay đổi thế nào?
+1. Nước tinh khiết khi chuyển từ lỏng sang rắn có thể tích thay đổi thế nào?
   - A) Giảm khoảng 9%
   - B) Tăng khoảng 9%
   - C) Không đổi
@@ -169,7 +169,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao lạnh đông chậm làm tế bào mất nước dù nước không hề bay ra khỏi miếng thực phẩm. | đáp: Khi đông chậm, đá hình thành trước ở gian bào, bên ngoài tế bào. Áp suất hơi trên bề mặt đá thấp hơn áp suất hơi của nước lỏng trong tế bào. Vì nước đi từ nơi áp suất hơi cao sang nơi thấp, nước trong tế bào khuếch tán ra và bám vào tinh thể ở gian bào. Nước vẫn ở trong miếng thực phẩm nhưng đã chuyển từ trong tế bào ra ngoài tế bào, nên tế bào co lại. Khi rã đông, tế bào không hút lại được như cũ nên thực phẩm mềm hơn (giáo trình tr.282).]
 
 [QUIZ]
-1. Theo giáo trình, biến đổi quan trọng nhất của nguyên liệu khi lạnh đông là gì?
+1. Biến đổi quan trọng nhất của nguyên liệu khi lạnh đông là gì?
   - A) Mất vitamin
   - B) Tinh thể đá hình thành bên trong làm thay đổi cấu trúc
   - C) Đổi màu
@@ -190,7 +190,7 @@
   - D) Thành tế bào bị nóng chảy
   - đáp: A
   - vì sao: Nước đi từ nơi áp suất hơi cao (nước lỏng trong tế bào) sang nơi thấp (bề mặt đá) (tr.282); sai B: đảo chiều chênh lệch; sai C: cơ chế là chênh lệch áp suất hơi, không phải hòa tan hút ẩm; sai D: không có nóng chảy ở nhiệt độ âm.
-4. Phát biểu nào đúng theo giáo trình?
+4. Phát biểu nào đúng?
   - A) Đông nhanh thì mọi sản phẩm đều giữ nguyên cấu trúc
   - B) Đông chậm làm tế bào trương to hơn sau rã đông
   - C) Đông nhanh làm chênh lệch áp suất hơi nhỏ nên tế bào ít bị phá, nhưng một vài sản phẩm vẫn vỡ cấu trúc
@@ -206,7 +206,7 @@
 
 ## Chương 3 – Yếu tố ảnh hưởng thuộc bản chất nguyên liệu
 
-[HỎI TRƯỚC: Trong bảng của giáo trình, sữa đông ở −0,5 °C còn rau có thể tới −2,8 °C. Vì sao điểm lạnh đông của thực phẩm không phải 0 °C? | đáp: Vì thực phẩm có chất hòa tan. | vì sao: Theo định luật Raoult, nồng độ chất hòa tan càng cao thì nhiệt độ kết tinh của nước càng giảm; mỗi loại nguyên liệu có hàm lượng và thành phần chất tan khác nhau nên điểm lạnh đông khác nhau (tr.283; Cảnh 3.3).]
+[HỎI TRƯỚC: Sữa đông ở khoảng −0,5 °C còn rau có thể tới −2,8 °C. Vì sao điểm lạnh đông của thực phẩm không phải 0 °C? | đáp: Vì thực phẩm có chất hòa tan. | vì sao: Theo định luật Raoult, nồng độ chất hòa tan càng cao thì nhiệt độ kết tinh của nước càng giảm; mỗi loại nguyên liệu có hàm lượng và thành phần chất tan khác nhau nên điểm lạnh đông khác nhau (tr.283; Cảnh 3.3).]
 
 ### Cảnh 3.1 – Nguyên liệu càng nhỏ và diện tích bề mặt truyền nhiệt càng lớn thì tâm càng nhanh đạt nhiệt độ mong muốn, còn hình dạng càng cân đối thì nhiệt càng đồng đều
 
@@ -258,14 +258,14 @@
   - D) Không ảnh hưởng
   - đáp: B
   - vì sao: Nhiều nước thì nhiều nhiệt kết tinh phải rút (tr.283); sai A: ngược chiều; sai C: điểm đông do chất tan quyết định, nhiều nước làm dung dịch loãng hơn nên không làm điểm đông thấp hơn (suy luận của album); sai D: giáo trình nêu rõ có ảnh hưởng.
-2. Theo bảng 2.1.21.1, thực phẩm nào có điểm lạnh đông −0,5 °C?
+2. Thực phẩm nào có điểm lạnh đông −0,5 °C?
   - A) Rau
   - B) Thịt
   - C) Sữa và trứng
   - D) Cá
   - đáp: C
   - vì sao: Bảng tr.283 ghi sữa và trứng đều −0,5 °C; sai A: rau từ −0,8 đến −2,8 °C; sai B: thịt từ −1,7 đến −2,2 °C; sai D: cá từ −0,6 đến −2,0 °C.
-3. Giáo trình dùng định luật Raoult để giải thích điều gì?
+3. Định luật Raoult giải thích điều gì về lạnh đông thực phẩm?
   - A) Nước nở 9% khi thành đá
   - B) Nồng độ chất tan càng cao thì nhiệt độ kết tinh của nước càng giảm
   - C) Nước bị kéo ra gian bào khi đông chậm
@@ -507,7 +507,7 @@ Làm không nhìn lại rồi đối chiếu; lịch ôn 1, 3, 7, 21 ngày.
 3. Kể bốn yếu tố ảnh hưởng mức thay đổi thể tích khi lạnh đông. | từ: CNTP-N18-C1 | đáp: Hàm ẩm, trật tự sắp xếp tế bào (khí gian bào), nồng độ chất hòa tan, các thành phần khác kết tinh.
 4. Khi lạnh đông, thịt và thực vật khác nhau thế nào về cấu trúc? | từ: CNTP-N18-C2 | đáp: Sợi protein của thịt tách rời; tế bào thực vật có thể bị phá vỡ.
 5. Vì sao lạnh đông chậm làm thực phẩm mềm sau rã đông? | từ: CNTP-N18-C2 | đáp: Đá ở gian bào có áp suất hơi thấp hơn nên kéo nước ra khỏi tế bào; tế bào co lại và không trương lại.
-6. Sữa và trứng có điểm lạnh đông bao nhiêu theo bảng 2.1.21.1? | từ: CNTP-N18-C3 | đáp: −0,5 °C.
+6. Sữa và trứng có điểm lạnh đông bao nhiêu? | từ: CNTP-N18-C3 | đáp: −0,5 °C.
 7. Hàm ẩm cao ảnh hưởng thế nào tới thời gian và năng lượng lạnh đông? | từ: CNTP-N18-C3 | đáp: Thời gian dài hơn, năng lượng trên một đơn vị sản phẩm lớn hơn.
 8. Kể bốn giả định của mô hình Plank. | từ: CNTP-N18-C4 | đáp: Toàn bộ nước bắt đầu đông tại điểm bắt đầu; truyền nhiệt ổn định; hình dạng, kích thước, tỷ trọng không đổi; nhiệt dung riêng và độ dẫn nhiệt là hằng số.
 9. Hệ số hình dạng trong công thức Plank của dạng thanh, trụ và cầu? | từ: CNTP-N18-C4 | đáp: Thanh 2 và 8; trụ 4 và 16; cầu 6 và 24.

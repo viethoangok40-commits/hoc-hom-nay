@@ -14,9 +14,9 @@
 3. Nêu yêu cầu của giới hạn tới hạn, giám sát, hành động khắc phục, thẩm tra và hồ sơ; tính lượng sản phẩm phải giữ lại theo khoảng giám sát; và làm một bài IELTS Reading về khoa học công dân.
 
 [NHỚ LẠI]
-1. Bước 6 và bước 7 trong 12 bước HACCP trên slide 12/11 là gì? | từ: CNTP-N11-C1 | đáp: Bước 6 phân tích mối nguy và xác định biện pháp kiểm soát; bước 7 xác định các điểm kiểm soát tới hạn (CCP).
-2. Rủi ro được tính thế nào trên slide QLCL và điểm lớn nhất là bao nhiêu? | từ: CNTP-N11-C2 | đáp: Rủi ro = khả năng xảy ra × hậu quả, mỗi yếu tố chấm 1 đến 5, lớn nhất 25.
-3. Đồ hộp pH trên 4,2 phải xử lý nhiệt thế nào theo slide CNCB 17/11? | từ: CNTP-N12-C5 | đáp: Trên 100 °C, thường 105–121,1 °C (tiệt trùng), vì Cl. botulinum nguy hiểm nhất ở nhóm này.
+1. Bước 6 và bước 7 trong 12 bước HACCP là gì? | từ: CNTP-N11-C1 | đáp: Bước 6 phân tích mối nguy và xác định biện pháp kiểm soát; bước 7 xác định các điểm kiểm soát tới hạn (CCP).
+2. Rủi ro được tính thế nào QLCL và điểm lớn nhất là bao nhiêu? | từ: CNTP-N11-C2 | đáp: Rủi ro = khả năng xảy ra × hậu quả, mỗi yếu tố chấm 1 đến 5, lớn nhất 25.
+3. Đồ hộp pH trên 4,2 phải xử lý nhiệt thế nào CNCB 17/11? | từ: CNTP-N12-C5 | đáp: Trên 100 °C, thường 105–121,1 °C (tiệt trùng), vì Cl. botulinum nguy hiểm nhất ở nhóm này.
 [/NHỚ LẠI]
 
 ---
@@ -58,14 +58,14 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao bước 5 yêu cầu kiểm sơ đồ ở mọi ca và mọi giờ vận hành chứ không chỉ một lần vào giờ hành chính. | đáp: Cách làm thật có thể khác giữa các ca (ca đêm đi tắt một công đoạn, dùng nguồn nước khác, làm lại sản phẩm lỗi); nếu sơ đồ chỉ đúng với giờ hành chính thì mối nguy ở các ca còn lại bị bỏ sót khi phân tích mối nguy theo sơ đồ. Codex mục 19.5 vì vậy đòi so quá trình với sơ đồ ở mọi giai đoạn và mọi giờ vận hành.]
 
 [QUIZ]
-1. Theo Codex mục 19.1, nhóm HACCP nên là?
+1. Theo Codex, nhóm HACCP nên là?
   - A) Một chuyên gia bên ngoài
   - B) Nhóm đa ngành gồm sản xuất, bảo trì, kiểm soát chất lượng, làm sạch và khử trùng
   - C) Chỉ ban giám đốc
   - D) Chỉ phòng kinh doanh
   - đáp: B
   - vì sao: Codex mô tả nhóm đa ngành phụ trách các hoạt động khác nhau trong cơ sở; sai A, C, D: một người hay một phòng không bao quát hết các công đoạn.
-2. Nội dung nào KHÔNG nằm trong bản mô tả sản phẩm theo Codex mục 19.2?
+2. Nội dung nào KHÔNG nằm trong bản mô tả sản phẩm theo Codex?
   - A) Thành phần
   - B) Hạn sử dụng và điều kiện bảo quản
   - C) Phương pháp chế biến và bao gói
@@ -79,21 +79,21 @@
   - D) Đối thủ cạnh tranh
   - đáp: A
   - vì sao: Codex mục 19.3 nêu nhóm dễ tổn thương có thể cần kiểm soát chặt hơn; sai B, C, D: không liên quan tới cách dùng sản phẩm.
-4. Sơ đồ quy trình theo Codex mục 19.4 nên thể hiện đầu vào nào?
+4. Sơ đồ quy trình theo Codex nên thể hiện đầu vào nào?
   - A) Chỉ nguyên liệu chính
   - B) Nguyên liệu, vật liệu tiếp xúc thực phẩm, nước và không khí khi liên quan, kể cả phần làm lại
   - C) Chỉ thiết bị lớn
   - D) Chỉ thành phẩm
   - đáp: B
   - vì sao: Codex đòi mọi công đoạn và mọi đầu vào kể cả rework; sai A, C, D: thiếu đầu vào nên dễ sót mối nguy.
-5. Khi nào hệ thống HACCP phải được xem xét lại theo Codex mục 18.1?
+5. Khi nào hệ thống HACCP phải được xem xét lại theo Codex?
   - A) Chỉ khi có khách hàng khiếu nại
   - B) Định kỳ và mỗi khi có thay đổi đáng kể như quy trình, nguyên liệu, sản phẩm hay thiết bị mới
   - C) Mười năm một lần
   - D) Không bao giờ, vì đã được chứng nhận
   - đáp: B
   - vì sao: Codex ghi đúng hai trường hợp này; sai A: khiếu nại là một lý do nhưng không phải duy nhất; sai D: chứng nhận không thay việc xem lại.
-6. [TỰ LUẬN] Kể nội dung năm bước chuẩn bị của HACCP theo slide và theo Codex. | mẫu: Bước 1 lập nhóm HACCP đa ngành, xác định phạm vi và các PRP áp dụng; bước 2 mô tả sản phẩm (thành phần, lý hóa, chế biến, bao gói, hạn dùng, bảo quản, phân phối); bước 3 xác định mục đích sử dụng và người dùng, chú ý nhóm dễ tổn thương; bước 4 vẽ sơ đồ quy trình đủ công đoạn và đầu vào kể cả rework; bước 5 xác nhận sơ đồ tại dây chuyền ở mọi giai đoạn và giờ vận hành.
+6. [TỰ LUẬN] Kể nội dung năm bước chuẩn bị của HACCP. | mẫu: Bước 1 lập nhóm HACCP đa ngành, xác định phạm vi và các PRP áp dụng; bước 2 mô tả sản phẩm (thành phần, lý hóa, chế biến, bao gói, hạn dùng, bảo quản, phân phối); bước 3 xác định mục đích sử dụng và người dùng, chú ý nhóm dễ tổn thương; bước 4 vẽ sơ đồ quy trình đủ công đoạn và đầu vào kể cả rework; bước 5 xác nhận sơ đồ tại dây chuyền ở mọi giai đoạn và giờ vận hành.
 [/QUIZ]
 
 [TÓM: Bước 1 lập nhóm HACCP đa ngành và xác định phạm vi cùng các chương trình tiên quyết | Bước 2 và 3 mô tả sản phẩm kèm thông tin an toàn và nêu cách dùng kể cả nhóm dễ tổn thương | Bước 4 và 5 vẽ sơ đồ đủ công đoạn và đầu vào rồi xác nhận tại dây chuyền và hệ thống phải xem lại khi có thay đổi]
@@ -153,7 +153,7 @@
   - D) Mối nguy đã được PRP kiểm soát
   - đáp: B
   - vì sao: Đây là định nghĩa ở Codex mục 6; sai A: không phải mối nguy nào cũng đáng kể; sai D: mối nguy PRP đã kiểm soát thì thường không cần CCP.
-2. Hai điều Codex mục 19.6 yêu cầu xét khi chọn mối nguy đáng kể là?
+2. Hai điều Codex yêu cầu xét khi chọn mối nguy đáng kể là?
   - A) Giá nguyên liệu và giá bán
   - B) Khả năng xảy ra có tính tới PRP, và khả năng cùng mức nghiêm trọng của tác hại sức khỏe nếu không kiểm soát
   - C) Màu sắc và mùi vị
@@ -181,7 +181,7 @@
   - D) Phải hỏi lại khách hàng
   - đáp: B
   - vì sao: Codex mục 19.7 ghi nếu PRP kiểm soát được thì bước đó không phải CCP; sai A: ngược lại.
-6. Ví dụ ghi mối nguy cụ thể đúng tinh thần Codex mục 19.6 là?
+6. Ví dụ ghi mối nguy cụ thể đúng tinh thần Codex là?
   - A) "Kim loại"
   - B) "Mảnh kim loại từ lưỡi dao gãy sau công đoạn cắt"
   - C) "Có thể có gì đó"
@@ -256,14 +256,14 @@
   - D) Giới hạn ngân sách cho HACCP
   - đáp: A
   - vì sao: Codex mục 6 định nghĩa như A; sai B: cảm quan không phải giới hạn an toàn tại CCP.
-2. Thông số nào KHÔNG nằm trong danh sách ví dụ của Codex mục 19.8?
+2. Thông số nào KHÔNG nằm trong danh sách ví dụ của Codex?
   - A) Nhiệt độ và thời gian
   - B) pH và aw
   - C) Clo hữu hiệu và tốc độ băng tải
   - D) Doanh thu theo ngày
   - đáp: D
   - vì sao: Codex liệt kê thông số kỹ thuật đo được tại dây chuyền; sai A, B, C: đều có trong danh sách.
-3. Theo Codex mục 19.9, giám sát CCP nên thế nào khi có thể?
+3. Theo Codex, giám sát CCP nên thế nào khi có thể?
   - A) Liên tục
   - B) Mỗi tháng một lần
   - C) Chỉ khi có đoàn đánh giá
@@ -284,7 +284,7 @@
   - D) Chữ ký của khách hàng
   - đáp: A
   - vì sao: Codex mục 19.9 ghi đúng như A; sai B, C, D: không bắt buộc.
-6. Việc nào KHÔNG thuộc hành động khắc phục theo Codex mục 19.10?
+6. Việc nào KHÔNG thuộc hành động khắc phục theo Codex?
   - A) Đưa CCP trở lại kiểm soát
   - B) Cô lập và đánh giá sản phẩm bị ảnh hưởng
   - C) Tái chế, chuyển mục đích hoặc hủy sản phẩm
@@ -335,14 +335,14 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao Codex muốn người thẩm tra khác người giám sát. | đáp: Người giám sát có thể ghi sai hay bỏ sót mà không tự thấy, hoặc ngại ghi sai lệch của chính mình; người thứ hai xem hồ sơ, kiểm thiết bị đo và quan sát thực tế sẽ phát hiện được lỗi đó, nên thẩm tra mới có giá trị là một lớp kiểm tra độc lập ngoài giám sát.]
 
 [QUIZ]
-1. Theo Codex mục 19.11.1, việc gì phải làm trước khi áp dụng kế hoạch HACCP?
+1. Theo Codex, việc gì phải làm trước khi áp dụng kế hoạch HACCP?
   - A) Xác nhận giá trị sử dụng (validation)
   - B) In nhãn sản phẩm
   - C) Tăng giá bán
   - D) Bỏ chương trình tiên quyết
   - đáp: A
   - vì sao: Codex ghi trước khi áp dụng cần validation; sai D: PRP là nền, không bỏ.
-2. Hoạt động nào là thẩm tra theo Codex mục 19.11.2?
+2. Hoạt động nào là thẩm tra theo Codex?
   - A) Hiệu chuẩn hoặc kiểm tra độ chính xác của thiết bị dùng để giám sát
   - B) Quảng cáo sản phẩm
   - C) Tuyển thêm nhân viên bán hàng
@@ -356,14 +356,14 @@
   - D) Không cần ai
   - đáp: B
   - vì sao: Codex ghi thẩm tra nên do người khác người giám sát; sai A: thiếu tính độc lập.
-4. Slide 12/11 dùng những chữ nào cho nguyên tắc 6 và bước 11?
+4. Nguyên tắc 6 và bước 11 của HACCP nói về việc gì?
   - A) Xác minh và thẩm tra
   - B) Giám sát và khắc phục
   - C) Mô tả và sơ đồ
   - D) Kiểm nghiệm và chứng nhận
   - đáp: A
   - vì sao: Slide ghi nguyên tắc 06 thiết lập các thủ tục xác minh và bước 11 thiết lập các quy trình thẩm tra hệ thống; sai B: là nguyên tắc 4 và 5.
-5. Mục nào là HỒ SƠ (record) chứ không phải tài liệu theo Codex mục 19.12?
+5. Mục nào là HỒ SƠ (record) chứ không phải tài liệu theo Codex?
   - A) Thành phần nhóm HACCP
   - B) Cơ sở khoa học của giới hạn tới hạn
   - C) Kết quả giám sát CCP và các sai lệch cùng hành động khắc phục
@@ -531,7 +531,7 @@ Làm không nhìn lại rồi đối chiếu; lịch ôn 1, 3, 7, 21 ngày.
 7. Hành động khắc phục phải bảo đảm hai điều gì? | từ: CNTP-N13-C3 | đáp: Đưa CCP trở lại kiểm soát và thực phẩm có thể không an toàn được xử lý, không đến người tiêu dùng.
 8. Validation khác thẩm tra thế nào? | từ: CNTP-N13-C4 | đáp: Validation chứng minh biện pháp đủ sức kiểm soát, làm trước khi áp dụng; thẩm tra kiểm hệ thống chạy đúng, ngoài giám sát, do người khác người giám sát.
 9. Kể hai ví dụ hồ sơ HACCP. | từ: CNTP-N13-C4 | đáp: Kết quả giám sát CCP; sai lệch và hành động khắc phục (và thủ tục thẩm tra đã làm).
-10. Rủi ro trên slide QLCL tính thế nào? | từ: CNTP-N11-C2 | đáp: Khả năng xảy ra × hậu quả, mỗi yếu tố 1 đến 5.
+10. Rủi ro QLCL tính thế nào? | từ: CNTP-N11-C2 | đáp: Khả năng xảy ra × hậu quả, mỗi yếu tố 1 đến 5.
 11. Tám nhóm chất gây dị ứng theo TCVN 7087:2013? | từ: CNTP-N11-C5 | đáp: Sữa, trứng, lạc và đậu tương, ngũ cốc chứa gluten, hạt cây, giáp xác, cá, sulphite từ 10 mg/kg.
 12. Phát biểu công thức thanh trùng của cô CNCB. | từ: CNTP-N12-C5 | đáp: (A − B − C)/T kèm P: A nâng nhiệt, B giữ, C hạ nhiệt (phút), T nhiệt độ thanh trùng, P áp suất đối kháng; dấu gạch không phải dấu trừ.
 [/ÔN RẢI]

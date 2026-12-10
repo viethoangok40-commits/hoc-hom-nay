@@ -15,7 +15,7 @@
 
 [NHỚ LẠI]
 1. Phát biểu công thức thanh trùng theo lời cô buổi 17/11. | từ: CNTP-N12-C5 | đáp: (A − B − C)/T kèm P: A thời gian nâng nhiệt, B thời gian giữ nhiệt, C thời gian hạ nhiệt (phút), T nhiệt độ thanh trùng (°C), P áp suất đối kháng (atm); dấu gạch không phải dấu trừ.
-2. Ba công đoạn ghép mí hộp kim loại trên slide 24 là gì? | từ: CNTP-N12-C3 | đáp: Cho vào máy ghép; ghép với con lăn cuộn 1; ghép với con lăn cuộn 2.
+2. Ba công đoạn ghép mí hộp kim loại là gì? | từ: CNTP-N12-C3 | đáp: Cho vào máy ghép; ghép với con lăn cuộn 1; ghép với con lăn cuộn 2.
 3. Theo Codex, khi giám sát CCP không liên tục thì tần suất phải thế nào? | từ: CNTP-N13-C3 | đáp: Đủ dày để giới hạn lượng sản phẩm bị ảnh hưởng bởi một sai lệch.
 [/NHỚ LẠI]
 
@@ -23,7 +23,7 @@
 
 ## Chương 1 – Thời gian truyền nhiệt: sản phẩm, bao bì, kích thước hộp, nhiệt độ ban đầu và chuyển động
 
-[HỎI TRƯỚC: Trong bốn trường hợp sau, nhiệt vào tâm hộp nhanh nhất ở đâu: sản phẩm đặc trong sắt tây đứng yên; lỏng trong thủy tinh có chuyển động; đặc trong sắt tây có chuyển động; lỏng trong thủy tinh đứng yên? | đáp: Lỏng trong thủy tinh có chuyển động. | vì sao: Giáo trình nói sản phẩm lỏng truyền nhiệt bằng đối lưu nhanh hơn hẳn sản phẩm đặc truyền bằng dẫn nhiệt, và làm hộp chuyển động tạo thêm đối lưu nhân tạo (Cảnh 1.2 và 1.4; đây là câu 38 ngân hàng).]
+[HỎI TRƯỚC: Trong bốn trường hợp sau, nhiệt vào tâm hộp nhanh nhất ở đâu: sản phẩm đặc trong sắt tây đứng yên; lỏng trong thủy tinh có chuyển động; đặc trong sắt tây có chuyển động; lỏng trong thủy tinh đứng yên? | đáp: Lỏng trong thủy tinh có chuyển động. | vì sao: Sản phẩm lỏng truyền nhiệt bằng đối lưu nhanh hơn hẳn sản phẩm đặc truyền bằng dẫn nhiệt, và làm hộp chuyển động tạo thêm đối lưu nhân tạo (Cảnh 1.2 và 1.4; đây là câu 38 ngân hàng).]
 
 ### Cảnh 1.1 – Nhiệt phải vượt qua nhiệt trở của thành bao bì bằng độ dày chia hệ số dẫn nhiệt nên thành thủy tinh cản nhiệt hơn sắt tây rất nhiều
 
@@ -98,7 +98,7 @@
   - D) Chiều cao chia đường kính
   - đáp: B
   - vì sao: Giáo trình ghi nhiệt trở = δ/λ; sai C: đó là nghịch đảo; sai D: là tỉ số hình học của hộp.
-3. Theo giáo trình, tâm hộp sản phẩm đặc đạt nhiệt độ thanh trùng chậm hơn thiết bị khoảng?
+3. Tâm hộp sản phẩm đặc đạt nhiệt độ thanh trùng chậm hơn thiết bị khoảng?
   - A) 5 phút
   - B) 13–15 phút
   - C) 28 phút
@@ -128,7 +128,7 @@
 
 ## Chương 2 – Thời gian tiêu diệt, F₀ theo xác suất sống sót và sáu bước thiết lập chế độ thanh trùng
 
-[HỎI TRƯỚC: Cho thêm đường vào sản phẩm và cho thêm muối vào sản phẩm, cái nào làm vi sinh vật khó bị tiêu diệt hơn khi đun nóng? | đáp: Đường. | vì sao: Giáo trình nói dung dịch đường bảo vệ vi sinh vật nên thời gian tiêu diệt kéo dài, còn tăng muối thì độ bền nhiệt của vi sinh vật giảm (Cảnh 2.2).]
+[HỎI TRƯỚC: Cho thêm đường vào sản phẩm và cho thêm muối vào sản phẩm, cái nào làm vi sinh vật khó bị tiêu diệt hơn khi đun nóng? | đáp: Đường. | vì sao: Dung dịch đường bảo vệ vi sinh vật nên thời gian tiêu diệt kéo dài, còn tăng muối thì độ bền nhiệt của vi sinh vật giảm (Cảnh 2.2).]
 
 ### Cảnh 2.1 – Nhiệt độ thanh trùng càng cao thì thời gian tiêu diệt càng ngắn theo quan hệ logarit với hệ số z
 
@@ -181,14 +181,14 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao phải giữ vệ sinh để số vi sinh vật trước khi thanh trùng thấp, dù chế độ thanh trùng đã tính sẵn. | đáp: Thời gian cần thiết tỉ lệ với lg(N₀/N): N₀ tăng 10 lần thì phải thêm một khoảng D mới đạt cùng xác suất sống sót. Nếu N₀ thực tế cao hơn N₀ dùng khi tính, chế độ cũ coi như thanh trùng không đủ, và đó chính là một nguyên nhân hư hỏng ở Chương 3.]
 
 [QUIZ]
-1. Theo giáo trình, nhiệt độ thanh trùng tăng thì thời gian tiêu diệt vi sinh vật thay đổi theo quan hệ nào?
+1. Nhiệt độ thanh trùng tăng thì thời gian tiêu diệt vi sinh vật thay đổi theo quan hệ nào?
   - A) Tuyến tính, tăng 1 °C giảm 1 phút
   - B) Logarit, t₂ = t₂′·10^((T₂ − T₁)/z)
   - C) Không phụ thuộc nhiệt độ
   - D) Tăng theo nhiệt độ
   - đáp: B
   - vì sao: Giáo trình viết quan hệ logarit với hệ số z; sai A: không tuyến tính; sai D: ngược chiều.
-2. Theo bảng 4.10, bào tử Cl. sporogenes ở 115 °C bền nhiệt nhất ở pH nào?
+2. Bào tử Cl. Sporogenes ở 115 °C bền nhiệt nhất ở pH nào?
   - A) 5,0
   - B) 6,0
   - C) 7,0
@@ -209,7 +209,7 @@
   - D) 1,5 phút
   - đáp: C
   - vì sao: 1,5 × (2 + 6) = 12 phút, khớp bảng giáo trình; sai A: ứng với PNSU = 10⁻²; sai D: chỉ là một khoảng D.
-5. Bước nào KHÔNG thuộc sáu bước thiết lập chế độ thanh trùng theo giáo trình?
+5. Bước nào KHÔNG thuộc sáu bước thiết lập chế độ thanh trùng?
   - A) Phân tích thành phần hóa học của thực phẩm
   - B) Đo tốc độ truyền nhiệt vào tâm hộp bằng nồi hấp thí nghiệm
   - C) Kiểm tra độ kín bằng hút chân không
@@ -232,7 +232,7 @@
 
 ## Chương 3 – Bảo ôn, đóng gói và ba nhóm hư hỏng đồ hộp
 
-[HỎI TRƯỚC: Một hộp cá bị phồng nhẹ, ấn nắp lên xuống được. Đã kết luận được hộp hỏng vì vi khuẩn chưa? | đáp: Chưa. | vì sao: Giáo trình nói phồng nhẹ, ấn nắp lên xuống được thường gặp ở hộp bài khí không đủ (nguyên nhân cơ lý), còn ăn mòn kim loại cũng sinh khí hydro làm phồng; muốn biết phải kiểm tra vi sinh và hóa học (Cảnh 3.3).]
+[HỎI TRƯỚC: Một hộp cá bị phồng nhẹ, ấn nắp lên xuống được. Đã kết luận được hộp hỏng vì vi khuẩn chưa? | đáp: Chưa. | vì sao: Phồng nhẹ, ấn nắp lên xuống được thường gặp ở hộp bài khí không đủ (nguyên nhân cơ lý), còn ăn mòn kim loại cũng sinh khí hydro làm phồng; muốn biết phải kiểm tra vi sinh và hóa học (Cảnh 3.3).]
 
 ### Cảnh 3.1 – Đồ hộp sau thanh trùng và làm nguội phải bảo ôn tối thiểu 15 ngày rồi mới dán nhãn và đóng thùng
 
@@ -277,7 +277,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao hộp bị hở mối ghép thường nhiễm vi sinh vật từ nước làm nguội và điều đó liên quan gì đến áp suất đối kháng. | đáp: Khi thanh trùng, áp suất trong hộp tăng có thể làm hở mối ghép; lúc làm nguội hộp co lại, tạo chân không bên trong nên nước làm nguội có vi sinh vật bị hút qua chỗ hở. Tạo áp suất đối kháng trong thiết bị (0,4–1,4 atm) và giảm áp từ từ giúp chênh áp không làm hở mối ghép (phần "hút vào khi co lại" là suy luận, cần đối chiếu bài giảng).]
 
 [QUIZ]
-1. Thời gian bảo ôn đồ hộp tối thiểu theo giáo trình là?
+1. Thời gian bảo ôn đồ hộp tối thiểu là?
   - A) 1 ngày
   - B) 7 ngày
   - C) 15 ngày
@@ -298,7 +298,7 @@
   - D) Thùng carton
   - đáp: B
   - vì sao: Giáo trình ghi rõ nguồn nhiễm chủ yếu là nước làm nguội; sai A, C, D: không được nêu là nguồn chính.
-4. Hộp sắt tây đựng sản phẩm độ acid cao bị phồng, mở ra có vị kim loại. Nguyên nhân hợp lý nhất theo giáo trình là?
+4. Hộp sắt tây đựng sản phẩm độ acid cao bị phồng, mở ra có vị kim loại. Nguyên nhân hợp lý nhất là?
   - A) Ăn mòn kim loại sinh khí hydro (hư hỏng hóa học)
   - B) Xếp hộp quá đầy
   - C) Mối ghép xước
@@ -312,7 +312,7 @@
   - D) Chế biến thành mứt
   - đáp: C
   - vì sao: Giáo trình: mọi hộp hỏng do vi sinh vật, phồng hay không, đều phải hủy bỏ; sai B: cách xử lý của hỏng cơ lý; sai D: của hỏng hóa học mức nhẹ.
-6. (Câu 21 trong ảnh đề 17/11) Đóng hộp giữ chất lượng ổn định lâu dài vì: a chế độ nhiệt thích hợp; b đóng gói trong hộp kín; c phân loại kỹ; d vệ sinh nghiêm ngặt; e a và b. Chọn?
+6. Đóng hộp giữ chất lượng ổn định lâu dài vì: a chế độ nhiệt thích hợp; b đóng gói trong hộp kín; c phân loại kỹ; d vệ sinh nghiêm ngặt; e a và b. Chọn?
   - A) a
   - B) b
   - C) d
@@ -328,7 +328,7 @@
 
 ## Chương 4 – Ôn nhẹ buổi 17/11: nối các khâu đồ hộp với hư hỏng và những con số dễ nhầm
 
-[HỎI TRƯỚC: Nếu bài khí không đủ thì lỗi sẽ lộ ra ở khâu nào trong bài hôm nay? | đáp: Ở bảo ôn: hộp phồng nhẹ, nắp ấn lên xuống được (hư hỏng cơ lý). | vì sao: Slide 17/11 nêu bài khí để hộp không biến dạng khi thanh trùng; giáo trình chương 5 xếp bài khí không đủ vào hư hỏng cơ lý (Cảnh 4.1).]
+[HỎI TRƯỚC: Nếu bài khí không đủ thì lỗi sẽ lộ ra ở khâu nào trong bài hôm nay? | đáp: Ở bảo ôn: hộp phồng nhẹ, nắp ấn lên xuống được (hư hỏng cơ lý). | vì sao: Bài khí để hộp không biến dạng khi thanh trùng; giáo trình chương 5 xếp bài khí không đủ vào hư hỏng cơ lý (Cảnh 4.1).]
 
 ### Cảnh 4.1 – Mỗi khâu trong buổi 17/11 đều có một kiểu hư hỏng tương ứng nếu làm sai
 
@@ -345,24 +345,24 @@
 - Các cặp số dễ nhầm của buổi 17/11: Cl. botulinum 115 °C 10 phút và 120 °C 4 phút (vi khuẩn), còn độc tố bị phá ở 80 °C trong 30 phút; khối lượng tịnh ±3% (hộp trên 1 kg) và ±5% (dưới 1 kg); ghép nắp 50 °C cho 220 mmHg và 90 °C cho 482,6 mmHg; hút chân không kiểm tra độ kín 500 torr, nước 40–45 °C, còn ngâm nước nóng không dưới 85 °C.
 - Nhớ: Thi: pH 4,2 (slide) · sách: 4,6 · thanh trùng theo slide < 100 °C · botulinum 115/10', 120/4', độc tố 80/30' · ±3% / ±5%.
 
-[TỰ GIẢI THÍCH: Hãy tự nói vì sao slide 17/11 đặt bài khí, ghép kín và kiểm tra độ kín ngay trước phần thanh trùng. | đáp: Thanh trùng chỉ giữ được kết quả khi hộp kín và áp suất trong hộp không làm hở mối ghép: bài khí giảm áp suất khi nóng, ghép kín cách li vi sinh vật bên ngoài, kiểm tra độ kín loại hộp hở; nếu không, vi sinh vật nhiễm lại sau thanh trùng (nguyên nhân mối ghép hở ở Chương 3).]
+[TỰ GIẢI THÍCH: Hãy tự nói vì sao bài khí, ghép kín và kiểm tra độ kín phải làm ngay trước khi thanh trùng. | đáp: Thanh trùng chỉ giữ được kết quả khi hộp kín và áp suất trong hộp không làm hở mối ghép: bài khí giảm áp suất khi nóng, ghép kín cách li vi sinh vật bên ngoài, kiểm tra độ kín loại hộp hở; nếu không, vi sinh vật nhiễm lại sau thanh trùng (nguyên nhân mối ghép hở ở Chương 3).]
 
 [QUIZ]
 1. Khi đi thi, nhóm đồ hộp không chua và ít chua được chia theo mốc pH nào?
   - A) 3,7
-  - B) 4,2 (theo slide cô)
-  - C) 4,6 (theo giáo trình Lê Mỹ Hồng)
+  - B) 4,2 (mốc dùng khi thi)
+  - C) 4,6 (mốc ghi trong một số sách)
   - D) 7,0
   - đáp: B
   - vì sao: Slide 17/11 dùng mốc 4,2 và slide đứng trên giáo trình khi thi; sai C: là mốc của sách, dùng để hiểu chứ không thay slide.
-2. Bài khí không đủ gây hư hỏng thuộc nhóm nào theo giáo trình?
+2. Bài khí không đủ gây hư hỏng thuộc nhóm nào?
   - A) Vi sinh vật
   - B) Hóa học
   - C) Cơ lý
   - D) Không gây hư hỏng
   - đáp: C
   - vì sao: Giáo trình xếp bài khí không đủ vào hư hỏng do ảnh hưởng cơ lý (khí còn lại dãn nở làm phồng); sai A: vi sinh vật cần nguồn nhiễm hay sống sót.
-3. Theo slide 17/11, độc tố Cl. botulinum bị phá hủy hoàn toàn khi nào?
+3. Độc tố Cl. Botulinum bị phá hủy hoàn toàn khi nào?
   - A) 80 °C trong 30 phút
   - B) 115 °C trong 10 phút
   - C) 120 °C trong 4 phút
@@ -487,7 +487,7 @@ Làm không nhìn lại rồi đối chiếu; lịch ôn 1, 3, 7, 21 ngày.
 7. Bảo ôn tối thiểu bao lâu và để làm gì? | từ: CNTP-N14-C3 | đáp: 15 ngày; ổn định phẩm chất và phát hiện hộp hỏng.
 8. Bốn nguyên nhân hư hỏng do vi sinh vật? | từ: CNTP-N14-C3 | đáp: Thanh trùng không đủ chế độ; làm nguội không thích hợp (49–71 °C); mối ghép hở; nhiễm trước khi thanh trùng.
 9. Hộp phồng do ăn mòn kim loại sinh khí gì? | từ: CNTP-N14-C3 | đáp: Khí hydro.
-10. Ba lỗi mối ghép trên slide 29 và nguyên nhân? | từ: CNTP-N12-C3 | đáp: Xước do rãnh con lăn rỗ; le mí do ép quá lớn; không móc do vành nắp ngắn hay vành thân rộng.
+10. Ba lỗi mối ghép và nguyên nhân? | từ: CNTP-N12-C3 | đáp: Xước do rãnh con lăn rỗ; le mí do ép quá lớn; không móc do vành nắp ngắn hay vành thân rộng.
 11. Cây quyết định CCP bản 2020 hỏi mấy câu và câu cuối hỏi gì? | từ: CNTP-N13-C2 | đáp: Bốn câu; câu cuối hỏi chính bước này có kiểm soát riêng được mối nguy không.
 12. "Outweigh" là loại từ gì và viết câu kết đúng cho đề advantages outweigh disadvantages. | từ: CNTP-N14-C5 | đáp: Động từ; "In my view, the advantages clearly outweigh the disadvantages."
 [/ÔN RẢI]

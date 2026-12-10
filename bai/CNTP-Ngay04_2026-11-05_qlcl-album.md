@@ -23,7 +23,7 @@
 
 ## Chương 1 – Bậc thang quản lý chất lượng và bảy nguyên tắc theo slide cô
 
-[HỎI TRƯỚC: Một xưởng chỉ nhặt sản phẩm lỗi ra khỏi dây chuyền cuối ca thì đang đứng ở bậc nào của bậc thang quản lý chất lượng? | đáp: Bậc đầu tiên, kiểm tra. | vì sao: Slide mô tả bậc kiểm tra là loại bỏ sản phẩm không đạt yêu cầu, còn bốn bậc cao hơn (Cảnh 1.1).]
+[HỎI TRƯỚC: Một xưởng chỉ nhặt sản phẩm lỗi ra khỏi dây chuyền cuối ca thì đang đứng ở bậc nào của bậc thang quản lý chất lượng? | đáp: Bậc đầu tiên, kiểm tra. | vì sao: Bậc kiểm tra là loại bỏ sản phẩm không đạt yêu cầu, còn bốn bậc cao hơn (Cảnh 1.1).]
 
 ### Cảnh 1.1 – Năm bậc thang đi từ kiểm tra đến TQM và bậc đảm bảo nhằm tạo niềm tin cho khách hàng
 
@@ -57,10 +57,10 @@
 - Slide "Nguyên tắc quản lý chất lượng toàn diện (TQM)" vẽ sơ đồ lục giác với các ý: lãnh đạo xác định phương hướng thống nhất; định hướng khách hàng; thu hút mọi người; cải tiến liên tục; quan hệ cùng có lợi với nhà cung ứng; định hướng quá trình; tiếp cận theo hệ thống; ra quyết định dựa trên dữ kiện; đảm bảo tính pháp lý rõ ràng. So với bảy nguyên tắc ISO, slide TQM có thêm "tiếp cận theo hệ thống" và "tính pháp lý" (so sánh của bài cũ); số nguyên tắc và thứ tự trên slide chưa đọc chắc nên chỉ học theo ý và hỏi cô đề thi theo bảy nguyên tắc ISO hay theo TQM.
 - Nhớ: Mẹo nhớ bảy nguyên tắc: Khách – Lãnh – Người – Quá trình – Cải tiến – Bằng chứng – Quan hệ.
 
-[TỰ GIẢI THÍCH: Hãy tự nói vì sao lời nhắc trên slide "đây là quá trình, không phải quy trình" quan trọng khi học nguyên tắc 4. | đáp: Nguyên tắc 4 nói về quá trình, tức chuỗi hoạt động biến đầu vào thành đầu ra (WHAT), không phải về cách thức cụ thể thực hiện một hoạt động như quy trình đào tạo (HOW); nhầm hai khái niệm sẽ trả lời sai câu hỏi định nghĩa. Cô có thể giảng thêm bằng lời.]
+[TỰ GIẢI THÍCH: Hãy tự nói vì sao lời nhắc "đây là quá trình, không phải quy trình" quan trọng khi học nguyên tắc 4. | đáp: Nguyên tắc 4 nói về quá trình, tức chuỗi hoạt động biến đầu vào thành đầu ra (WHAT), không phải về cách thức cụ thể thực hiện một hoạt động như quy trình đào tạo (HOW); nhầm hai khái niệm sẽ trả lời sai câu hỏi định nghĩa. Cô có thể giảng thêm bằng lời.]
 
 [QUIZ]
-1. Thứ tự các bậc thang phương thức quản lý chất lượng trên slide, từ thấp đến cao, là?
+1. Thứ tự các bậc thang phương thức quản lý chất lượng, từ thấp đến cao, là?
   - A) Kiểm tra → Kiểm soát → Đảm bảo → TQC → TQM
   - B) Kiểm soát → Kiểm tra → TQC → Đảm bảo → TQM
   - C) Đảm bảo → Kiểm tra → Kiểm soát → TQM → TQC
@@ -74,7 +74,7 @@
   - D) TQC
   - đáp: C
   - vì sao: Slide ghi bậc đảm bảo là xây dựng hệ thống bảo đảm chất lượng nhằm tạo niềm tin cho khách hàng; sai D: TQC nhấn con người đóng vai trò chủ đạo.
-3. Theo slide, quá trình (process) trả lời câu hỏi nào?
+3. Quá trình (process) trả lời câu hỏi nào?
   - A) HOW – cách thức thực hiện
   - B) WHAT – chuỗi hoạt động biến đầu vào thành đầu ra
   - C) WHO – ai chịu trách nhiệm
@@ -95,7 +95,7 @@
   - D) Sự lãnh đạo
   - đáp: B
   - vì sao: Đây là lợi ích đầu tiên slide nêu cho nguyên tắc 1; sai C: nguyên tắc 7 nói về nhà cung cấp và các bên quan tâm.
-6. Hành động nào đúng với nguyên tắc "Quyết định dựa trên bằng chứng" theo slide?
+6. Hành động nào đúng với nguyên tắc "Quyết định dựa trên bằng chứng"?
   - A) Quyết định hoàn toàn theo kinh nghiệm của người giỏi nhất
   - B) Quyết định dựa trên phân tích dữ liệu, cân bằng với kinh nghiệm thực tế
   - C) Không cần theo dõi chỉ số chính
@@ -111,7 +111,7 @@
 
 ## Chương 2 – Xương cá 6M, quan niệm sai về chất lượng và phân biệt R&D với QA–QC
 
-[HỎI TRƯỚC: Ly cà phê hôm nay không ngon. Bạn tìm nguyên nhân từ đâu để không chỉ đổ lỗi cho người pha? | đáp: Từ các nhánh nguyên nhân của sơ đồ xương cá: con người, hệ thống hay phương pháp, nguyên vật liệu, máy móc thiết bị. | vì sao: Slide dùng đúng ví dụ này để xếp nguyên nhân vào nhánh chính rồi nối tới quả là vấn đề (Cảnh 2.1).]
+[HỎI TRƯỚC: Ly cà phê hôm nay không ngon. Bạn tìm nguyên nhân từ đâu để không chỉ đổ lỗi cho người pha? | đáp: Từ các nhánh nguyên nhân của sơ đồ xương cá: con người, hệ thống hay phương pháp, nguyên vật liệu, máy móc thiết bị. | vì sao: Sơ đồ xương cá xếp các nguyên nhân vào những nhánh chính như con người, máy móc, nguyên liệu, phương pháp rồi nối tới "đầu cá" là vấn đề cần giải quyết (Cảnh 2.1).]
 
 ### Cảnh 2.1 – Sơ đồ xương cá xếp nguyên nhân vào các nhánh chính rồi nối tới quả là vấn đề cần giải quyết
 
@@ -154,10 +154,10 @@
 - Phân biệt nhanh theo định nghĩa ISO (bài cũ): {{kiểm soát chất lượng}} (QC) làm cho yêu cầu được thực hiện, {{đảm bảo chất lượng}} (QA) tạo lòng tin rằng yêu cầu sẽ được thực hiện; câu "R&D thiết kế sản phẩm và công thức" là cách nói của album. Slide chỉ chụp hai cột nên phần QA và QC riêng chưa có. Ghi chú lớp: bột mì cần kiểm hóa lý, gluten, aflatoxin; KCS là kế hoạch kiểm soát quá trình (các công đoạn QA đưa tiêu chuẩn như định lượng bột, nhiệt độ, độ ẩm) cộng tiêu chuẩn quá trình.
 - Nhớ: R&D: công thức, thử nghiệm, pilot, shelf life · QA–QC kho: hồ sơ, tem nhãn, đào tạo, tiếp thanh tra.
 
-[TỰ GIẢI THÍCH: Hãy tự nói vì sao một nhà máy chỉ thêm người kiểm tra cuối dây chuyền thì chất lượng vẫn không tốt lên, theo slide 3.1. | đáp: Kiểm tra chỉ phân loại, sàng lọc sản phẩm chứ không sửa nguyên nhân; theo slide chất lượng cần nhập thân từ nghiên cứu, thiết kế, và 60–70% khuyết tật ở xưởng liên quan đến thiếu sót ở thiết kế, chuẩn bị sản xuất, cung ứng (con số của slide, chưa có nguồn).]
+[TỰ GIẢI THÍCH: Hãy tự nói vì sao một nhà máy chỉ thêm người kiểm tra cuối dây chuyền thì chất lượng vẫn không tốt lên,. | đáp: Kiểm tra chỉ phân loại, sàng lọc sản phẩm chứ không sửa nguyên nhân; theo slide chất lượng cần nhập thân từ nghiên cứu, thiết kế, và 60–70% khuyết tật ở xưởng liên quan đến thiếu sót ở thiết kế, chuẩn bị sản xuất, cung ứng (con số của slide, chưa có nguồn).]
 
 [QUIZ]
-1. Sáu chữ M theo slide (6M) dùng trong sơ đồ xương cá là?
+1. Sáu chữ M (6M) dùng trong sơ đồ xương cá là?
   - A) Materials, Method, Machines, Measurement, Manpower, Milieu
   - B) Money, Market, Management, Marketing, Manpower, Machines
   - C) Materials, Money, Motivation, Method, Measurement, Mission
@@ -171,7 +171,7 @@
   - D) Hệ thống
   - đáp: B
   - vì sao: Slide xếp đường chất lượng kém, gói đường bị ướt, bột kem không ngon, sản phẩm hết hạn vào nhánh nguyên vật liệu; sai C: màng lọc bẩn mới là máy móc.
-3. Quan niệm "chất lượng được đảm bảo nhờ kiểm tra" bị slide coi là sai vì?
+3. Vì sao quan niệm "chất lượng được đảm bảo nhờ kiểm tra" là sai?
   - A) Kiểm tra tốn kém nên bỏ
   - B) Kiểm tra chỉ phân loại, sàng lọc, không tự cải tiến chất lượng
   - C) Kiểm tra làm chậm sản xuất
@@ -185,7 +185,7 @@
   - D) Số phiếu kiểm tra đầu ca
   - đáp: B
   - vì sao: ETQ xếp khiếu nại, mất doanh số, làm lại, mất lòng tin thương hiệu vào phần chìm; sai A, C, D: là phần nổi, dễ thấy và dễ đo.
-5. "Theo dõi và báo cáo shelf life các mẫu lưu thử nghiệm" thuộc vị trí nào trên slide?
+5. "Theo dõi và báo cáo shelf life các mẫu lưu thử nghiệm" thuộc vị trí nào?
   - A) R&D
   - B) QA–QC kho
   - C) Kế toán
@@ -199,7 +199,7 @@
   - D) Bán hàng
   - đáp: B
   - vì sao: Slide ghi việc tiếp đoàn thanh tra và đoàn đánh giá nhà cung cấp trong nhiệm vụ của quản lý QA–QC kho; sai A: R&D lo công thức và thử nghiệm.
-7. [TỰ LUẬN] Vẽ xương cá đủ 6M cho vấn đề "bánh bị cứng sau 2 ngày" (ví dụ giả định, không phải slide). | mẫu: Vật liệu: bột khô quá; phương pháp: nướng quá lâu; máy móc: lò nhiệt độ lệch; đo lường: nhiệt kế sai; nhân lực: công nhân mới chưa đào tạo; môi trường: kho ẩm. Đây là ví dụ giả định, sơ đồ chỉ liệt kê nguyên nhân khả dĩ chứ chưa chứng minh nguyên nhân gốc.
+7. [TỰ LUẬN] Vẽ xương cá đủ 6M cho vấn đề "bánh bị cứng sau 2 ngày" (ví dụ giả định). | mẫu: Vật liệu: bột khô quá; phương pháp: nướng quá lâu; máy móc: lò nhiệt độ lệch; đo lường: nhiệt kế sai; nhân lực: công nhân mới chưa đào tạo; môi trường: kho ẩm. Đây là ví dụ giả định, sơ đồ chỉ liệt kê nguyên nhân khả dĩ chứ chưa chứng minh nguyên nhân gốc.
 [/QUIZ]
 
 [TÓM: Xương cá xếp nguyên nhân vào nhánh chính tới quả là vấn đề và 6M gồm vật liệu phương pháp máy móc đo lường nhân lực môi trường | Kiểm tra chỉ sàng lọc nên chất lượng phải nhập thân từ thiết kế và chi phí không chất lượng như tảng băng chỉ là ước tính của một blog | R&D lo công thức thử nghiệm shelf life còn QA–QC kho lo hồ sơ tem nhãn đào tạo và tiếp thanh tra]
@@ -250,10 +250,10 @@
 - Dấu hỏi "thừa nitơ sinh nitrit, ung thư?": nitrat nằm trong danh sách hóa chất GAP phải kiểm soát. IARC (Chuyên khảo tập 94) kết luận nitrat hoặc nitrit ăn vào "trong điều kiện dẫn tới {{nitroso hóa nội sinh}}" có thể gây ung thư cho người (Nhóm 2A); nghĩa là không phải mọi nitrat đều bị xếp Nhóm 2A mà chỉ khi điều kiện cho phép nitroso hóa. Ý "bón thừa đạm thì rau tích lũy nhiều nitrat" là kiến thức nền chưa có nguồn mở; nếu thi hỏi định lượng thì dùng số cô cho.
 - Nhớ: GAHP = thực hành chăn nuôi tốt · IARC tập 94: nitroso hóa nội sinh → Nhóm 2A · hữu cơ: phơi ải 10–15 ngày; thủy canh: 20–25 ngày.
 
-[TỰ GIẢI THÍCH: Hãy tự nói vì sao hình tháp của slide đặt HACCP ở trên PRP chứ không đặt ngang hàng. | đáp: PRP gồm GMP và SSOP là điều kiện và hoạt động cơ bản để duy trì an toàn thực phẩm, còn slide nêu muốn xây dựng HACCP trước tiên phải có GMP và SSOP; HACCP được xây trên nền đó nên đặt ở trên.]
+[TỰ GIẢI THÍCH: Hãy tự nói vì sao hình tháp đặt HACCP ở trên PRP chứ không đặt ngang hàng. | đáp: PRP gồm GMP và SSOP là điều kiện và hoạt động cơ bản để duy trì an toàn thực phẩm, còn slide nêu muốn xây dựng HACCP trước tiên phải có GMP và SSOP; HACCP được xây trên nền đó nên đặt ở trên.]
 
 [QUIZ]
-1. Theo slide, PRP là?
+1. PRP là?
   - A) Điều kiện và hoạt động cơ bản cần thiết để duy trì an toàn thực phẩm
   - B) Một loại phụ gia thực phẩm
   - C) Bản kế hoạch HACCP đã duyệt
@@ -267,7 +267,7 @@
   - D) Good Vitamin Production
   - đáp: A
   - vì sao: Slide kể GVP là thực hành thú y tốt; sai B, C, D: không có trong danh sách PRP cơ bản.
-3. Cụm nào KHÔNG thuộc "4 chữ AN" của GAP trên slide?
+3. Cụm nào KHÔNG thuộc "4 chữ AN" của GAP?
   - A) An toàn cho thực phẩm
   - B) An toàn cho người sản xuất
   - C) An toàn môi trường và hệ sinh thái
@@ -372,7 +372,7 @@
 [TỰ GIẢI THÍCH: Hãy tự nói vì sao với dữ liệu giả định của mô phỏng, FEFO tốt hơn FIFO khi lô vào sau có hạn ngắn hơn. | đáp: FIFO bắt lô hạn ngắn chờ lô vào trước xuất xong nên có thể quá hạn trước khi xuất hết; FEFO xuất lô hết hạn trước nên hạn dư ít nhất lớn hơn. Đây là mô hình giả định của album, slide chỉ nêu tên FIFO và FEFO.]
 
 [QUIZ]
-1. Năm yếu tố trong hình GMP trên slide là?
+1. Năm yếu tố trong hình GMP là?
   - A) Factory, Sanitary, Personnel, Maintenance, Machinery
   - B) Fruit, Salt, Packaging, Money, Market
   - C) Flavour, Sugar, People, Machine, Mold
@@ -407,7 +407,7 @@
   - D) ISO 22000:2018
   - đáp: A
   - vì sao: Slide SSOP 1 ghi QCVN 01-1:2018/BYT; sai B: dùng cho sản phẩm nước đá dùng liền ở SSOP 2; sai C: là tiêu chuẩn VietGAP trồng trọt.
-6. Slide SSOP 2 nêu tần suất lấy mẫu kiểm nghiệm nước đá tối thiểu là?
+6. Nước đá dùng trong chế biến phải lấy mẫu kiểm nghiệm tối thiểu bao lâu một lần?
   - A) 1 tuần một lần
   - B) 1 tháng một lần
   - C) 6 tháng một lần
@@ -428,8 +428,8 @@
   - D) Sức khỏe công nhân
   - đáp: B
   - vì sao: Bài cũ đối chiếu thủ công: thu hồi sản phẩm (cùng với kiểm soát chất thải) là hai mục thêm; sai A, C, D: đều có trong tám điều kiện của Mỹ. Đây là đối chiếu của album, chưa có nguồn chính thức xác nhận.
-9. [TỰ LUẬN] Ghi chú "lấy nước 1 năm 1 lần" của bạn khác con số 6 tháng của slide SSOP 2. Nói vì sao chưa chọn đáp án cho câu hỏi tần suất lấy mẫu nước. | mẫu: Slide SSOP 2 chỉ ghi nước đá tối thiểu 6 tháng một lần; ghi chú 1 năm là của bạn và chưa rõ áp cho nước dùng chung hay là lời cô nhắc mức tối thiểu; chưa có nguồn mở chốt nên cần hỏi cô, không đoán.
-10. [TỰ LUẬN] Nêu năm nhóm của mục 3.3.3 và một ví dụ cho mỗi nhóm trong xưởng nước ép (ví dụ giả định). | mẫu: (1) nguyên liệu: kiểm từng lô quả nhập; (2) thông số: ghi nhiệt độ, thời gian thanh trùng, pH, aw; (3) ô nhiễm chéo: quả sống đi một chiều từ vùng rửa sang vùng rót; (4) vật thể lạ: máy dò kim loại, bóng đèn có máng; (5) ghi nhãn: in đúng NSX, HSD, số lô.
+9. [TỰ LUẬN] Ghi chú "lấy nước 1 năm 1 lần" của bạn khác con số 6 tháng. Nói vì sao chưa chọn đáp án cho câu hỏi tần suất lấy mẫu nước. | mẫu: Slide SSOP 2 chỉ ghi nước đá tối thiểu 6 tháng một lần; ghi chú 1 năm là của bạn và chưa rõ áp cho nước dùng chung hay là lời cô nhắc mức tối thiểu; chưa có nguồn mở chốt nên cần hỏi cô, không đoán.
+10. [TỰ LUẬN] Nêu năm nhóm thông số công nghệ cốt lõi cần giám sát theo GMP và một ví dụ cho mỗi nhóm trong xưởng nước ép (ví dụ giả định). | mẫu: (1) nguyên liệu: kiểm từng lô quả nhập; (2) thông số: ghi nhiệt độ, thời gian thanh trùng, pH, aw; (3) ô nhiễm chéo: quả sống đi một chiều từ vùng rửa sang vùng rót; (4) vật thể lạ: máy dò kim loại, bóng đèn có máng; (5) ghi nhãn: in đúng NSX, HSD, số lô.
 [/QUIZ]
 
 [TÓM: GMP có năm yếu tố Factory Sanitary Personnel Maintenance Machinery và mục 3.3.3 chia kiểm soát quá trình thành năm nhóm trong đó ô nhiễm chéo được ngăn bằng phân luồng một chiều từ vùng bẩn sang vùng sạch | FIFO là vào trước ra trước còn FEFO là hết hạn trước ra trước và mô hình giả định cho thấy FEFO để lại nhiều ngày hạn dư hơn khi lô vào sau có hạn ngắn hơn | SSOP có mười một quy phạm với SSOP 1 theo QCVN 01-1:2018/BYT và nước đá lấy mẫu tối thiểu 6 tháng một lần còn tần suất lấy nước một năm chưa chốt]
@@ -671,16 +671,16 @@ SSOP --gồm--> 11 quy phạm (SSOP 1 nước, SSOP 2 nước đá)
 Làm không nhìn lại rồi đối chiếu; lịch ôn 1, 3, 7, 21 ngày.
 
 [ÔN RẢI: lịch: 1,3,7,21]
-1. Kể năm bậc thang quản lý chất lượng theo slide 05/11 và nói bậc đảm bảo nhằm mục đích gì. | từ: CNTP-N04-C1 | đáp: Kiểm tra, kiểm soát, đảm bảo, TQC, TQM; bậc đảm bảo xây dựng hệ thống bảo đảm chất lượng nhằm tạo niềm tin cho khách hàng.
+1. Kể năm bậc thang quản lý chất lượng và nói bậc đảm bảo nhằm mục đích gì. | từ: CNTP-N04-C1 | đáp: Kiểm tra, kiểm soát, đảm bảo, TQC, TQM; bậc đảm bảo xây dựng hệ thống bảo đảm chất lượng nhằm tạo niềm tin cho khách hàng.
 2. Kể bảy nguyên tắc quản lý chất lượng theo mẹo nhớ. | từ: CNTP-N04-C1 | đáp: Khách hàng, lãnh đạo, mọi người, quá trình, cải tiến, bằng chứng, quan hệ.
-3. Quá trình khác quy trình thế nào theo slide? | từ: CNTP-N04-C1 | đáp: Quá trình = WHAT, chuỗi hoạt động biến đầu vào thành đầu ra; quy trình hay thủ tục = HOW, cách thức cụ thể thực hiện hoạt động.
+3. Quá trình khác quy trình thế nào? | từ: CNTP-N04-C1 | đáp: Quá trình = WHAT, chuỗi hoạt động biến đầu vào thành đầu ra; quy trình hay thủ tục = HOW, cách thức cụ thể thực hiện hoạt động.
 4. Sáu chữ M là gì và gói đường bị ướt thuộc nhánh nào trong ví dụ cà phê? | từ: CNTP-N04-C2 | đáp: Materials, Method, Machines, Measurement, Manpower, Milieu; gói đường bị ướt thuộc nhánh nguyên vật liệu.
 5. Phần chìm của tảng băng chi phí chất lượng kém gồm những gì theo ETQ và con số 10–15% là gì? | từ: CNTP-N04-C2 | đáp: Khiếu nại, mất doanh số, giao hàng trễ, làm lại, tồn kho, mất lòng tin thương hiệu; 10–15% chỉ là ước tính COPQ của một blog.
-6. Hình tháp của slide Chương 3 xếp HACCP, PRP, GMP, SSOP thế nào? | từ: CNTP-N04-C3 | đáp: HACCP nằm trên PRP, PRP gồm GMP và SSOP.
+6. Hình tháp xếp HACCP, PRP, GMP, SSOP thế nào? | từ: CNTP-N04-C3 | đáp: HACCP nằm trên PRP, PRP gồm GMP và SSOP.
 7. Nêu bốn chữ AN của GAP và thứ tự các mốc EurepGAP, ASEAN GAP, GLOBALG.A.P., VietGAP. | từ: CNTP-N04-C3 | đáp: An toàn thực phẩm, người sản xuất, môi trường và hệ sinh thái, pháp lý và minh bạch nguồn gốc; EurepGAP 1997, ASEAN GAP 11/2006, GLOBALG.A.P. 07/09/2007, VietGAP 28/01/2008.
 8. Mục 3.3.3 của GMP có mấy nhóm và ngăn ô nhiễm chéo bằng cách nào? | từ: CNTP-N04-C4 | đáp: Năm nhóm (nguyên liệu, thông số, ô nhiễm chéo, vật thể lạ, ghi nhãn); ngăn ô nhiễm chéo bằng phân luồng một chiều và biệt lập vùng bẩn với vùng sạch.
 9. FIFO và FEFO khác nhau thế nào? | từ: CNTP-N04-C4 | đáp: FIFO: vào trước xuất trước; FEFO: hết hạn trước xuất trước.
-10. SSOP có bao nhiêu lĩnh vực và slide SSOP 2 nêu tần suất lấy mẫu nước đá tối thiểu bao lâu? | từ: CNTP-N04-C4 | đáp: 11 lĩnh vực; nước đá lấy mẫu kiểm nghiệm tối thiểu 6 tháng một lần (tần suất lấy nước một năm chưa chốt).
+10. SSOP có bao nhiêu lĩnh vực, và nước đá phải lấy mẫu kiểm nghiệm tối thiểu bao lâu một lần? | từ: CNTP-N04-C4 | đáp: 11 lĩnh vực; nước đá lấy mẫu kiểm nghiệm tối thiểu 6 tháng một lần (tần suất lấy nước một năm chưa chốt).
 11. Viết công thức hiệu suất ép và nêu k = 0 khi nào. | từ: CNTP-N03-C2 | đáp: B = a·(φ₁ + φ₂)·k·b; k = 0 khi mao dẫn tắc hoàn toàn do áp ép quá cao.
 12. Kể bốn giai đoạn của kỹ thuật ép. | từ: CNTP-N03-C3 | đáp: Tăng nhẹ để dịch tự chảy; tăng dần; tăng tới 150–200 at để ép nốt; hạ về khí quyển để phục hồi xốp rồi tăng lại.
 [/ÔN RẢI]
