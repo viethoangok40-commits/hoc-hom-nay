@@ -13,12 +13,12 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 - [x] 2.3 đông chậm: đá gian bào hút nước tế bào (thay 2D) → te-bao-dong-cham
 - [x] 2.4 đông nhanh so với đông chậm → dong-nhanh-dong-cham
 - [x] 3.1 kích thước, hình dạng và lúc tâm đóng băng → kich-thuoc-tam-lanh-dong
-- [ ] 1.1 nước thành đá nở thể tích (mạng liên kết hydro)
+- [x] 1.1 nước thành đá nở thể tích (mạng liên kết hydro) → nuoc-thanh-da-no-9 (đã có, đánh dấu 10/12)
 - [ ] 1.4 nước nở, chất béo co: bù trừ
-- [ ] 2.2 đá trong tế bào tạo ứng suất lên thành
+- [x] 2.2 đá trong tế bào tạo ứng suất lên thành → ung-suat-thanh-te-bao (đã có, đánh dấu 10/12)
 - [ ] 3.3 chất hòa tan hạ điểm kết tinh
 - [ ] 3.4 dẫn nhiệt qua nguyên liệu và bao bì
-- [ ] 4.2 đối lưu ở bề mặt (tốc độ gió)
+- [x] 4.2 đối lưu ở bề mặt (tốc độ gió) → doi-luu-be-mat-h (đã có, đánh dấu 10/12)
 - [ ] 4.4 mô hình Plank: mặt đá tiến vào tâm
 
 ### Ứng viên Ngày 16 (ISO 22000; chỉ làm 3D nếu dễ hiểu hơn sơ đồ)
@@ -47,7 +47,7 @@ Quy ước: làm từ trên xuống, mỗi lượt một đợt 3–5 mô hình;
 | CNTP-Ngay04 | 5 | 5 (bài quản lý) |
 | CNTP-Ngay05 | 10 | 0 |
 | D009 | 10 | 0 (08/12: thêm cung-aw-khac-emc 1.3, gab-them-k 3.2, gab-du-doan-kho 4.2; 6.2 [-] vì phải bịa dáng đường cong (bài không chép số)) |
-| D010 | 7 | 3 |
+| D010 | 10 | 0 (10/12: thêm thanh-aw-danh-doi 2.3, thanh-protein-37do 5.1, thanh-protein-6-tuan 5.2; 6.1 giữ thanh trượt 2D vì khối cũ không có bước để thay; 1.2, 4.1 trùng ý mô hình bản đồ ổn định và hàng rào đã có) |
 | CNTP-Ngay09 | 10 | 0 |
 | CNTP-Ngay10 | 9 | 1 |
 | CNTP-Ngay11 | 4 | 6 (bài quản lý (HACCP)) |
