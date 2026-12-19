@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 500" role="img" fill="none" stroke="currentColor" stroke-width="2">
+<title>Đo hợp chất phân cực toàn phần bằng cột silica</title>
+<desc>Bốn bước: hòa dầu vào dung môi, đổ lên cột silica, rửa để phần ít phân cực chảy xuống bình A còn phần phân cực ở lại, rồi cân bình A và tính TPC.</desc>
+<style>
+.nd{animation:hien .6s ease both}
+@keyframes hien{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.nd{animation-duration:.001ms;animation-delay:0s;animation-fill-mode:both}}
+text{font-family:sans-serif;font-size:18px;fill:currentColor;stroke:none}
+</style>
+<g data-buoc="1" class="nd">
+<path d="M30 20 L30 100 L110 100 L110 20"/>
+<rect x="31" y="50" width="78" height="49" fill="currentColor" fill-opacity="0.15" stroke="none"/>
+<text x="130" y="45">1. Hòa 2,5 g dầu vào</text>
+<text x="130" y="70">dung môi, lấy 20 mL</text>
+<text x="130" y="95">(khoảng 1 g dầu)</text>
+</g>
+<g data-buoc="2" class="nd">
+<path d="M45 125 L45 215 M95 125 L95 215 M45 215 L95 215"/>
+<rect x="46" y="165" width="48" height="49" fill="currentColor" fill-opacity="0.3" stroke="none"/>
+<text x="130" y="165">2. Đổ lên cột chứa</text>
+<text x="130" y="190">khoảng 25 g silica</text>
+<polygon points="70,112 62,126 78,126" fill="currentColor" stroke="none"/>
+</g>
+<g data-buoc="3" class="nd">
+<path d="M45 245 L45 335 M95 245 L95 335 M45 335 L95 335"/>
+<rect x="46" y="285" width="48" height="49" fill="currentColor" fill-opacity="0.3" stroke="none"/>
+<rect x="56" y="300" width="10" height="10" fill="currentColor"/>
+<rect x="74" y="312" width="10" height="10" fill="currentColor"/>
+<circle cx="70" cy="355" r="6"/>
+<circle cx="70" cy="375" r="6"/>
+<path d="M30 385 L30 400 L110 400 L110 385"/>
+<text x="120" y="270">3. Rửa bằng dung môi:</text>
+<text x="120" y="295">vuông đặc: phân cực, ở lại</text>
+<text x="120" y="320">tròn rỗng: ít phân cực,</text>
+<text x="120" y="345">chảy xuống bình A</text>
+<text x="120" y="395">Bình A</text>
+</g>
+<g data-buoc="4" class="nd">
+<text x="130" y="435">4. Cô khô, cân bình A:</text>
+<text x="130" y="465">TPC = (m − A) / m × 100</text>
+<text x="130" y="490">m: mẫu, A: phần đi qua</text>
+</g>
+</svg>
