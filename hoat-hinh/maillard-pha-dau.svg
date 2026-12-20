@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 560" role="img" fill="none" stroke="currentColor" stroke-width="2">
+<title>Giai đoạn đầu của phản ứng Maillard</title>
+<desc>Bốn bước: đường mở vòng thành dạng mạch hở có nhóm C=O; nhóm amino tấn công C=O, tách một phân tử nước và tạo base Schiff có thể quay lại; chuyển vị Amadori đưa nhóm C=O sang carbon số 2 tạo ketosamine bền hơn; sản phẩm ở giai đoạn đầu vẫn không màu và không mùi.</desc>
+<style>
+.nd{animation:hien .6s ease both}
+@keyframes hien{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.nd{animation-duration:.001ms;animation-delay:0s;animation-fill-mode:both}}
+text{font-family:sans-serif;font-size:18px;fill:currentColor;stroke:none}
+</style>
+<g data-buoc="1" class="nd">
+<text x="20" y="26">1. Chỉ dạng mạch hở có nhóm C=O</text>
+<rect x="20" y="40" width="180" height="56" rx="6"/>
+<text x="34" y="64">Dạng vòng</text>
+<text x="34" y="88">99,9974%</text>
+<rect x="340" y="40" width="180" height="56" rx="6"/>
+<text x="354" y="64">Mạch hở (C=O)</text>
+<text x="354" y="88">0,0026%</text>
+<path d="M210 60 L330 60 M210 78 L330 78"/>
+<polygon points="330,54 342,60 330,66" fill="currentColor" stroke="none"/>
+<polygon points="210,72 198,78 210,84" fill="currentColor" stroke="none"/>
+</g>
+<g data-buoc="2" class="nd">
+<text x="20" y="140">2. Nhóm –NH₂ tấn công C=O, tách H₂O</text>
+<rect x="20" y="154" width="180" height="40" rx="6"/>
+<text x="34" y="180">Đường mạch hở</text>
+<text x="226" y="180">+</text>
+<rect x="260" y="154" width="180" height="40" rx="6"/>
+<text x="274" y="180">Nhóm amino</text>
+<path d="M270 200 L270 222"/>
+<polygon points="262,222 270,236 278,222" fill="currentColor" stroke="none"/>
+<rect x="20" y="238" width="250" height="40" rx="6" fill="currentColor" fill-opacity="0.12"/>
+<text x="34" y="264">Base Schiff</text>
+<text x="290" y="264">+ H₂O (nước)</text>
+<text x="290" y="290">có thể quay lại</text>
+</g>
+<g data-buoc="3" class="nd">
+<text x="20" y="338">3. Chuyển vị Amadori: C=O sang C2</text>
+<rect x="20" y="352" width="200" height="40" rx="6"/>
+<text x="34" y="378">Base Schiff</text>
+<path d="M230 372 L290 372"/>
+<polygon points="290,365 302,372 290,379" fill="currentColor" stroke="none"/>
+<rect x="312" y="352" width="208" height="40" rx="6" fill="currentColor" fill-opacity="0.25"/>
+<text x="326" y="378">Ketosamine</text>
+<text x="20" y="420">bền hơn base Schiff</text>
+</g>
+<g data-buoc="4" class="nd">
+<text x="20" y="466">4. Giai đoạn đầu: không màu, không mùi</text>
+<rect x="20" y="480" width="150" height="40" rx="6" fill="currentColor" fill-opacity="0.25"/>
+<text x="34" y="506">Đầu (bài này)</text>
+<rect x="190" y="480" width="150" height="40" rx="6" stroke-dasharray="6 4"/>
+<text x="204" y="506">Giữa</text>
+<rect x="360" y="480" width="160" height="40" rx="6" stroke-dasharray="6 4"/>
+<text x="374" y="506">Cuối: màu nâu</text>
+<text x="20" y="548">Màu chỉ xuất hiện ở giai đoạn cuối</text>
+</g>
+</svg>
