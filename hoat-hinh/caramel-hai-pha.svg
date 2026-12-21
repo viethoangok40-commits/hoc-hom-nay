@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 560" role="img" fill="none" stroke="currentColor" stroke-width="2">
+<title>Hai pha của caramel hóa</title>
+<desc>Bốn bước: đường nguyên vẹn, pha 1 nhiều mảnh nhỏ và Tg giảm, pha trễ của phân tử lớn, pha 2 phân tử lớn xuất hiện và Tg tăng.</desc>
+<style>
+.nd{animation:hien .6s ease both}
+.nd:nth-of-type(1){animation-delay:0s}
+.nd:nth-of-type(2){animation-delay:.9s}
+.nd:nth-of-type(3){animation-delay:1.8s}
+.nd:nth-of-type(4){animation-delay:2.7s}
+@keyframes hien{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.nd{animation-duration:.001ms;animation-delay:0s;animation-fill-mode:both}}
+text{font-family:sans-serif;font-size:18px;fill:currentColor;stroke:none}
+</style>
+<g data-buoc="1" class="nd">
+<text x="20" y="40">1. Đường nguyên vẹn</text>
+<rect x="20" y="52" width="60" height="40" rx="6"/>
+</g>
+<g data-buoc="2" class="nd">
+<text x="20" y="140">2. Pha 1: nhiều mảnh nhỏ</text>
+<circle cx="30" cy="160" r="7"/>
+<circle cx="56" cy="160" r="7"/>
+<circle cx="82" cy="160" r="7"/>
+<circle cx="108" cy="160" r="7"/>
+<circle cx="134" cy="160" r="7"/>
+<circle cx="160" cy="160" r="7"/>
+<circle cx="186" cy="160" r="7"/>
+<circle cx="212" cy="160" r="7"/>
+<circle cx="30" cy="186" r="7"/>
+<circle cx="56" cy="186" r="7"/>
+<circle cx="82" cy="186" r="7"/>
+<circle cx="108" cy="186" r="7"/>
+<text x="320" y="190">Tg giảm ↓</text>
+</g>
+<g data-buoc="3" class="nd">
+<text x="20" y="260">3. Pha trễ: chưa có phân tử lớn</text>
+<circle cx="30" cy="282" r="7"/>
+<circle cx="56" cy="282" r="7"/>
+<circle cx="82" cy="282" r="7"/>
+<circle cx="108" cy="282" r="7"/>
+<circle cx="134" cy="282" r="7"/>
+<circle cx="160" cy="282" r="7"/>
+<circle cx="186" cy="282" r="7"/>
+<circle cx="212" cy="282" r="7"/>
+<circle cx="30" cy="308" r="7"/>
+<circle cx="56" cy="308" r="7"/>
+<circle cx="82" cy="308" r="7"/>
+<circle cx="108" cy="308" r="7"/>
+<text x="320" y="312">Mảnh nhỏ còn nhiều</text>
+</g>
+<g data-buoc="4" class="nd">
+<text x="20" y="380">4. Pha 2: nối thành phân tử lớn</text>
+<rect x="30" y="396" width="150" height="70" rx="30"/>
+<rect x="200" y="396" width="110" height="70" rx="30"/>
+<text x="330" y="440">Tg tăng ↑</text>
+</g>
+</svg>
