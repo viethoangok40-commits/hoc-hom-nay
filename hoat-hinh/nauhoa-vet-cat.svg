@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 560" role="img" fill="none" stroke="currentColor" stroke-width="2">
+<title>Vì sao cắt làm rau quả nâu</title>
+<desc>Bốn bước: tế bào nguyên vẹn có hai ngăn, dao làm vỡ màng, enzyme và chất phenol trộn với oxy, nâu hóa bắt đầu.</desc>
+<style>
+.nd{animation:hien .6s ease both}
+.nd:nth-of-type(1){animation-delay:0s}
+.nd:nth-of-type(2){animation-delay:.9s}
+.nd:nth-of-type(3){animation-delay:1.8s}
+.nd:nth-of-type(4){animation-delay:2.7s}
+@keyframes hien{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.nd{animation-duration:.001ms;animation-delay:0s;animation-fill-mode:both}}
+text{font-family:sans-serif;font-size:18px;fill:currentColor;stroke:none}
+</style>
+<g data-buoc="1" class="nd">
+<text x="20" y="40">1. Tế bào nguyên vẹn: hai ngăn</text>
+<rect x="20" y="56" width="230" height="64" rx="6"/>
+<text x="32" y="94">Lục lạp: PPO</text>
+<rect x="280" y="56" width="240" height="64" rx="6"/>
+<text x="292" y="94">Không bào: phenol</text>
+</g>
+<g data-buoc="2" class="nd">
+<text x="20" y="180">2. Dao cắt làm vỡ màng giữa</text>
+<rect x="20" y="196" width="230" height="64" rx="6" stroke-dasharray="6 6"/>
+<text x="32" y="234">Lục lạp: PPO</text>
+<rect x="280" y="196" width="240" height="64" rx="6" stroke-dasharray="6 6"/>
+<text x="292" y="234">Không bào: phenol</text>
+<path d="M265 186 L265 270"/>
+</g>
+<g data-buoc="3" class="nd">
+<text x="20" y="320">3. Trộn lẫn, oxy len vào</text>
+<rect x="20" y="336" width="300" height="64" rx="6"/>
+<text x="32" y="374">PPO + phenol trộn</text>
+<text x="350" y="374">O₂ ↓</text>
+</g>
+<g data-buoc="4" class="nd">
+<text x="20" y="460">4. Đủ ba thứ: nâu hóa bắt đầu</text>
+<rect x="20" y="476" width="500" height="64" rx="6" fill="currentColor" fill-opacity=".18"/>
+<text x="32" y="514">PPO + phenol + O₂ → o-quinone → nâu</text>
+</g>
+</svg>

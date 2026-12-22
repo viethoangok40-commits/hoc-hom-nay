@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 560" role="img" fill="none" stroke="currentColor" stroke-width="2">
+<title>Chuỗi nâu hóa do enzyme</title>
+<desc>Bốn bước: monophenol thành o-diphenol, o-diphenol thành o-quinone, hai bước có PPO viền dày; sau đó o-quinone nối với chất khác và thành polymer nâu, hai bước không cần enzyme viền mỏng.</desc>
+<style>
+.nd{animation:hien .6s ease both}
+.nd:nth-of-type(1){animation-delay:0s}
+.nd:nth-of-type(2){animation-delay:.9s}
+.nd:nth-of-type(3){animation-delay:1.8s}
+.nd:nth-of-type(4){animation-delay:2.7s}
+@keyframes hien{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.nd{animation-duration:.001ms;animation-delay:0s;animation-fill-mode:both}}
+text{font-family:sans-serif;font-size:18px;fill:currentColor;stroke:none}
+</style>
+<g data-buoc="1" class="nd">
+<text x="20" y="40">1. PPO + O₂ (có enzyme)</text>
+<rect x="20" y="52" width="500" height="50" rx="6" stroke-width="4"/>
+<text x="32" y="84">monophenol → o-diphenol</text>
+</g>
+<g data-buoc="2" class="nd">
+<text x="20" y="150">2. PPO + O₂ (có enzyme)</text>
+<rect x="20" y="162" width="500" height="50" rx="6" stroke-width="4"/>
+<text x="32" y="194">o-diphenol → o-quinone + nước</text>
+</g>
+<g data-buoc="3" class="nd">
+<text x="20" y="260">3. Không cần enzyme</text>
+<rect x="20" y="272" width="500" height="50" rx="6" stroke-width="1"/>
+<text x="32" y="304">o-quinone + phenol, amino acid, protein</text>
+</g>
+<g data-buoc="4" class="nd">
+<text x="20" y="370">4. Không cần enzyme</text>
+<rect x="20" y="382" width="500" height="50" rx="6" stroke-width="1"/>
+<text x="32" y="414">nối nhiều lần → polymer nâu (melanin)</text>
+</g>
+</svg>
