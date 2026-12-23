@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 560" role="img" fill="none" stroke="currentColor" stroke-width="2">
+<title>Đường từ asparagine đến acrylamide</title>
+<desc>Bốn bước: asparagine (khối lượng mol 132,12) gặp nhóm carbonyl của chất do đường khử tạo ra; hai chất nối thành base Schiff và nhả một phân tử nước; mất CO₂ và loại nhóm carbonyl còn 3-aminopropionamide (88,11); mất NH₃ còn acrylamide (71,08), khung ba carbon đến từ asparagine.</desc>
+<style>
+.nd{animation:hien .6s ease both}
+@keyframes hien{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.nd{animation-duration:.001ms;animation-delay:0s;animation-fill-mode:both}}
+text{font-family:sans-serif;font-size:18px;fill:currentColor;stroke:none}
+</style>
+<g data-buoc="1" class="nd">
+<text x="20" y="26">1. Asparagine gặp nhóm carbonyl</text>
+<rect x="20" y="40" width="230" height="64" rx="6"/>
+<text x="34" y="66">Asparagine (4 C)</text>
+<text x="34" y="92">132,12 g/mol</text>
+<text x="262" y="78">+</text>
+<rect x="290" y="40" width="230" height="64" rx="6"/>
+<text x="304" y="66">Nhóm carbonyl</text>
+<text x="304" y="92">từ đường khử</text>
+</g>
+<g data-buoc="2" class="nd">
+<text x="20" y="146">2. Nối thành base Schiff, nhả H₂O</text>
+<path d="M135 156 L135 178"/>
+<polygon points="127,178 135,192 143,178" fill="currentColor" stroke="none"/>
+<rect x="20" y="196" width="300" height="40" rx="6" fill="currentColor" fill-opacity="0.12"/>
+<text x="34" y="222">Base Schiff</text>
+<text x="340" y="222">+ H₂O</text>
+</g>
+<g data-buoc="3" class="nd">
+<text x="20" y="278">3. Mất CO₂, loại nhóm carbonyl</text>
+<path d="M135 288 L135 310"/>
+<polygon points="127,310 135,324 143,310" fill="currentColor" stroke="none"/>
+<rect x="20" y="328" width="320" height="40" rx="6" fill="currentColor" fill-opacity="0.18"/>
+<text x="34" y="354">3-aminopropionamide</text>
+<text x="356" y="354">88,11</text>
+<text x="20" y="394">132,12 − 44,01 (CO₂) = 88,11 g/mol</text>
+</g>
+<g data-buoc="4" class="nd">
+<text x="20" y="438">4. Mất NH₃: thành acrylamide</text>
+<path d="M135 448 L135 470"/>
+<polygon points="127,470 135,484 143,470" fill="currentColor" stroke="none"/>
+<rect x="20" y="488" width="320" height="40" rx="6" fill="currentColor" fill-opacity="0.3"/>
+<text x="34" y="514">Acrylamide (3 C)</text>
+<text x="356" y="514">71,08</text>
+<text x="20" y="552">88,11 − 17,03 (NH₃) = 71,08 g/mol</text>
+</g>
+</svg>
