@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 700" role="img" fill="none" stroke="currentColor" stroke-width="2">
+<title>Thoái hóa Strecker: amino acid mất một carbon thành aldehyde</title>
+<desc>Năm bước: methionine (149,21 g/mol, 5 carbon) gặp chất α-dicarbonyl; nhóm amino nối với nhóm C=O và nhả nước tạo imine; nhóm acid rời đi thành CO₂; nước tách imine thành hai mảnh; ra methional (4 carbon, 104,17 g/mol) và một aminoketone. Hiệu khối lượng mol giữa methionine và methional là 45,04.</desc>
+<style>
+.nd{animation:hien .6s ease both}
+@keyframes hien{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.nd{animation-duration:.001ms;animation-delay:0s;animation-fill-mode:both}}
+text{font-family:sans-serif;font-size:18px;fill:currentColor;stroke:none}
+</style>
+<g data-buoc="1" class="nd">
+<text x="20" y="26">1. Amino acid gặp chất α-dicarbonyl</text>
+<rect x="20" y="40" width="230" height="64" rx="6"/>
+<text x="34" y="66">Methionine (5 C)</text>
+<text x="34" y="92">149,21 g/mol</text>
+<text x="262" y="78">+</text>
+<rect x="290" y="40" width="230" height="64" rx="6"/>
+<text x="304" y="66">Chất α-dicarbonyl</text>
+<text x="304" y="92">hai nhóm C=O cạnh nhau</text>
+</g>
+<g data-buoc="2" class="nd">
+<text x="20" y="146">2. Nối thành imine, nhả H₂O</text>
+<path d="M135 156 L135 174"/>
+<polygon points="127,174 135,188 143,174" fill="currentColor" stroke="none"/>
+<rect x="20" y="192" width="300" height="40" rx="6" fill="currentColor" fill-opacity="0.12"/>
+<text x="34" y="218">Imine (base Schiff)</text>
+<text x="340" y="218">+ H₂O</text>
+</g>
+<g data-buoc="3" class="nd">
+<text x="20" y="274">3. Nhóm acid rời đi: mất CO₂</text>
+<path d="M135 284 L135 302"/>
+<polygon points="127,302 135,316 143,302" fill="currentColor" stroke="none"/>
+<rect x="20" y="320" width="300" height="40" rx="6" fill="currentColor" fill-opacity="0.18"/>
+<text x="34" y="346">Imine đã mất CO₂</text>
+<text x="340" y="346">+ CO₂ (44,01)</text>
+</g>
+<g data-buoc="4" class="nd">
+<text x="20" y="402">4. Nước tách imine thành hai mảnh</text>
+<path d="M135 412 L135 430"/>
+<polygon points="127,430 135,444 143,430" fill="currentColor" stroke="none"/>
+<rect x="20" y="448" width="300" height="40" rx="6" fill="currentColor" fill-opacity="0.18"/>
+<text x="34" y="474">Thêm H₂O (thủy phân)</text>
+</g>
+<g data-buoc="5" class="nd">
+<text x="20" y="530">5. Ra aldehyde Strecker và aminoketone</text>
+<path d="M135 540 L135 558"/>
+<polygon points="127,558 135,572 143,558" fill="currentColor" stroke="none"/>
+<rect x="20" y="576" width="230" height="64" rx="6" fill="currentColor" fill-opacity="0.3"/>
+<text x="34" y="602">Methional (4 C)</text>
+<text x="34" y="628">104,17 g/mol</text>
+<rect x="290" y="576" width="230" height="64" rx="6" fill="currentColor" fill-opacity="0.12"/>
+<text x="304" y="602">Aminoketone</text>
+<text x="304" y="628">nhóm amino sang đây</text>
+<text x="20" y="672">149,21 − 104,17 = 45,04 g/mol</text>
+</g>
+</svg>

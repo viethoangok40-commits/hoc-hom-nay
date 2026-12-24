@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 470" role="img" fill="none" stroke="currentColor" stroke-width="2">
+<title>Hai aminoketone ghép vòng thành pyrazine</title>
+<desc>Ba bước: hai phân tử aminoaceton (tổng 146,19 g/mol) gặp nhau; nhả hai phân tử nước (36,03) thành dihydropyrazine 110,16 g/mol; mất hai hydro (2,02) thành 2,5-dimethylpyrazine 108,14 g/mol.</desc>
+<style>
+.nd{animation:hien .6s ease both}
+@keyframes hien{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.nd{animation-duration:.001ms;animation-delay:0s;animation-fill-mode:both}}
+text{font-family:sans-serif;font-size:18px;fill:currentColor;stroke:none}
+</style>
+<g data-buoc="1" class="nd">
+<text x="20" y="26">1. Hai aminoketone gặp nhau</text>
+<rect x="20" y="40" width="230" height="64" rx="6"/>
+<text x="34" y="66">Aminoaceton</text>
+<text x="34" y="92">C₃H₇NO, khoảng 73,1</text>
+<text x="262" y="78">+</text>
+<rect x="290" y="40" width="230" height="64" rx="6"/>
+<text x="304" y="66">Aminoaceton</text>
+<text x="304" y="92">C₃H₇NO, khoảng 73,1</text>
+<text x="20" y="134">Tổng hai phân tử: 146,19 g/mol</text>
+</g>
+<g data-buoc="2" class="nd">
+<text x="20" y="178">2. Nối vòng, nhả 2 H₂O (36,03)</text>
+<path d="M135 188 L135 206"/>
+<polygon points="127,206 135,220 143,206" fill="currentColor" stroke="none"/>
+<rect x="20" y="224" width="360" height="64" rx="6" fill="currentColor" fill-opacity="0.18"/>
+<text x="34" y="250">Dihydropyrazine (C₆H₁₀N₂)</text>
+<text x="34" y="276">146,19 − 36,03 = 110,16</text>
+</g>
+<g data-buoc="3" class="nd">
+<text x="20" y="330">3. Mất 2 hydro (2,02): thành pyrazine</text>
+<path d="M135 340 L135 358"/>
+<polygon points="127,358 135,372 143,358" fill="currentColor" stroke="none"/>
+<rect x="20" y="376" width="360" height="64" rx="6" fill="currentColor" fill-opacity="0.3"/>
+<text x="34" y="402">2,5-dimethylpyrazine (C₆H₈N₂)</text>
+<text x="34" y="428">110,16 − 2,02 = 108,14 g/mol</text>
+</g>
+</svg>
